@@ -1,0 +1,901 @@
+keyword_1,keyword_2,weight,community_1,community_2
+artificial intelligence,large language models,103,3,3
+mobile health,mhealth,92,2,2
+machine learning,artificial intelligence,80,3,3
+mhealth,digital health,57,2,2
+digital health,artificial intelligence,53,2,3
+mobile health,digital health,42,2,2
+deep learning,machine learning,40,3,3
+telehealth,digital health,39,2,2
+telemedicine,digital health,39,2,2
+telehealth,telemedicine,38,2,2
+chatgpt,artificial intelligence,34,3,3
+chatgpt,large language models,32,3,3
+ehealth,digital health,32,2,2
+mobile phone,mhealth,32,2,2
+anxiety,depression,31,2,2
+generative artificial intelligence,artificial intelligence,30,3,3
+large language models,natural language processing,30,3,3
+artificial intelligence,natural language processing,29,3,3
+deep learning,artificial intelligence,28,3,3
+financing constraints,green innovation,28,1,1
+mobile phone,mobile health,28,2,2
+financing constraints,digital transformation,26,1,1
+mental health,digital health,26,2,2
+mobile phone,digital health,25,2,2
+mhealth,smartphone,24,2,2
+health care,artificial intelligence,23,3,3
+ehealth,telehealth,22,2,2
+machine learning,natural language processing,22,3,3
+mental health,artificial intelligence,22,2,3
+digital transformation,artificial intelligence,21,1,3
+digital transformation,green innovation,20,1,1
+ehealth,mhealth,20,2,2
+digital health,large language models,19,2,3
+randomized controlled trial,mhealth,19,2,2
+generative artificial intelligence,large language models,18,3,3
+mental health,depression,18,2,2
+mobile health,smartphone,17,2,2
+telehealth,mhealth,17,2,2
+telemedicine,mhealth,17,2,2
+ehealth,telemedicine,16,2,2
+financing constraints,esg performance,16,1,1
+machine learning,large language models,16,3,3
+social media,machine learning,16,3,3
+social media,public health,16,3,3
+trust,artificial intelligence,16,3,3
+digital health,covid-19,15,2,3
+electronic health records,machine learning,15,3,3
+mobile phone,smartphone,15,2,2
+randomized controlled trial,digital health,15,2,2
+scoping review,artificial intelligence,15,2,3
+artificial intelligence,decision-making,14,3,3
+green innovation,esg performance,14,1,1
+innovation,artificial intelligence,14,1,3
+mobile apps,digital health,14,2,2
+mobile phone,telemedicine,14,2,2
+social media,covid-19,14,3,3
+social media,twitter,14,3,3
+telemedicine,covid-19,14,2,3
+anxiety,mental health,13,2,2
+health equity,digital health,13,2,2
+mhealth,artificial intelligence,13,2,3
+mhealth,physical activity,13,2,2
+mobile health,artificial intelligence,13,2,3
+mobile phone,mental health,13,2,2
+prisma,artificial intelligence,13,2,3
+randomized controlled trial,mobile health,13,2,2
+scoping review,prisma,13,2,2
+self-management,mhealth,13,2,2
+social media,artificial intelligence,13,3,3
+sustainability,artificial intelligence,13,1,3
+technology adoption,artificial intelligence,13,3,3
+clinical decision support,artificial intelligence,12,3,3
+machine learning,digital health,12,3,2
+mhealth,mental health,12,2,2
+social media,content analysis,12,3,3
+social media,natural language processing,12,3,3
+digital health,qualitative research,11,2,2
+digital technology,digital health,11,2,2
+digital transformation,esg performance,11,1,1
+green innovation,artificial intelligence,11,1,3
+health equity,artificial intelligence,11,2,3
+intervention,digital health,11,2,2
+mobile health,physical activity,11,2,2
+self-management,digital health,11,2,2
+smartphone,digital health,11,2,2
+social media,mental health,11,3,2
+sustainability,crowdfunding,11,1,1
+twitter,covid-19,11,3,3
+covid-19,public health,10,3,3
+ehealth,mental health,10,2,2
+esg,green innovation,10,1,1
+financing constraints,risk-taking,10,1,1
+financing constraints,total factor productivity,10,1,1
+green finance,green innovation,10,1,1
+health care,large language models,10,3,3
+health literacy,digital health,10,3,2
+information asymmetry,financing constraints,10,1,1
+machine learning,covid-19,10,3,3
+mhealth,mobile apps,10,2,2
+mobile health,telehealth,10,2,2
+mobile health,telemedicine,10,2,2
+randomized controlled trial,artificial intelligence,10,2,3
+social media,large language models,10,3,3
+social media,sentiment analysis,10,3,3
+telemedicine,artificial intelligence,10,2,3
+artificial intelligence,covid-19,9,3,3
+artificial intelligence,ethics,9,3,3
+artificial intelligence,qualitative research,9,3,2
+effectiveness,digital health,9,2,2
+efficiency,artificial intelligence,9,3,3
+ehealth,mobile health,9,2,2
+electronic health records,artificial intelligence,9,3,3
+esg performance,corporate sustainability,9,1,1
+financing constraints,agency costs,9,1,1
+financing constraints,climate risk,9,1,1
+financing constraints,esg,9,1,1
+financing constraints,technological innovation,9,1,1
+intervention,mhealth,9,2,2
+mobile health,depression,9,2,2
+mobile phone,older adults,9,2,2
+mobile phone,randomized controlled trial,9,2,2
+mobile phone,scoping review,9,2,2
+mobile phone,telehealth,9,2,2
+primary care,digital health,9,2,2
+prisma,digital health,9,2,2
+randomized controlled trial,intervention,9,2,2
+randomized controlled trial,mental health,9,2,2
+randomized controlled trial,virtual reality,9,2,2
+scoping review,digital health,9,2,2
+social media,digital health,9,3,2
+social media,health communication,9,3,3
+telemedicine,mental health,9,2,2
+circular economy,sustainability,8,1,1
+clinical decision support,machine learning,8,3,3
+deep learning,large language models,8,3,3
+depression,digital health,8,2,2
+digital transformation,corporate governance,8,1,1
+digital transformation,digitalization,8,1,1
+ehealth,self-management,8,2,2
+electronic health records,large language models,8,3,3
+environmental information disclosure,green innovation,8,1,1
+esg performance,corporate governance,8,1,1
+financial inclusion,fintech,8,1,1
+financing constraints,corporate innovation,8,1,1
+financing constraints,digital finance,8,1,1
+financing constraints,investment efficiency,8,1,1
+forecasting,machine learning,8,3,3
+green innovation,digital economy,8,1,1
+green innovation,sustainability,8,1,1
+health care,digital health,8,3,2
+hiv,digital health,8,2,2
+metaverse,virtual reality,8,4,2
+mhealth,hiv,8,2,2
+mobile health,mental health,8,2,2
+mobile health,mobile apps,8,2,2
+mobile health,self-management,8,2,2
+mobile phone,physical activity,8,2,2
+natural language processing,covid-19,8,3,3
+physical activity,digital health,8,2,2
+primary care,artificial intelligence,8,2,3
+scoping review,large language models,8,2,3
+telehealth,covid-19,8,2,3
+anxiety,digital health,7,2,2
+chatgpt,natural language processing,7,3,3
+corporate governance,investment efficiency,7,1,1
+digital health,implementation,7,2,2
+digital health,implementation science,7,2,2
+digital health,natural language processing,7,2,3
+digital transformation,innovation,7,1,1
+digital transformation,technological innovation,7,1,1
+dynamic capabilities,digital transformation,7,1,1
+ehealth,quality of life,7,2,2
+ehealth,scoping review,7,2,2
+environmental regulation,green innovation,7,1,1
+esg performance,artificial intelligence,7,1,3
+financing constraints,corporate financialization,7,1,1
+financing constraints,corporate governance,7,1,1
+financing constraints,fintech,7,1,1
+financing constraints,information transparency,7,1,1
+financing constraints,supply chain finance,7,1,1
+green innovation,media attention,7,1,1
+information asymmetry,corporate governance,7,1,1
+internet,digital health,7,2,2
+machine learning,asset pricing,7,3,3
+mental health,older adults,7,2,2
+mhealth,depression,7,2,2
+physical activity,older adults,7,2,2
+qualitative study,artificial intelligence,7,2,3
+scoping review,health care,7,2,3
+scoping review,telehealth,7,2,2
+sentiment analysis,large language models,7,3,3
+sentiment analysis,machine learning,7,3,3
+telehealth,older adults,7,2,2
+artificial intelligence,china,6,3,1
+artificial intelligence,health communication,6,3,3
+artificial intelligence,implementation,6,3,2
+chatgpt,machine learning,6,3,3
+depression,artificial intelligence,6,2,3
+digital finance,digital transformation,6,1,1
+digital finance,fintech,6,1,1
+digital health,china,6,2,1
+digital health,health communication,6,2,3
+digital technology,prisma,6,2,2
+digital transformation,corporate innovation,6,1,1
+digital transformation,digital economy,6,1,1
+digital transformation,digital government,6,1,1
+digital transformation,digital health,6,1,2
+digital transformation,human capital,6,1,1
+digital transformation,sustainability,6,1,1
+digital transformation,total factor productivity,6,1,1
+effectiveness,mhealth,6,2,2
+ehealth,depression,6,2,2
+ehealth,effectiveness,6,2,2
+ehealth,implementation,6,2,2
+ehealth,mobile phone,6,2,2
+ehealth,randomized controlled trial,6,2,2
+electronic health records,natural language processing,6,3,3
+esg,china,6,1,1
+esg,greenwashing,6,1,1
+esg,sustainability,6,1,1
+esg,sustainable finance,6,1,1
+esg performance,firm value,6,1,1
+financial inclusion,digital finance,6,1,1
+financing constraints,digital inclusive finance,6,1,1
+financing constraints,patient capital,6,1,1
+government subsidies,financing constraints,6,1,1
+green finance,green technological innovation,6,1,1
+green innovation,china,6,1,1
+green innovation,corporate sustainability,6,1,1
+green innovation,fintech,6,1,1
+information asymmetry,corporate social responsibility,6,1,1
+information asymmetry,digital transformation,6,1,1
+innovation,digital health,6,1,2
+large language models,covid-19,6,3,3
+machine learning,generative artificial intelligence,6,3,3
+mental health,mobile apps,6,2,2
+mobile health,intervention,6,2,2
+mobile health,monitoring,6,2,2
+mobile health,older adults,6,2,2
+mobile phone,artificial intelligence,6,2,3
+mobile phone,mobile apps,6,2,2
+mobile phone,quality of life,6,2,2
+mobile phone,self-management,6,2,2
+quality of life,digital health,6,2,2
+quality of life,mhealth,6,2,2
+randomized controlled trial,self-management,6,2,2
+scoping review,telemedicine,6,2,2
+self-management,artificial intelligence,6,2,3
+self-management,quality of life,6,2,2
+sentiment analysis,artificial intelligence,6,3,3
+sentiment analysis,natural language processing,6,3,3
+social media,depression,6,3,2
+supply chain resilience,artificial intelligence,6,1,3
+sustainable development,artificial intelligence,6,1,3
+sustainable development,esg,6,1,1
+telehealth,mental health,6,2,2
+telehealth,primary care,6,2,2
+anxiety,artificial intelligence,5,2,3
+artificial intelligence,blockchain,5,3,4
+artificial intelligence,corporate sustainability,5,3,1
+artificial intelligence,sustainable development goals,5,3,1
+artificial intelligence,textual analysis,5,3,3
+artificial intelligence,virtual reality,5,3,2
+bitcoin,cryptocurrency,5,4,4
+chatgpt,sentiment analysis,5,3,3
+climate change,artificial intelligence,5,1,3
+corporate governance,artificial intelligence,5,1,3
+corporate governance,corporate social responsibility,5,1,1
+cryptocurrency,blockchain,5,4,4
+cryptocurrency,machine learning,5,4,3
+depression,machine learning,5,2,3
+depression,smartphone,5,2,2
+digital divide,digital health,5,2,2
+digital health,adolescents,5,2,2
+digital health,decision-making,5,2,3
+digital health,public health,5,2,3
+digital health,technology adoption,5,2,3
+digital health,well-being,5,2,2
+digital technology,mental health,5,2,2
+digital technology,scoping review,5,2,2
+digital technology,telehealth,5,2,2
+digital transformation,china,5,1,1
+digital transformation,internal control,5,1,1
+digital transformation,media attention,5,1,1
+digital transformation,small and medium-sized enterprises,5,1,1
+digital transformation,supply chain,5,1,4
+digital transformation,supply chain finance,5,1,1
+digitalization,innovation,5,1,1
+earnings management,corporate governance,5,1,1
+effectiveness,older adults,5,2,2
+effectiveness,prisma,5,2,2
+effectiveness,virtual reality,5,2,2
+ehealth,anxiety,5,2,2
+ehealth,artificial intelligence,5,2,3
+ehealth,covid-19,5,2,3
+environmental performance,green bonds,5,1,1
+esg,asset pricing,5,1,3
+esg,climate risk,5,1,1
+esg,digital transformation,5,1,1
+esg,emerging markets,5,1,1
+esg performance,china,5,1,1
+financing constraints,artificial intelligence,5,1,3
+financing constraints,green finance,5,1,1
+financing constraints,media attention,5,1,1
+financing constraints,supply chain resilience,5,1,1
+financing constraints,trade credit,5,1,1
+governance,artificial intelligence,5,1,3
+government subsidies,digital transformation,5,1,1
+green bonds,sustainable finance,5,1,1
+green finance,climate change,5,1,1
+green finance,digital transformation,5,1,1
+green innovation,carbon emissions,5,1,1
+green innovation,climate risk,5,1,1
+green innovation,greenwashing,5,1,1
+green innovation,supply chain,5,1,4
+green total factor productivity,green innovation,5,1,1
+health equity,telemedicine,5,2,2
+health literacy,artificial intelligence,5,3,3
+human capital,innovation,5,1,1
+information asymmetry,agency costs,5,1,1
+innovation,china,5,1,1
+investor attention,investor sentiment,5,5,5
+mental health,adolescents,5,2,2
+mental health,covid-19,5,2,3
+mental health,large language models,5,2,3
+mental health,machine learning,5,2,3
+mental health,prisma,5,2,2
+mental health,smartphone,5,2,2
+mental health,well-being,5,2,2
+mhealth,public health,5,2,3
+mhealth,qualitative research,5,2,2
+mobile health,effectiveness,5,2,2
+mobile health,prisma,5,2,2
+mobile phone,effectiveness,5,2,2
+older adults,artificial intelligence,5,2,3
+older adults,digital health,5,2,2
+older adults,qualitative study,5,2,2
+prisma,large language models,5,2,3
+randomized controlled trial,quality of life,5,2,2
+risk-taking,digital transformation,5,1,1
+scoping review,implementation,5,2,2
+scoping review,machine learning,5,2,3
+scoping review,mhealth,5,2,2
+scoping review,older adults,5,2,2
+sentiment analysis,topic modeling,5,3,3
+supply chain,blockchain,5,4,4
+telehealth,health care,5,2,3
+telehealth,smartphone,5,2,2
+telemedicine,prisma,5,2,2
+telemedicine,smartphone,5,2,2
+total factor productivity,artificial intelligence,5,1,3
+transparency,artificial intelligence,5,4,3
+twitter,machine learning,5,3,3
+twitter,public health,5,3,3
+artificial intelligence,digital government,4,3,1
+artificial intelligence,green transformation,4,3,1
+artificial intelligence,organizational resilience,4,3,1
+artificial intelligence,public health,4,3,3
+artificial intelligence,technological innovation,4,3,1
+audit quality,corporate governance,4,1,1
+cancer,mhealth,4,2,2
+chatgpt,generative artificial intelligence,4,3,3
+chatgpt,health care,4,3,3
+chatgpt,trust,4,3,3
+clinical decision support,large language models,4,3,3
+corporate governance,china,4,1,1
+corporate governance,firm performance,4,1,1
+corporate governance,sustainability,4,1,1
+covid-19,china,4,3,1
+covid-19,emerging markets,4,3,1
+cryptocurrencies,bitcoin,4,4,4
+depression,natural language processing,4,2,3
+digital finance,green innovation,4,1,1
+digital finance,technological innovation,4,1,1
+digital technologies,digital health,4,2,2
+digital technology,artificial intelligence,4,2,3
+digital technology,primary care,4,2,2
+digital technology,telemedicine,4,2,2
+digital transformation,circular economy,4,1,1
+digital transformation,digital infrastructure,4,1,1
+digital transformation,firm performance,4,1,1
+digital transformation,market competition,4,1,1
+digital transformation,trade credit,4,1,1
+digitalization,artificial intelligence,4,1,3
+digitalization,sustainability,4,1,1
+effectiveness,implementation,4,2,2
+effectiveness,quality of life,4,2,2
+ehealth,health care,4,2,3
+ehealth,health literacy,4,2,3
+ehealth,intervention,4,2,2
+electronic health records,digital health,4,3,2
+entrepreneurship,innovation,4,1,1
+environmental information disclosure,environmental regulation,4,1,1
+environmental regulation,digital economy,4,1,1
+environmental regulation,green technological innovation,4,1,1
+esg,corporate social responsibility,4,1,1
+esg,covid-19,4,1,3
+esg,fintech,4,1,1
+esg,innovation,4,1,1
+esg,machine learning,4,1,3
+esg performance,sustainability,4,1,1
+financial stability,systemic risk,4,1,1
+financing constraints,corporate risk-taking,4,1,1
+financing constraints,digital economy,4,1,1
+financing constraints,green bonds,4,1,1
+financing constraints,green technological innovation,4,1,1
+financing constraints,intellectual property protection,4,1,1
+financing constraints,internal control,4,1,1
+financing constraints,r and d investment,4,1,1
+fintech,artificial intelligence,4,1,3
+fintech,blockchain,4,1,4
+fintech,carbon emissions,4,1,1
+generative artificial intelligence,digital health,4,3,2
+generative artificial intelligence,technology adoption,4,3,3
+government subsidies,green innovation,4,1,1
+green credit,green innovation,4,1,1
+green finance,carbon emissions,4,1,1
+green finance,climate risk,4,1,1
+green finance,environmental regulation,4,1,1
+green finance,fintech,4,1,1
+green innovation,internal control,4,1,1
+green innovation,machine learning,4,1,3
+green total factor productivity,digital transformation,4,1,1
+green total factor productivity,green technology innovation,4,1,1
+health care,machine learning,4,3,3
+health care,mhealth,4,3,2
+health communication,large language models,4,3,3
+health communication,public health,4,3,3
+health literacy,health communication,4,3,3
+human capital,artificial intelligence,4,1,3
+information asymmetry,esg performance,4,1,1
+information transparency,esg performance,4,1,1
+information transparency,internal control,4,1,1
+information transparency,investment efficiency,4,1,1
+innovation,fintech,4,1,1
+internet,artificial intelligence,4,2,3
+internet,qualitative research,4,2,2
+intervention,mental health,4,2,2
+large language models,china,4,3,1
+machine learning,decision-making,4,3,3
+mental health,generative artificial intelligence,4,2,3
+mhealth,implementation science,4,2,2
+mhealth,monitoring,4,2,2
+mhealth,prisma,4,2,2
+mhealth,well-being,4,2,2
+mobile apps,smartphone,4,2,2
+mobile health,anxiety,4,2,2
+mobile health,implementation science,4,2,2
+mobile health,machine learning,4,2,3
+mobile phone,depression,4,2,2
+mobile phone,intervention,4,2,2
+mobile phone,social media,4,2,3
+older adults,covid-19,4,2,3
+older adults,technology adoption,4,2,3
+prisma,machine learning,4,2,3
+prisma,virtual reality,4,2,2
+qualitative study,digital health,4,2,2
+qualitative study,generative artificial intelligence,4,2,3
+qualitative study,large language models,4,2,3
+quality of life,mental health,4,2,2
+randomized controlled trial,depression,4,2,2
+randomized controlled trial,effectiveness,4,2,2
+randomized controlled trial,mobile apps,4,2,2
+randomized controlled trial,older adults,4,2,2
+randomized controlled trial,smartphone,4,2,2
+self-management,effectiveness,4,2,2
+sentiment analysis,covid-19,4,3,3
+small and medium-sized enterprises,artificial intelligence,4,1,3
+smartphone,artificial intelligence,4,2,3
+social media,chatgpt,4,3,3
+social media,deep learning,4,3,3
+social media,topic modeling,4,3,3
+stock price crash risk,corporate governance,4,1,1
+stock price crash risk,information transparency,4,1,1
+sustainability,blockchain,4,1,4
+sustainability,fintech,4,1,1
+sustainability,sustainable development goals,4,1,1
+sustainable development,esg performance,4,1,1
+sustainable development,green innovation,4,1,1
+sustainable development,green technological innovation,4,1,1
+sustainable development,technological innovation,4,1,1
+telehealth,artificial intelligence,4,2,3
+telehealth,implementation,4,2,2
+telehealth,implementation science,4,2,2
+telehealth,innovation,4,2,1
+telehealth,qualitative study,4,2,2
+telemedicine,older adults,4,2,2
+telemedicine,primary care,4,2,2
+telemedicine,quality of life,4,2,2
+topic modeling,natural language processing,4,3,3
+total factor productivity,green innovation,4,1,1
+transparency,corporate governance,4,4,1
+trust,blockchain,4,3,4
+anxiety,machine learning,3,2,3
+anxiety,mhealth,3,2,2
+anxiety,telehealth,3,2,2
+anxiety,virtual reality,3,2,2
+anxiety,well-being,3,2,2
+artificial intelligence,carbon emissions,3,3,1
+artificial intelligence,corporate financialization,3,3,1
+artificial intelligence,implementation science,3,3,2
+artificial intelligence,risk management,3,3,3
+audit quality,internal control,3,1,1
+bitcoin,blockchain,3,4,4
+cancer,digital health,3,2,2
+cancer,telehealth,3,2,2
+cash holdings,climate risk,3,1,1
+chatgpt,digital health,3,3,2
+chatgpt,older adults,3,3,2
+climate change,carbon emissions,3,1,1
+climate change,climate risk,3,1,1
+climate change,sustainable finance,3,1,1
+climate policy uncertainty,technological innovation,3,1,1
+climate risk,textual analysis,3,1,3
+clinical decision support,implementation science,3,3,2
+content analysis,public health,3,3,3
+corporate financialization,financing constraint,3,1,1
+corporate governance,agency costs,3,1,1
+corporate governance,corporate risk-taking,3,1,1
+corporate governance,emerging markets,3,1,1
+corporate governance,firm value,3,1,1
+corporate governance,greenwashing,3,1,1
+corporate innovation,artificial intelligence,3,1,3
+corporate innovation,corporate social responsibility,3,1,1
+corporate innovation,machine learning,3,1,3
+corporate performance,corporate financialization,3,1,1
+covid-19,content analysis,3,3,3
+crowdfunding,emerging markets,3,1,1
+cryptocurrency,event study,3,4,4
+deep learning,asset pricing,3,3,3
+deep learning,natural language processing,3,3,3
+depression,covid-19,3,2,3
+difference-in-differences,china,3,1,1
+difference-in-differences,environmental regulation,3,1,1
+difference-in-differences,r and d investment,3,1,1
+digital divide,china,3,2,1
+digital divide,covid-19,3,2,3
+digital divide,older adults,3,2,2
+digital finance,industrial structure upgrading,3,1,1
+digital finance,innovation,3,1,1
+digital health,ethics,3,2,3
+digital health,virtual reality,3,2,2
+digital inclusive finance,industrial structure upgrading,3,1,1
+digital technology,older adults,3,2,2
+digital transformation,climate risk,3,1,1
+digital transformation,corporate sustainability,3,1,1
+digital transformation,digital inclusive finance,3,1,1
+digital transformation,intellectual property protection,3,1,1
+digital transformation,organizational resilience,3,1,1
+digital transformation,supply chain resilience,3,1,1
+digital transformation,technology adoption,3,1,3
+digital transformation,textual analysis,3,1,3
+dynamic capabilities,artificial intelligence,3,1,3
+dynamic capabilities,business model innovation,3,1,1
+dynamic capabilities,firm performance,3,1,1
+dynamic capabilities,organizational resilience,3,1,1
+dynamic capabilities,small and medium-sized enterprises,3,1,1
+dynamic capabilities,supply chain resilience,3,1,1
+earnings management,information transparency,3,1,1
+economic growth,financial development,3,1,1
+economic policy uncertainty,digital transformation,3,1,1
+economic policy uncertainty,geopolitical risk,3,1,1
+economic policy uncertainty,investor sentiment,3,1,5
+effectiveness,artificial intelligence,3,2,3
+effectiveness,covid-19,3,2,3
+effectiveness,depression,3,2,2
+effectiveness,health care,3,2,3
+effectiveness,implementation science,3,2,2
+effectiveness,mental health,3,2,2
+effectiveness,smartphone,3,2,2
+ehealth,internet,3,2,2
+ehealth,prisma,3,2,2
+ehealth,smartphone,3,2,2
+ehealth,social media,3,2,3
+electronic health records,clinical decision support,3,3,3
+electronic health records,deep learning,3,3,3
+electronic health records,forecasting,3,3,3
+electronic health records,generative artificial intelligence,3,3,3
+electronic health records,primary care,3,3,2
+electronic health records,telemedicine,3,3,2
+emerging markets,climate risk,3,1,1
+environmental information disclosure,financing constraints,3,1,1
+environmental information disclosure,media attention,3,1,1
+environmental performance,digital transformation,3,1,1
+environmental performance,financial performance,3,1,1
+environmental performance,green innovation,3,1,1
+environmental regulation,market competition,3,1,1
+esg,agency costs,3,1,1
+esg,climate change,3,1,1
+esg,corporate governance,3,1,1
+esg,corporate sustainability,3,1,1
+esg,firm value,3,1,1
+esg,governance,3,1,1
+esg,information transparency,3,1,1
+esg performance,climate risk,3,1,1
+esg performance,corporate innovation,3,1,1
+esg performance,financial performance,3,1,1
+esg performance,investment efficiency,3,1,1
+esg performance,media attention,3,1,1
+esg performance,supply chain resilience,3,1,1
+esg performance,sustainable development goals,3,1,1
+esg performance,technological innovation,3,1,1
+event study,artificial intelligence,3,4,3
+financial development,carbon emissions,3,1,1
+financial development,digital economy,3,1,1
+financial literacy,digital finance,3,1,1
+financial performance,corporate social responsibility,3,1,1
+financial stability,climate change,3,1,1
+financial stability,digital transformation,3,1,1
+financial stability,monetary policy,3,1,1
+financing constraints,cash holdings,3,1,1
+financing constraints,corporate social responsibility,3,1,1
+financing constraints,digitalization,3,1,1
+financing constraints,economic policy uncertainty,3,1,1
+financing constraints,firm value,3,1,1
+financing constraints,geopolitical risk,3,1,1
+financing constraints,green transformation,3,1,1
+financing constraints,greenwashing,3,1,1
+financing constraints,market competition,3,1,1
+financing constraints,small and medium-sized enterprises,3,1,1
+financing constraints,stock price crash risk,3,1,1
+financing constraints,sustainable development,3,1,1
+fintech,crowdfunding,3,1,1
+firm value,china,3,1,1
+firm value,corporate social responsibility,3,1,1
+firm value,digital economy,3,1,1
+forecasting,artificial intelligence,3,3,3
+forecasting,generative artificial intelligence,3,3,3
+geopolitical risk,china,3,1,1
+geopolitical risk,climate change,3,1,1
+geopolitical risk,systemic risk,3,1,1
+government subsidies,esg performance,3,1,1
+green bonds,climate change,3,1,1
+green bonds,event study,3,1,4
+green finance,digital economy,3,1,1
+green finance,environmental performance,3,1,1
+green finance,esg performance,3,1,1
+green finance,green technology innovation,3,1,1
+green finance,green transformation,3,1,1
+green finance,patient capital,3,1,1
+green finance,sustainable development,3,1,1
+green finance,technological innovation,3,1,1
+green innovation,circular economy,3,1,1
+green innovation,climate change,3,1,1
+green innovation,corporate social responsibility,3,1,1
+green innovation,digital inclusive finance,3,1,1
+green innovation,green transformation,3,1,1
+green innovation,organizational resilience,3,1,1
+green technological innovation,artificial intelligence,3,1,3
+green total factor productivity,green finance,3,1,1
+health care,blockchain,3,3,4
+health care,covid-19,3,3,3
+health care,generative artificial intelligence,3,3,3
+health care,implementation,3,3,2
+health care,quality of life,3,3,2
+health communication,natural language processing,3,3,3
+health equity,large language models,3,2,3
+health equity,telehealth,3,2,2
+health literacy,large language models,3,3,3
+hiv,machine learning,3,2,3
+hiv,mental health,3,2,2
+hiv,smartphone,3,2,2
+human capital,digital economy,3,1,1
+human capital,technological innovation,3,1,1
+implementation,covid-19,3,2,3
+implementation,implementation science,3,2,2
+information asymmetry,china,3,1,1
+information asymmetry,investment efficiency,3,1,1
+information asymmetry,stock price crash risk,3,1,1
+information disclosure,green innovation,3,1,1
+information disclosure,internal control,3,1,1
+information transparency,corporate governance,3,1,1
+innovation,large language models,3,1,3
+innovation,machine learning,3,1,3
+internal control,artificial intelligence,3,1,3
+internationalization,small and medium-sized enterprises,3,1,1
+internet,health communication,3,2,3
+internet,well-being,3,2,2
+intervention,physical activity,3,2,2
+investment efficiency,financing constraint,3,1,1
+machine learning,fintech,3,3,1
+machine learning,monitoring,3,3,2
+machine learning,risk management,3,3,3
+machine learning,textual analysis,3,3,3
+managerial myopia,green innovation,3,1,1
+media attention,financing constraint,3,1,1
+mental health,decision-making,3,2,3
+mental health,implementation,3,2,2
+mental health,natural language processing,3,2,3
+mental health,public health,3,2,3
+metaverse,artificial intelligence,3,4,3
+metaverse,innovation,3,4,1
+metaverse,technology adoption,3,4,3
+mhealth,covid-19,3,2,3
+mhealth,decision-making,3,2,3
+mhealth,machine learning,3,2,3
+mhealth,older adults,3,2,2
+mhealth,qualitative study,3,2,2
+mobile health,hiv,3,2,2
+mobile health,implementation,3,2,2
+mobile health,public health,3,2,3
+mobile health,qualitative study,3,2,2
+mobile health,scoping review,3,2,2
+mobile phone,anxiety,3,2,2
+mobile phone,covid-19,3,2,3
+mobile phone,digital technologies,3,2,2
+mobile phone,digital technology,3,2,2
+mobile phone,implementation,3,2,2
+mobile phone,internet,3,2,2
+mobile phone,large language models,3,2,3
+mobile phone,monitoring,3,2,2
+mobile phone,qualitative study,3,2,2
+older adults,china,3,2,1
+older adults,health literacy,3,2,3
+physical activity,artificial intelligence,3,2,3
+physical activity,prisma,3,2,2
+primary care,qualitative research,3,2,2
+prisma,deep learning,3,2,3
+qualitative study,technology adoption,3,2,3
+quality of life,depression,3,2,2
+quality of life,physical activity,3,2,2
+r and d investment,digital transformation,3,1,1
+r and d investment,innovation,3,1,1
+r and d investment,total factor productivity,3,1,1
+randomized controlled trial,anxiety,3,2,2
+randomized controlled trial,decision-making,3,2,3
+risk-taking,corporate governance,3,1,1
+risk-taking,investment efficiency,3,1,1
+scoping review,electronic health records,3,2,3
+scoping review,mental health,3,2,2
+scoping review,virtual reality,3,2,2
+self-management,intervention,3,2,2
+self-management,qualitative research,3,2,2
+self-management,scoping review,3,2,2
+self-management,smartphone,3,2,2
+self-management,social media,3,2,3
+sentiment analysis,deep learning,3,3,3
+sentiment analysis,public health,3,3,3
+small and medium-sized enterprises,emerging markets,3,1,1
+small and medium-sized enterprises,innovation,3,1,1
+small and medium-sized enterprises,sustainability,3,1,1
+smartphone,monitoring,3,2,2
+social media,adolescents,3,3,2
+social media,anxiety,3,3,2
+social media,china,3,3,1
+social media,decision-making,3,3,3
+social media,intervention,3,3,2
+social media,quality of life,3,3,2
+social media,signaling theory,3,3,3
+social media,text analysis,3,3,3
+social media,well-being,3,3,2
+stock returns,asset pricing,3,3,3
+supply chain,trade credit,3,4,1
+sustainability,china,3,1,1
+sustainability,climate risk,3,1,1
+sustainability,governance,3,1,1
+sustainability,innovation,3,1,1
+sustainability,metaverse,3,1,4
+sustainable development,carbon emissions,3,1,1
+sustainable development,crowdfunding,3,1,1
+sustainable development,digital finance,3,1,1
+sustainable development,entrepreneurship,3,1,1
+sustainable development,environmental regulation,3,1,1
+sustainable development,governance,3,1,1
+sustainable development,innovation,3,1,1
+telehealth,decision-making,3,2,3
+telehealth,depression,3,2,2
+telehealth,effectiveness,3,2,2
+telehealth,hiv,3,2,2
+telehealth,qualitative research,3,2,2
+telemedicine,china,3,2,1
+telemedicine,effectiveness,3,2,2
+telemedicine,hiv,3,2,2
+telemedicine,implementation science,3,2,2
+telemedicine,internet,3,2,2
+telemedicine,mobile apps,3,2,2
+telemedicine,physical activity,3,2,2
+telemedicine,public health,3,2,3
+telemedicine,qualitative research,3,2,2
+telemedicine,technology adoption,3,2,3
+topic modeling,large language models,3,3,3
+topic modeling,machine learning,3,3,3
+total factor productivity,human capital,3,1,1
+trade credit,artificial intelligence,3,1,3
+transparency,blockchain,3,4,4
+trust,large language models,3,3,3
+twitter,digital health,3,3,2
+adolescents,virtual reality,2,2,2
+anxiety,effectiveness,2,2,2
+anxiety,physical activity,2,2,2
+anxiety,prisma,2,2,2
+anxiety,quality of life,2,2,2
+anxiety,smartphone,2,2,2
+artificial intelligence,climate risk,2,3,1
+artificial intelligence,content analysis,2,3,3
+artificial intelligence,emerging markets,2,3,1
+artificial intelligence,investment efficiency,2,3,1
+artificial intelligence,supply chain finance,2,3,1
+audit quality,china,2,1,1
+cancer,artificial intelligence,2,2,3
+cancer,decision-making,2,2,3
+cancer,machine learning,2,2,3
+cancer,older adults,2,2,2
+carbon emissions,corporate sustainability,2,1,1
+cash holdings,china,2,1,1
+cash holdings,emerging markets,2,1,1
+chatgpt,covid-19,2,3,3
+chatgpt,health literacy,2,3,3
+china,digital government,2,1,1
+china,technological innovation,2,1,1
+china,textual analysis,2,1,3
+circular economy,artificial intelligence,2,1,3
+climate change,china,2,1,1
+climate change,climate policy uncertainty,2,1,1
+climate change,corporate sustainability,2,1,1
+climate change,event study,2,1,4
+climate change,innovation,2,1,1
+climate change,sustainability,2,1,1
+climate risk,china,2,1,1
+corporate governance,cash holdings,2,1,1
+corporate innovation,agency costs,2,1,1
+corporate innovation,china,2,1,1
+corporate performance,artificial intelligence,2,1,3
+corporate risk-taking,china,2,1,1
+corporate social responsibility,asset pricing,2,1,3
+credit risk,climate change,2,1,1
+deep learning,china,2,3,1
+digital divide,artificial intelligence,2,2,3
+digital economy,artificial intelligence,2,1,3
+digital economy,china,2,1,1
+digital finance,carbon emissions,2,1,1
+digital finance,china,2,1,1
+digital inclusive finance,china,2,1,1
+digital innovation,artificial intelligence,2,3,3
+digital technologies,artificial intelligence,2,2,3
+digital transformation,agency costs,2,1,1
+digital transformation,climate policy uncertainty,2,1,1
+digitalization,china,2,1,1
+economic policy uncertainty,china,2,1,1
+economic policy uncertainty,climate change,2,1,1
+energy transition,artificial intelligence,2,3,3
+environmental performance,carbon emissions,2,1,1
+environmental regulation,artificial intelligence,2,1,3
+environmental regulation,carbon emissions,2,1,1
+environmental regulation,china,2,1,1
+esg performance,climate policy uncertainty,2,1,1
+financial development,china,2,1,1
+financial literacy,china,2,1,1
+financing constraints,china,2,1,1
+financing constraints,climate policy uncertainty,2,1,1
+geopolitical risk,artificial intelligence,2,1,3
+geopolitical risk,climate policy uncertainty,2,1,1
+green bonds,carbon emissions,2,1,1
+green finance,artificial intelligence,2,1,3
+green finance,china,2,1,1
+green finance,climate policy uncertainty,2,1,1
+green technology innovation,artificial intelligence,2,1,3
+green total factor productivity,china,2,1,1
+green total factor productivity,climate policy uncertainty,2,1,1
+greenwashing,artificial intelligence,2,1,3
+greenwashing,china,2,1,1
+hiv,artificial intelligence,2,2,3
+information asymmetry,artificial intelligence,2,1,3
+information asymmetry,blockchain,2,1,4
+information disclosure,artificial intelligence,2,1,3
+information transparency,artificial intelligence,2,1,3
+innovation,blockchain,2,1,4
+innovation,carbon emissions,2,1,1
+internal control,agency costs,2,1,1
+internationalization,china,2,1,1
+internet,china,2,2,1
+intervention,adolescents,2,2,2
+machine learning,blockchain,2,3,4
+market competition,artificial intelligence,2,1,3
+media attention,artificial intelligence,2,1,3
+metaverse,blockchain,2,4,4
+mhealth,adolescents,2,2,2
+mobile apps,artificial intelligence,2,2,3
+mobile health,cancer,2,2,2
+mobile health,china,2,2,1
+mobile phone,cancer,2,2,2
+monitoring,artificial intelligence,2,2,3
+qualitative study,adolescents,2,2,2
+qualitative study,china,2,2,1
+randomized controlled trial,adolescents,2,2,2
+randomized controlled trial,chatgpt,2,2,3
+randomized controlled trial,china,2,2,1
+risk-taking,agency costs,2,1,1
+risk-taking,climate policy uncertainty,2,1,1
+scoping review,cancer,2,2,2
+signaling theory,artificial intelligence,2,3,3
+small and medium-sized enterprises,china,2,1,1
+social media,climate change,2,3,1
+stock returns,china,2,3,1
+supply chain,artificial intelligence,2,4,3
+sustainable development,circular economy,2,1,1
+sustainable development,climate policy uncertainty,2,1,1
+sustainable finance,carbon emissions,2,1,1
+total factor productivity,china,2,1,1
+well-being,artificial intelligence,2,2,3

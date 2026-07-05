@@ -1,0 +1,901 @@
+keyword_1,keyword_2,weight,community_1,community_2
+green innovation,financing constraints,28,1,1
+financing constraints,digital transformation,26,1,1
+green innovation,digital transformation,20,1,1
+artificial intelligence,digital transformation,16,4,1
+esg performance,financing constraints,16,1,1
+esg performance,green innovation,14,1,1
+artificial intelligence,sustainability,12,4,4
+artificial intelligence,green innovation,11,4,1
+esg performance,digital transformation,11,1,1
+sustainability,crowdfunding,11,4,4
+green finance,green innovation,10,3,1
+information asymmetry,financing constraints,10,5,1
+risk-taking,financing constraints,10,1,1
+total factor productivity,financing constraints,10,1,1
+climate risk,financing constraints,9,2,1
+esg,financing constraints,9,2,1
+esg performance,corporate sustainability,9,1,1
+financing constraints,agency costs,9,1,5
+financing constraints,technological innovation,9,1,1
+green innovation,esg,9,1,2
+corporate governance,digital transformation,8,5,1
+corporate governance,esg performance,8,5,1
+corporate innovation,financing constraints,8,1,1
+digital finance,financing constraints,8,6,1
+financial inclusion,fintech,8,6,6
+green innovation,digital economy,8,1,3
+green innovation,environmental information disclosure,8,1,1
+investment efficiency,financing constraints,8,5,1
+artificial intelligence,esg performance,7,4,1
+circular economy,sustainability,7,4,4
+corporate governance,financing constraints,7,5,1
+corporate governance,information asymmetry,7,5,5
+dynamic capabilities,digital transformation,7,4,1
+environmental regulation,green innovation,7,3,1
+financing constraints,corporate financialization,7,1,1
+financing constraints,fintech,7,1,6
+information transparency,financing constraints,7,5,1
+innovation,digital transformation,7,4,1
+investment efficiency,corporate governance,7,5,5
+machine learning,asset pricing,7,2,2
+media attention,green innovation,7,1,1
+supply chain finance,financing constraints,7,1,1
+sustainability,green innovation,7,4,1
+technological innovation,digital transformation,7,1,1
+artificial intelligence,generative artificial intelligence,6,4,4
+artificial intelligence,innovation,6,4,4
+artificial intelligence,supply chain resilience,6,4,1
+artificial intelligence,technology adoption,6,4,4
+china,esg,6,5,2
+corporate innovation,digital transformation,6,1,1
+corporate social responsibility,information asymmetry,6,5,5
+digital economy,digital transformation,6,3,1
+digital finance,digital transformation,6,6,1
+digital finance,financial inclusion,6,6,6
+digital finance,fintech,6,6,6
+digital government,digital transformation,6,1,1
+digitalization,digital transformation,6,4,1
+esg,sustainable development,6,2,3
+esg,sustainable finance,6,2,3
+financing constraints,digital inclusive finance,6,1,1
+financing constraints,patient capital,6,1,1
+firm value,esg performance,6,5,1
+generative artificial intelligence,large language models,6,4,4
+government subsidies,financing constraints,6,1,1
+green finance,green technological innovation,6,3,3
+green innovation,china,6,1,5
+green innovation,fintech,6,1,6
+greenwashing,esg,6,5,2
+human capital,digital transformation,6,1,1
+information asymmetry,digital transformation,6,5,1
+sustainability,digital transformation,6,4,1
+sustainability,esg,6,4,2
+total factor productivity,digital transformation,6,1,1
+artificial intelligence,corporate governance,5,4,5
+artificial intelligence,corporate sustainability,5,4,1
+artificial intelligence,financing constraints,5,4,1
+artificial intelligence,sustainable development,5,4,3
+artificial intelligence,sustainable development goals,5,4,4
+artificial intelligence,total factor productivity,5,4,1
+artificial intelligence,trust,5,4,4
+asset pricing,esg,5,2,2
+china,digital transformation,5,5,1
+climate risk,esg,5,2,2
+corporate governance,earnings management,5,5,5
+corporate social responsibility,corporate governance,5,5,5
+cryptocurrency,bitcoin,5,2,2
+cryptocurrency,blockchain,5,2,4
+environmental performance,green bonds,5,3,3
+esg,csr,5,2,2
+esg,digital transformation,5,2,1
+esg,emerging markets,5,2,2
+esg performance,china,5,1,5
+financing constraints,supply chain resilience,5,1,1
+financing constraints,trade credit,5,1,1
+government subsidies,digital transformation,5,1,1
+green bonds,sustainable finance,5,3,3
+green finance,climate change,5,3,3
+green finance,digital transformation,5,3,1
+green finance,financing constraints,5,3,1
+green innovation,carbon emissions,5,1,3
+green innovation,climate risk,5,1,2
+green innovation,corporate sustainability,5,1,1
+green total factor productivity,green innovation,5,3,1
+greenwashing,green innovation,5,5,1
+information asymmetry,agency costs,5,5,5
+innovation,china,5,4,5
+innovation,human capital,5,4,1
+internal control,digital transformation,5,5,1
+investor attention,investor sentiment,5,2,2
+machine learning,cryptocurrency,5,2,2
+machine learning,deep learning,5,2,2
+media attention,digital transformation,5,1,1
+media attention,financing constraints,5,1,1
+risk-taking,digital transformation,5,1,1
+small and medium-sized enterprises,digital transformation,5,4,1
+supply chain,blockchain,5,1,4
+supply chain,digital transformation,5,1,1
+supply chain,green innovation,5,1,1
+supply chain finance,digital transformation,5,1,1
+textual analysis,artificial intelligence,5,2,4
+artificial intelligence,blockchain,4,4,4
+artificial intelligence,climate change,4,4,3
+artificial intelligence,digital government,4,4,1
+artificial intelligence,fintech,4,4,6
+artificial intelligence,governance,4,4,4
+artificial intelligence,green transformation,4,4,3
+artificial intelligence,human capital,4,4,1
+artificial intelligence,organizational resilience,4,4,4
+artificial intelligence,technological innovation,4,4,1
+audit quality,corporate governance,4,5,5
+bitcoin,cryptocurrencies,4,2,2
+corporate governance,china,4,5,5
+corporate governance,firm performance,4,5,5
+corporate governance,stock price crash risk,4,5,5
+corporate social responsibility,esg,4,5,2
+covid-19,emerging markets,4,2,2
+cryptocurrencies,market efficiency,4,2,2
+deep learning,large language models,4,2,4
+digital economy,financing constraints,4,3,1
+digital finance,technological innovation,4,6,1
+digital infrastructure,digital transformation,4,1,1
+digitalization,innovation,4,4,4
+entrepreneurship,innovation,4,4,4
+environmental regulation,digital economy,4,3,3
+environmental regulation,environmental information disclosure,4,3,1
+environmental regulation,green technological innovation,4,3,3
+esg,covid-19,4,2,2
+esg,fintech,4,2,6
+esg performance,sustainable development,4,1,3
+financing constraints,corporate risk-taking,4,1,5
+fintech,blockchain,4,6,4
+fintech,carbon emissions,4,6,3
+firm performance,digital transformation,4,5,1
+government subsidies,green innovation,4,1,1
+green bonds,financing constraints,4,3,1
+green finance,carbon emissions,4,3,3
+green finance,climate risk,4,3,2
+green finance,environmental regulation,4,3,3
+green finance,fintech,4,3,6
+green innovation,digital finance,4,1,6
+green innovation,energy efficiency,4,1,6
+green innovation,green credit,4,1,1
+green innovation,sustainable development,4,1,3
+green technological innovation,financing constraints,4,3,1
+green technological innovation,sustainable development,4,3,3
+green total factor productivity,digital transformation,4,3,1
+green total factor productivity,green technology innovation,4,3,3
+information disclosure quality,corporate governance,4,5,5
+information transparency,esg performance,4,5,1
+information transparency,stock price crash risk,4,5,5
+innovation,esg,4,4,2
+innovation,fintech,4,4,6
+intellectual property protection,financing constraints,4,1,1
+internal control,financing constraints,4,5,1
+internal control,green innovation,4,5,1
+internal control,information transparency,4,5,5
+investment efficiency,information transparency,4,5,5
+machine learning,artificial intelligence,4,2,4
+machine learning,esg,4,2,2
+machine learning,green innovation,4,2,1
+market competition,digital transformation,4,1,1
+operational efficiency,digital transformation,4,5,1
+r and d investment,financing constraints,4,1,1
+regional heterogeneity,digital economy,4,3,3
+regional heterogeneity,digital transformation,4,3,1
+sustainability,blockchain,4,4,4
+sustainability,corporate governance,4,4,5
+sustainability,esg performance,4,4,1
+sustainability,fintech,4,4,6
+sustainable development goals,sustainability,4,4,4
+systemic risk,financial stability,4,3,3
+total factor productivity,green innovation,4,1,1
+trade credit,digital transformation,4,1,1
+transparency,artificial intelligence,4,4,4
+transparency,corporate governance,4,4,5
+trust,blockchain,4,4,4
+analyst attention,esg performance,3,5,1
+analyst attention,financing constraints,3,5,1
+analyst attention,information disclosure,3,5,5
+artificial intelligence,analyst attention,3,4,5
+artificial intelligence,carbon emissions,3,4,3
+artificial intelligence,china,3,4,5
+artificial intelligence,corporate financialization,3,4,1
+artificial intelligence,corporate innovation,3,4,1
+artificial intelligence,dynamic capabilities,3,4,4
+artificial intelligence,energy efficiency,3,4,6
+artificial intelligence,event study,3,4,3
+artificial intelligence,green technological innovation,3,4,3
+artificial intelligence,large language models,3,4,4
+artificial intelligence,small and medium-sized enterprises,3,4,4
+artificial intelligence,social media,3,4,2
+artificial intelligence,trade credit,3,4,1
+asset pricing,deep learning,3,2,2
+asset pricing,stock returns,3,2,2
+bitcoin,blockchain,3,2,4
+business environment,financing constraints,3,1,1
+cash holdings,climate risk,3,2,2
+cash holdings,financing constraints,3,2,1
+china,geopolitical risk,3,5,3
+circular economy,digital transformation,3,4,1
+circular economy,open innovation,3,4,4
+climate change,carbon emissions,3,3,3
+climate change,climate risk,3,3,2
+climate change,esg,3,3,2
+climate change,financial stability,3,3,3
+climate change,green bonds,3,3,3
+climate change,sustainable finance,3,3,3
+climate policy uncertainty,technological innovation,3,3,1
+climate risk,digital transformation,3,2,1
+climate risk,emerging markets,3,2,2
+corporate governance,agency costs,3,5,5
+corporate governance,corporate risk-taking,3,5,5
+corporate governance,emerging market,3,5,5
+corporate governance,emerging markets,3,5,2
+corporate governance,esg,3,5,2
+corporate governance,family firms,3,5,5
+corporate governance,greenwashing,3,5,5
+corporate governance,risk-taking,3,5,1
+corporate green innovation,financing constraints,3,1,1
+corporate innovation,esg performance,3,1,1
+corporate performance,corporate financialization,3,1,1
+corporate social responsibility,corporate innovation,3,5,1
+corporate social responsibility,financial performance,3,5,1
+corporate social responsibility,financing constraints,3,5,1
+corporate social responsibility,firm value,3,5,5
+corporate social responsibility,green innovation,3,5,1
+corporate sustainability,digital transformation,3,1,1
+crowdfunding,emerging markets,3,4,2
+cryptocurrency,event study,3,2,3
+default risk,esg,3,2,2
+difference-in-differences,china,3,5,5
+digital finance,industrial structure upgrading,3,6,6
+digital finance,sustainable development,3,6,3
+digital inclusive finance,digital transformation,3,1,1
+digitalization,financing constraints,3,4,1
+digitalization,sustainability,3,4,4
+dynamic capabilities,business model innovation,3,4,4
+dynamic capabilities,firm performance,3,4,5
+dynamic capabilities,organizational resilience,3,4,4
+dynamic capabilities,small and medium-sized enterprises,3,4,4
+dynamic capabilities,supply chain resilience,3,4,1
+economic policy uncertainty,digital transformation,3,3,1
+economic policy uncertainty,financing constraints,3,3,1
+economic policy uncertainty,geopolitical risk,3,3,3
+economic policy uncertainty,investor sentiment,3,3,2
+entrepreneurship,sustainable development,3,4,3
+environmental information disclosure,financing constraints,3,1,1
+environmental performance,digital transformation,3,3,1
+environmental performance,financial performance,3,3,1
+environmental performance,green innovation,3,3,1
+environmental regulation,difference-in-differences,3,3,5
+environmental regulation,market competition,3,3,1
+environmental regulation,sustainable development,3,3,3
+esg,agency costs,3,2,5
+esg,governance,3,2,4
+esg performance,climate risk,3,1,2
+esg performance,financial performance,3,1,1
+esg performance,supply chain resilience,3,1,1
+esg performance,technological innovation,3,1,1
+event study,green bonds,3,3,3
+financial development,carbon emissions,3,3,3
+financial development,digital economy,3,3,3
+financial development,economic growth,3,3,3
+financial literacy,digital finance,3,6,6
+financial markets,cryptocurrency,3,2,2
+financial stability,digital transformation,3,3,1
+financialization,financing constraints,3,6,1
+financing constraint,corporate financialization,3,1,1
+financing constraint,investment efficiency,3,1,5
+financing constraints,geopolitical risk,3,1,3
+financing constraints,green transformation,3,1,3
+financing constraints,local government debt,3,1,1
+financing constraints,market competition,3,1,1
+financing constraints,sustainable development,3,1,3
+fintech,crowdfunding,3,6,4
+firm value,china,3,5,5
+firm value,corporate governance,3,5,5
+firm value,digital economy,3,5,3
+firm value,esg,3,5,2
+firm value,financing constraints,3,5,1
+government subsidies,esg performance,3,1,1
+green finance,digital economy,3,3,3
+green finance,environmental performance,3,3,3
+green finance,esg performance,3,3,1
+green finance,green technology innovation,3,3,3
+green finance,green total factor productivity,3,3,3
+green finance,green transformation,3,3,3
+green finance,patient capital,3,3,1
+green finance,sustainable development,3,3,3
+green finance,technological innovation,3,3,1
+green innovation,climate change,3,1,3
+green innovation,digital inclusive finance,3,1,1
+green innovation,green transformation,3,1,3
+green innovation,managerial myopia,3,1,1
+green innovation,organizational resilience,3,1,4
+green investment,environmental regulation,3,3,3
+green investment,sustainable development,3,3,3
+greenwashing,financing constraints,3,5,1
+human capital,digital economy,3,1,3
+human capital,technological innovation,3,1,1
+industrial structure upgrading,digital inclusive finance,3,6,1
+information asymmetry,china,3,5,5
+information asymmetry,esg performance,3,5,1
+information asymmetry,stock price crash risk,3,5,5
+information disclosure,green innovation,3,5,1
+information transparency,corporate governance,3,5,5
+information transparency,earnings management,3,5,5
+information transparency,esg,3,5,2
+innovation,digital finance,3,4,6
+innovation,institutional investors,3,4,4
+innovation,r and d investment,3,4,1
+innovation,small and medium-sized enterprises,3,4,4
+innovation,sustainable development,3,4,3
+intellectual property protection,digital transformation,3,1,1
+internal control,artificial intelligence,3,5,4
+internal control,audit quality,3,5,5
+internal control,information disclosure,3,5,5
+investment efficiency,esg performance,3,5,1
+investment efficiency,information asymmetry,3,5,5
+investment efficiency,risk-taking,3,5,1
+machine learning,corporate innovation,3,2,1
+machine learning,fintech,3,2,6
+machine learning,forecasting,3,2,2
+machine learning,generative artificial intelligence,3,2,4
+machine learning,natural language processing,3,2,2
+media attention,environmental information disclosure,3,1,1
+media attention,esg performance,3,1,1
+media attention,financing constraint,3,1,1
+monetary policy,financial stability,3,3,3
+organizational resilience,digital transformation,3,4,1
+r and d investment,difference-in-differences,3,1,5
+r and d investment,digital transformation,3,1,1
+regional heterogeneity,green innovation,3,3,1
+small and medium-sized enterprises,emerging markets,3,4,2
+small and medium-sized enterprises,financing constraints,3,4,1
+social media,signaling theory,3,2,2
+social media,text analysis,3,2,2
+stock price crash risk,financing constraints,3,5,1
+supply chain,resilience,3,1,2
+supply chain,trade credit,3,1,1
+supply chain resilience,digital transformation,3,1,1
+sustainability,china,3,4,5
+sustainability,climate risk,3,4,2
+sustainability,governance,3,4,4
+sustainability,innovation,3,4,4
+sustainability,small and medium-sized enterprises,3,4,4
+sustainable development,crowdfunding,3,3,4
+sustainable development,governance,3,3,4
+sustainable development,technological innovation,3,3,1
+sustainable development goals,esg performance,3,4,1
+systemic risk,geopolitical risk,3,3,3
+technology adoption,generative artificial intelligence,3,4,4
+textual analysis,climate risk,3,2,2
+textual analysis,digital transformation,3,2,1
+textual analysis,machine learning,3,2,2
+threshold effect,digital finance,3,6,6
+topic modeling,natural language processing,3,2,2
+total factor productivity,human capital,3,1,1
+total factor productivity,r and d investment,3,1,1
+volatility,bitcoin,3,2,2
+agency costs,digital transformation,2,5,1
+analyst coverage,corporate governance,2,5,5
+analyst coverage,information asymmetry,2,5,5
+analyst coverage,investor sentiment,2,5,2
+analyst coverage,stock price crash risk,2,5,5
+artificial intelligence,circular economy,2,4,4
+artificial intelligence,climate risk,2,4,2
+artificial intelligence,corporate performance,2,4,1
+artificial intelligence,digital innovation,2,4,4
+artificial intelligence,energy transition,2,4,3
+artificial intelligence,environmental regulation,2,4,3
+artificial intelligence,geopolitical risk,2,4,3
+artificial intelligence,green technology innovation,2,4,3
+artificial intelligence,greenwashing,2,4,5
+artificial intelligence,information asymmetry,2,4,5
+artificial intelligence,information disclosure,2,4,5
+artificial intelligence,information transparency,2,4,5
+artificial intelligence,labor income share,2,4,1
+artificial intelligence,market competition,2,4,1
+artificial intelligence,natural language processing,2,4,2
+artificial intelligence,resilience,2,4,2
+artificial intelligence,signaling theory,2,4,2
+artificial intelligence,supply chain,2,4,1
+artificial intelligence,supply chain finance,2,4,1
+audit quality,china,2,5,5
+business environment,digital transformation,2,1,1
+capital structure,small and medium-sized enterprises,2,4,4
+carbon emissions,corporate sustainability,2,3,1
+cash holdings,china,2,2,5
+cash holdings,corporate governance,2,2,5
+cash holdings,emerging markets,2,2,2
+china,corporate risk-taking,2,5,5
+china,digital economy,2,5,3
+china,digital finance,2,5,6
+china,digital inclusive finance,2,5,1
+china,emerging market,2,5,5
+china,financing constraints,2,5,1
+china,geopolitical risks,2,5,5
+china,internationalization,2,5,4
+china,technological innovation,2,5,1
+climate change,china,2,3,5
+climate change,climate policy uncertainty,2,3,3
+climate change,corporate sustainability,2,3,1
+climate change,credit risk,2,3,3
+climate change,event study,2,3,3
+climate change,geopolitical risk,2,3,3
+climate policy uncertainty,digital transformation,2,3,1
+climate policy uncertainty,geopolitical risk,2,3,3
+climate risk,china,2,2,5
+climate risk,corporate performance,2,2,1
+climate risk,geopolitical risk,2,2,3
+climate risk,sustainable finance,2,2,3
+connectedness,covid-19,2,2,2
+corporate financialization,digital transformation,2,1,1
+corporate governance,corporate performance,2,5,1
+corporate governance,difference-in-differences,2,5,5
+corporate governance,innovation,2,5,4
+corporate governance,institutional investors,2,5,4
+corporate governance,r and d investment,2,5,1
+corporate governance,sustainable development,2,5,3
+corporate green innovation,climate risk,2,1,2
+corporate green innovation,fintech,2,1,6
+corporate green innovation,green credit,2,1,1
+corporate green innovation,market competition,2,1,1
+corporate green innovation,risk-taking,2,1,1
+corporate innovation,agency costs,2,1,5
+corporate innovation,china,2,1,5
+corporate innovation,corporate governance,2,1,5
+corporate innovation,digital economy,2,1,3
+corporate innovation,geopolitical risk,2,1,3
+corporate innovation,intellectual property protection,2,1,1
+corporate innovation,labor income share,2,1,1
+corporate innovation,patient capital,2,1,1
+corporate innovation,r and d investment,2,1,1
+corporate innovation,supply chain,2,1,1
+corporate innovation,supply chain resilience,2,1,1
+corporate innovation,venture capital,2,1,4
+corporate performance,digital transformation,2,1,1
+corporate risk-taking,digital transformation,2,5,1
+corporate social responsibility,asset pricing,2,5,2
+corporate social responsibility,digital transformation,2,5,1
+corporate social responsibility,environmental information disclosure,2,5,1
+corporate social responsibility,environmental regulation,2,5,3
+corporate social responsibility,stock price crash risk,2,5,5
+corporate social responsibility,technological innovation,2,5,1
+corporate sustainability,emerging markets,2,1,2
+cryptocurrencies,geopolitical risk,2,2,3
+cryptocurrencies,liquidity,2,2,2
+cryptocurrency,fintech,2,2,6
+cryptocurrency,forecasting,2,2,2
+deep learning,text analysis,2,2,2
+default risk,cash holdings,2,2,2
+default risk,climate change,2,2,3
+default risk,diversification,2,2,2
+default risk,trade credit,2,2,1
+difference-in-differences,corporate risk-taking,2,5,5
+difference-in-differences,event study,2,5,3
+difference-in-differences,green bonds,2,5,3
+digital economy,corporate sustainability,2,3,1
+digital economy,green transformation,2,3,3
+digital economy,supply chain resilience,2,3,1
+digital economy,sustainable development,2,3,3
+digital finance,carbon emissions,2,6,3
+digital finance,digital economy,2,6,3
+digital finance,investor sentiment,2,6,2
+digital government,china,2,1,5
+digital government,financing constraints,2,1,1
+digital government,green innovation,2,1,1
+digital inclusive finance,local government debt,2,1,1
+digital infrastructure,digital finance,2,1,6
+digital innovation,organizational resilience,2,4,4
+digital technologies,digital transformation,2,4,1
+digital technologies,innovation,2,4,4
+digital technologies,social capital,2,4,4
+digitalization,artificial intelligence,2,4,4
+digitalization,digital economy,2,4,3
+digitalization,entrepreneurship,2,4,4
+digitalization,financial technology,2,4,2
+digitalization,green innovation,2,4,1
+digitalization,internationalization,2,4,4
+digitalization,organizational resilience,2,4,4
+digitalization,risk management,2,4,2
+digitalization,small and medium-sized enterprises,2,4,4
+dynamic capabilities,corporate performance,2,4,1
+dynamic capabilities,green innovation,2,4,1
+earnings management,digital transformation,2,5,1
+earnings management,emerging markets,2,5,2
+earnings management,financing constraints,2,5,1
+earnings management,human capital,2,5,1
+earnings management,investor sentiment,2,5,2
+economic growth,sustainable development,2,3,3
+economic growth,technological innovation,2,3,1
+economic policy uncertainty,china,2,3,5
+economic policy uncertainty,climate change,2,3,3
+economic policy uncertainty,corporate financialization,2,3,1
+economic policy uncertainty,corporate risk-taking,2,3,5
+economic policy uncertainty,firm performance,2,3,5
+energy efficiency,carbon emissions,2,6,3
+energy efficiency,digital finance,2,6,6
+energy efficiency,industrial structure upgrading,2,6,6
+energy transition,digital transformation,2,3,1
+energy transition,financing constraints,2,3,1
+energy transition,geopolitical risk,2,3,3
+energy transition,technological innovation,2,3,1
+entrepreneurship,digital financial inclusion,2,4,6
+entrepreneurship,digital transformation,2,4,1
+entrepreneurship,esg,2,4,2
+environmental information disclosure,green transformation,2,1,3
+environmental performance,carbon emissions,2,3,3
+environmental performance,corporate sustainability,2,3,1
+environmental performance,environmental information disclosure,2,3,1
+environmental performance,event study,2,3,3
+environmental performance,financing constraints,2,3,1
+environmental regulation,china,2,3,5
+environmental regulation,digital finance,2,3,6
+environmental regulation,environmental performance,2,3,3
+environmental regulation,financing constraints,2,3,1
+environmental regulation,green bonds,2,3,3
+environmental regulation,green transformation,2,3,3
+environmental regulation,political connections,2,3,3
+environmental regulation,technological innovation,2,3,1
+esg,corporate sustainability,2,2,1
+esg,institutional investors,2,2,4
+esg,managerial myopia,2,2,1
+esg,risk management,2,2,2
+esg,supply chain resilience,2,2,1
+esg,text analysis,2,2,2
+esg disclosure,digital transformation,2,5,1
+esg disclosure,greenwashing,2,5,5
+esg disclosure,information asymmetry,2,5,5
+esg performance,climate policy uncertainty,2,1,3
+esg performance,economic policy uncertainty,2,1,3
+esg performance,esg,2,1,2
+esg performance,fintech,2,1,6
+esg performance,internationalization,2,1,4
+esg performance,managerial myopia,2,1,1
+esg performance,market competition,2,1,1
+esg performance,organizational resilience,2,1,4
+esg performance,patient capital,2,1,1
+esg performance,r and d investment,2,1,1
+event study,investor sentiment,2,3,2
+family firms,green innovation,2,5,1
+financial development,china,2,3,5
+financial development,energy transition,2,3,3
+financial development,financing constraints,2,3,1
+financial development,geopolitical risk,2,3,3
+financial development,sustainable development,2,3,3
+financial literacy,china,2,6,5
+financial literacy,digital economy,2,6,3
+financial markets,climate policy uncertainty,2,2,3
+financial markets,market efficiency,2,2,2
+financial performance,esg,2,1,2
+financial regulation,financing constraints,2,6,1
+financial regulation,fintech,2,6,6
+financial risk,financing constraints,2,3,1
+financial risk,geopolitical risk,2,3,3
+financial technology,risk management,2,2,2
+financialization,financial regulation,2,6,6
+financing constraint,corporate governance,2,1,5
+financing constraint,digital transformation,2,1,1
+financing constraint,fintech,2,1,6
+financing constraint,green credit,2,1,1
+financing constraint,green finance,2,1,3
+financing constraint,green innovation,2,1,1
+financing constraint,heterogeneity,2,1,1
+financing constraints,climate policy uncertainty,2,1,3
+financing constraints,digital financial inclusion,2,1,6
+financing constraints,digital technology,2,1,2
+financing constraints,enterprise innovation,2,1,1
+financing constraints,investor sentiment,2,1,2
+fintech,corporate risk-taking,2,6,5
+fintech,digital financial inclusion,2,6,6
+fintech,supply chain resilience,2,6,1
+fintech,sustainable development,2,6,3
+firm performance,esg,2,5,2
+firm performance,financing constraints,2,5,1
+firm performance,human capital,2,5,1
+firm value,corporate innovation,2,5,1
+firm value,emerging market,2,5,5
+firm value,sustainability,2,5,4
+foreign direct investment,geopolitical risk,2,3,3
+fsqca,digital transformation,2,4,1
+fsqca,dynamic capabilities,2,4,4
+fsqca,innovation,2,4,4
+fsqca,open innovation,2,4,4
+governance,corporate financialization,2,4,1
+government subsidies,corporate innovation,2,1,1
+government subsidies,intellectual property protection,2,1,1
+green bonds,carbon emissions,2,3,3
+green bonds,cryptocurrencies,2,3,2
+green bonds,geopolitical risk,2,3,3
+green bonds,sustainable development,2,3,3
+green credit,financing constraints,2,1,1
+green credit,fintech,2,1,6
+green finance,artificial intelligence,2,3,4
+green finance,china,2,3,5
+green finance,climate policy uncertainty,2,3,3
+green finance,corporate risk-taking,2,3,5
+green finance,economic growth,2,3,3
+green finance,energy efficiency,2,3,6
+green finance,energy transition,2,3,3
+green finance,esg,2,3,2
+green finance,human capital,2,3,1
+green finance,moderating effect,2,3,1
+green finance,sustainable finance,2,3,3
+green innovation,corporate performance,2,1,1
+green innovation,csr,2,1,2
+green innovation,digital financial inclusion,2,1,6
+green innovation,financial performance,2,1,1
+green innovation,green bonds,2,1,3
+green innovation,human capital,2,1,1
+green innovation,small and medium-sized enterprises,2,1,4
+green innovation,trade credit,2,1,1
+green investment,difference-in-differences,2,3,5
+green investment,green innovation,2,3,1
+green investment,green technology innovation,2,3,3
+green technological innovation,economic policy uncertainty,2,3,3
+green technological innovation,environmental information disclosure,2,3,1
+green technological innovation,environmental performance,2,3,3
+green technology innovation,digital economy,2,3,3
+green technology innovation,digital inclusive finance,2,3,1
+green technology innovation,environmental information disclosure,2,3,1
+green technology innovation,financing constraints,2,3,1
+green technology innovation,industrial structure upgrading,2,3,6
+green total factor productivity,climate policy uncertainty,2,3,3
+green total factor productivity,digital economy,2,3,3
+green total factor productivity,environmental regulation,2,3,3
+green total factor productivity,financing constraints,2,3,1
+green total factor productivity,fintech,2,3,6
+green total factor productivity,foreign direct investment,2,3,3
+green total factor productivity,green transformation,2,3,3
+green total factor productivity,sustainability,2,3,4
+green transformation,digital transformation,2,3,1
+green transformation,technological innovation,2,3,1
+greenwashing,china,2,5,5
+greenwashing,difference-in-differences,2,5,5
+greenwashing,environmental information disclosure,2,5,1
+greenwashing,event study,2,5,3
+greenwashing,green bonds,2,5,3
+greenwashing,green credit,2,5,1
+greenwashing,managerial myopia,2,5,1
+heterogeneity,digital transformation,2,1,1
+heterogeneity,human capital,2,1,1
+heterogeneity,moderating effect,2,1,1
+human capital,digital finance,2,1,6
+human capital,digital inclusive finance,2,1,1
+human capital,financing constraints,2,1,1
+human capital,fintech,2,1,6
+human capital,labor income share,2,1,1
+human capital,moderating effect,2,1,1
+industrial structure upgrading,technological innovation,2,6,1
+information asymmetry,blockchain,2,5,4
+information asymmetry,climate risk,2,5,2
+information asymmetry,difference-in-differences,2,5,5
+information asymmetry,esg,2,5,2
+information asymmetry,firm performance,2,5,5
+information asymmetry,green innovation,2,5,1
+information asymmetry,greenwashing,2,5,5
+information asymmetry,mergers and acquisitions,2,5,5
+information asymmetry,supply chain,2,5,1
+information asymmetry,supply chain resilience,2,5,1
+information asymmetry,trade credit,2,5,1
+information disclosure,digital transformation,2,5,1
+information disclosure,esg performance,2,5,1
+information disclosure,financing constraints,2,5,1
+information disclosure,stock price crash risk,2,5,5
+information disclosure quality,digital transformation,2,5,1
+information transparency,digital finance,2,5,6
+information transparency,supply chain finance,2,5,1
+innovation,blockchain,2,4,4
+innovation,carbon emissions,2,4,3
+innovation,climate change,2,4,3
+innovation,economic growth,2,4,3
+innovation,esg performance,2,4,1
+innovation,firm performance,2,4,5
+innovation,generative artificial intelligence,2,4,4
+innovation,internationalization,2,4,4
+innovation,large language models,2,4,4
+innovation,supply chain,2,4,1
+institutional quality,business environment,2,1,1
+intellectual property protection,difference-in-differences,2,1,5
+intellectual property protection,new quality productivity,2,1,1
+intellectual property protection,r and d investment,2,1,1
+internal control,agency costs,2,5,5
+internal control,analyst attention,2,5,5
+internal control,digital economy,2,5,3
+internal control,digital finance,2,5,6
+internal control,digital innovation,2,5,4
+internal control,earnings management,2,5,5
+internal control,esg performance,2,5,1
+internal control,greenwashing,2,5,5
+internal control,investment efficiency,2,5,5
+internal control,technological innovation,2,5,1
+investment efficiency,artificial intelligence,2,5,4
+investment efficiency,information disclosure,2,5,5
+investment efficiency,supply chain finance,2,5,1
+investor attention,climate risk,2,2,2
+investor attention,esg performance,2,2,1
+investor attention,stock market,2,2,2
+labor income share,digital transformation,2,1,1
+labor income share,financing constraints,2,1,1
+machine learning,blockchain,2,2,4
+machine learning,crowdfunding,2,2,4
+machine learning,digital transformation,2,2,1
+machine learning,event study,2,2,3
+machine learning,financial inclusion,2,2,6
+machine learning,firm value,2,2,5
+machine learning,innovation,2,2,4
+machine learning,mergers and acquisitions,2,2,5
+machine learning,risk management,2,2,2
+machine learning,social media,2,2,2
+machine learning,sustainability,2,2,4
+machine learning,text analysis,2,2,2
+machine learning,volatility forecasting,2,2,2
+managerial myopia,digital transformation,2,1,1
+market efficiency,liquidity,2,2,2
+media attention,artificial intelligence,2,1,4
+media attention,stock price crash risk,2,1,5
+metaverse,innovation,2,4,4
+metaverse,sustainability,2,4,4
+metaverse,technology adoption,2,4,4
+new quality productivity,digital economy,2,1,3
+new quality productivity,digital transformation,2,1,1
+operational efficiency,corporate governance,2,5,5
+operational efficiency,firm performance,2,5,5
+organizational resilience,digital economy,2,4,3
+patient capital,supply chain resilience,2,1,1
+patient capital,technological innovation,2,1,1
+performance,corporate social responsibility,2,5,5
+performance,technological innovation,2,5,1
+political connections,green innovation,2,3,1
+quantile regression,bitcoin,2,6,2
+quantile regression,financial inclusion,2,6,6
+r and d investment,corporate financialization,2,1,1
+r and d investment,green innovation,2,1,1
+regional heterogeneity,digital finance,2,3,6
+regional heterogeneity,environmental regulation,2,3,3
+regional heterogeneity,green total factor productivity,2,3,3
+resilience,covid-19,2,2,2
+risk management,fintech,2,2,6
+risk management,green credit,2,2,1
+risk spillover,climate change,2,3,3
+risk spillover,climate policy uncertainty,2,3,3
+risk-taking,agency costs,2,1,5
+risk-taking,climate policy uncertainty,2,1,3
+risk-taking,corporate financialization,2,1,1
+signaling theory,digital technology,2,2,2
+small and medium-sized enterprises,china,2,4,5
+small and medium-sized enterprises,internationalization,2,4,4
+social capital,digital transformation,2,4,1
+social media,behavioral finance,2,2,2
+social media,cryptocurrency,2,2,2
+social media,deep learning,2,2,2
+social media,investor sentiment,2,2,2
+social media,natural language processing,2,2,2
+social responsibility,digital transformation,2,1,1
+social responsibility,financing constraints,2,1,1
+stock market,event study,2,2,3
+stock price crash risk,financial stability,2,5,3
+stock price crash risk,investor sentiment,2,5,2
+stock returns,china,2,2,5
+stock returns,event study,2,2,3
+stock returns,investor sentiment,2,2,2
+supply chain,financial performance,2,1,1
+supply chain,financing constraints,2,1,1
+supply chain,geopolitical risk,2,1,3
+supply chain finance,esg,2,1,2
+supply chain finance,new quality productivity,2,1,1
+supply chain finance,supply chain resilience,2,1,1
+supply chain finance,technological innovation,2,1,1
+supply chain finance,total factor productivity,2,1,1
+supply chain finance,trade credit,2,1,1
+supply chain resilience,technological innovation,2,1,1
+sustainability,environmental performance,2,4,3
+sustainability,internationalization,2,4,4
+sustainability,open innovation,2,4,4
+sustainability,supply chain,2,4,1
+sustainable development,carbon emissions,2,3,3
+sustainable development,climate policy uncertainty,2,3,3
+sustainable development,digital transformation,2,3,1
+sustainable development goals,crowdfunding,2,4,4
+sustainable development goals,financial inclusion,2,4,6
+sustainable development goals,generative artificial intelligence,2,4,4
+sustainable development goals,sustainable development,2,4,3
+sustainable finance,carbon emissions,2,3,3
+sustainable finance,institutional investors,2,3,4
+systemic risk,climate risk,2,3,2
+systemic risk,digital transformation,2,3,1
+technology adoption,digital transformation,2,4,1
+textual analysis,china,2,2,5
+textual analysis,emerging markets,2,2,2
+textual analysis,esg,2,2,2
+textual analysis,investor attention,2,2,2
+textual analysis,managerial myopia,2,2,1
+total factor productivity,china,2,1,5
+total factor productivity,climate policy uncertainty,2,1,3
+total factor productivity,corporate financialization,2,1,1
+total factor productivity,esg,2,1,2
+total factor productivity,esg performance,2,1,1
+total factor productivity,innovation,2,1,4
+total factor productivity,managerial myopia,2,1,1
+total factor productivity,technological innovation,2,1,1
+transparency,blockchain,2,4,4
+transparency,sustainability,2,4,4
+trust,governance,2,4,4
+venture capital,large language models,2,4,4
+volatility,cryptocurrencies,2,2,2
+volatility,market efficiency,2,2,2
+volatility,stock market,2,2,2
+volatility,stock returns,2,2,2
+volatility,uncertainty,2,2,2
+agency costs,climate policy uncertainty,1,5,3
+agency costs,local government debt,1,5,1
+agency costs,mergers and acquisitions,1,5,5
+analyst attention,corporate financialization,1,5,1
+analyst attention,corporate governance,1,5,5
+analyst attention,corporate green innovation,1,5,1
+analyst attention,environmental performance,1,5,3
+analyst attention,fintech,1,5,6
+analyst attention,green credit,1,5,1
+analyst attention,green innovation,1,5,1
+analyst attention,information asymmetry,1,5,5
+analyst attention,investor sentiment,1,5,2
+analyst attention,r and d investment,1,5,1
+analyst attention,sustainable development,1,5,3
+analyst attention,technological innovation,1,5,1
+analyst coverage,china,1,5,5
+analyst coverage,corporate innovation,1,5,1
+analyst coverage,corporate sustainability,1,5,1
+analyst coverage,credit risk,1,5,3
+analyst coverage,digital innovation,1,5,4
+analyst coverage,economic policy uncertainty,1,5,3
+analyst coverage,emerging markets,1,5,2
+analyst coverage,esg,1,5,2
+analyst coverage,managerial myopia,1,5,1
+artificial intelligence,bitcoin,1,4,2
+artificial intelligence,business model innovation,1,4,4
+artificial intelligence,corporate green innovation,1,4,1
+artificial intelligence,covid-19,1,4,2
+artificial intelligence,cryptocurrency,1,4,2
+artificial intelligence,difference-in-differences,1,4,5
+artificial intelligence,digital economy,1,4,3
+artificial intelligence,digital finance,1,4,6
+artificial intelligence,digital inclusive finance,1,4,1
+artificial intelligence,digital technologies,1,4,4
+artificial intelligence,digital technology,1,4,2
+artificial intelligence,diversification,1,4,2
+artificial intelligence,emerging market,1,4,5
+audit quality,artificial intelligence,1,5,4
+china,agency costs,1,5,5
+connectedness,artificial intelligence,1,2,4
+corporate social responsibility,analyst coverage,1,5,5
+corporate social responsibility,artificial intelligence,1,5,4
+difference-in-differences,agency costs,1,5,5
+digital economy,agency costs,1,3,5
+digital finance,agency costs,1,6,5
+digitalization,agency costs,1,4,5
+earnings management,agency costs,1,5,5
+esg performance,agency costs,1,1,5
+family firms,agency costs,1,5,5
+financial regulation,agency costs,1,6,5
+financialization,agency costs,1,6,5
+firm value,agency costs,1,5,5
+firm value,analyst coverage,1,5,5
+green innovation,agency costs,1,1,5
+green technological innovation,agency costs,1,3,5
+greenwashing,agency costs,1,5,5
+information disclosure quality,agency costs,1,5,5
+information disclosure quality,analyst attention,1,5,5
+information transparency,agency costs,1,5,5
+information transparency,analyst attention,1,5,5
+information transparency,analyst coverage,1,5,5
+investment efficiency,agency costs,1,5,5
+media attention,analyst coverage,1,1,5
+operational efficiency,agency costs,1,5,5
+quantile regression,agency costs,1,6,5
+stock price crash risk,agency costs,1,5,5
+sustainability,agency costs,1,4,5
+sustainable development,agency costs,1,3,5
+sustainable development goals,analyst coverage,1,4,5

@@ -1,0 +1,742 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:dcterms="http://purl.org/dc/terms/"
+  xmlns:link="http://purl.org/rss/1.0/modules/link/"
+  xmlns:z="http://www.zotero.org/namespaces/export#"
+>
+  <z:Collection rdf:about="urn:t15:collection:root">
+    <dc:title>T15 文献梳理 20260703</dc:title>
+    <dcterms:hasPart rdf:resource="urn:t15:collection:ai_policy"/>
+    <dcterms:hasPart rdf:resource="urn:t15:collection:one_person"/>
+    <dcterms:hasPart rdf:resource="urn:t15:collection:ai_tech"/>
+    <dcterms:hasPart rdf:resource="urn:t15:collection:entry_background"/>
+  </z:Collection>
+  <z:Collection rdf:about="urn:t15:collection:ai_policy">
+    <dc:title>01 AI政策对创业与企业进入</dc:title>
+    <dcterms:hasPart rdf:resource="urn:t15:paper:tian_li_liao_xu_2025"/>
+    <dcterms:hasPart rdf:resource="urn:t15:paper:zhong_ding_lin_wei_2025"/>
+    <dcterms:hasPart rdf:resource="urn:t15:paper:zhou_wang_shi_2025"/>
+    <dcterms:hasPart rdf:resource="urn:t15:paper:xie_luo_tan_2025"/>
+    <dcterms:hasPart rdf:resource="urn:t15:paper:guerzoni_raiteri_2015"/>
+    <dcterms:hasPart rdf:resource="urn:t15:paper:monteiro_hlacs_boechat_oecd_2024"/>
+    <dcterms:hasPart rdf:resource="urn:t15:paper:raiteri_2015"/>
+    <dcterms:hasPart rdf:resource="urn:t15:paper:westermann_klassen_2025"/>
+    <dcterms:hasPart rdf:resource="urn:t15:paper:vanwinden_carvalho_2019"/>
+  </z:Collection>
+  <z:Collection rdf:about="urn:t15:collection:one_person">
+    <dc:title>02 一人公司与法律组织形式</dc:title>
+    <dcterms:hasPart rdf:resource="urn:t15:paper:bracht_mahieu_vanhaverbeke_2024"/>
+    <dcterms:hasPart rdf:resource="urn:t15:paper:chen_yitong_2024"/>
+    <dcterms:hasPart rdf:resource="urn:t15:paper:edmark_gordon_2013"/>
+    <dcterms:hasPart rdf:resource="urn:t15:paper:gordon_mackiemason_1994"/>
+    <dcterms:hasPart rdf:resource="urn:t15:paper:guo_wu_2024"/>
+    <dcterms:hasPart rdf:resource="urn:t15:paper:li_huan_2023"/>
+    <dcterms:hasPart rdf:resource="urn:t15:paper:qu_xiaotong_2024"/>
+    <dcterms:hasPart rdf:resource="urn:t15:paper:rattaphan_lertnuwat_2016"/>
+    <dcterms:hasPart rdf:resource="urn:t15:paper:smith_miller_2023"/>
+    <dcterms:hasPart rdf:resource="urn:t15:paper:becht_mayer_wagner_2008"/>
+    <dcterms:hasPart rdf:resource="urn:t15:paper:braun_eidenmuller_engert_hornuf_2013"/>
+  </z:Collection>
+  <z:Collection rdf:about="urn:t15:collection:ai_tech">
+    <dc:title>03 AI技术与创业进入</dc:title>
+    <dcterms:hasPart rdf:resource="urn:t15:paper:cai_ai_cofounder_2025"/>
+    <dcterms:hasPart rdf:resource="urn:t15:paper:generative_ai_solo_entrepreneurship"/>
+    <dcterms:hasPart rdf:resource="urn:t15:paper:ai_as_cofounder_duplicate"/>
+    <dcterms:hasPart rdf:resource="urn:t15:paper:azoulay_krieger_nagaraj_2024"/>
+    <dcterms:hasPart rdf:resource="urn:t15:paper:gallacher_ai_exposure"/>
+  </z:Collection>
+  <z:Collection rdf:about="urn:t15:collection:entry_background">
+    <dc:title>04 进入规制与注册改革背景</dc:title>
+    <dcterms:hasPart rdf:resource="urn:t15:paper:ardagna_lusardi_2009"/>
+    <dcterms:hasPart rdf:resource="urn:t15:paper:bacher_fagereng_ring_wold_2025"/>
+    <dcterms:hasPart rdf:resource="urn:t15:paper:barwick_chen_li_zhang_2025"/>
+    <dcterms:hasPart rdf:resource="urn:t15:paper:branstetter_lima_taylor_venancio_2010"/>
+    <dcterms:hasPart rdf:resource="urn:t15:paper:bruhn_2011"/>
+    <dcterms:hasPart rdf:resource="urn:t15:paper:cheng_ding_liu_2024"/>
+    <dcterms:hasPart rdf:resource="urn:t15:paper:cui_wei_rc_reform"/>
+    <dcterms:hasPart rdf:resource="urn:t15:paper:djankov_2000"/>
+    <dcterms:hasPart rdf:resource="urn:t15:paper:kaplan_piedra_seira_2011"/>
+    <dcterms:hasPart rdf:resource="urn:t15:paper:klapper_laeven_rajan_2004"/>
+    <dcterms:hasPart rdf:resource="urn:t15:paper:demel_mckenzie_woodruff_2012"/>
+    <dcterms:hasPart rdf:resource="urn:t15:paper:mckenzie_sakho_2010"/>
+  </z:Collection>
+  <rdf:Description rdf:about="urn:t15:paper:tian_li_liao_xu_2025">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>国家新一代人工智能创新发展试验区对未来产业企业进入的影响</dc:title>
+    <dc:creator>田彩红</dc:creator>
+    <dc:creator>李琳</dc:creator>
+    <dc:creator>廖斌</dc:creator>
+    <dc:creator>徐洁</dc:creator>
+    <dc:date>2025</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>01 AI政策对创业与企业进入</dc:subject>
+    <z:abstractNote>国家新一代人工智能创新发展试验区政策是否促进未来产业企业进入？ 试验区政策显著促进未来产业企业进入，并通过突破式技术集聚、风险投资流入和人才集聚发挥作用；还讨论了政策辐射范围和地区异质性。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/06_china_ai_policy/Tian_Li_Liao_Xu_AI_Pilot_Future_Industry_Entry_Geog_2025.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:tian_li_liao_xu_2025"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:tian_li_liao_xu_2025">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - 国家新一代人工智能创新发展试验区对未来产业企业进入的影响</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/06_china_ai_policy/Tian_Li_Liao_Xu_AI_Pilot_Future_Industry_Entry_Geog_2025.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:zhong_ding_lin_wei_2025">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>人工智能应用与企业客户配置多元化：基于人工智能创新应用先导区的准自然实验</dc:title>
+    <dc:creator>钟娟</dc:creator>
+    <dc:creator>丁怡帆</dc:creator>
+    <dc:creator>林子昂</dc:creator>
+    <dc:creator>魏彦杰</dc:creator>
+    <dc:date>2025</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>01 AI政策对创业与企业进入</dc:subject>
+    <z:abstractNote>人工智能创新应用先导区是否改善企业客户配置结构？ AI 应用先导区提升企业客户配置多元化，机制涉及产品质量优势提升和信息约束缓解；对中小企业、竞争激烈行业等更明显。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/06_china_ai_policy/Zhong_Ding_Lin_Wei_AI_Pilot_Customer_Diversification_FEM_2025.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:zhong_ding_lin_wei_2025"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:zhong_ding_lin_wei_2025">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - 人工智能应用与企业客户配置多元化：基于人工智能创新应用先导区的准自然实验</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/06_china_ai_policy/Zhong_Ding_Lin_Wei_AI_Pilot_Customer_Diversification_FEM_2025.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:zhou_wang_shi_2025">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>人工智能创新应用先导区设立对产业链韧性提升的影响</dc:title>
+    <dc:creator>周十同</dc:creator>
+    <dc:creator>王晓丹</dc:creator>
+    <dc:creator>石玉堂</dc:creator>
+    <dc:date>2025</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>01 AI政策对创业与企业进入</dc:subject>
+    <z:abstractNote>人工智能创新应用先导区是否提升产业链韧性？ 文章研究 AI 先导区对产业链韧性的影响，结论方向是先导区能提升产业链韧性。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/06_china_ai_policy/ZhouShitong_WangXiaodan_ShiYutang_AI_Pilot_Industrial_Chain_Resilience_KJJB_2025.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:zhou_wang_shi_2025"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:zhou_wang_shi_2025">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - 人工智能创新应用先导区设立对产业链韧性提升的影响</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/06_china_ai_policy/ZhouShitong_WangXiaodan_ShiYutang_AI_Pilot_Industrial_Chain_Resilience_KJJB_2025.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:xie_luo_tan_2025">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>AI Pilot Zones and ESG</dc:title>
+    <dc:creator>Xie</dc:creator>
+    <dc:creator>Luo</dc:creator>
+    <dc:creator>Tan</dc:creator>
+    <dc:date>2025</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>01 AI政策对创业与企业进入</dc:subject>
+    <z:abstractNote>AI pilot zones 是否影响企业 ESG 表现或相关企业行为？ 该文把 AI 试验区政策和企业 ESG/治理类结果联系起来，说明 AI 政策文献已不局限于技术创新或企业进入。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/06_china_ai_policy/Xie_Luo_Tan_AI_Pilot_Zones_ESG_2025.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:xie_luo_tan_2025"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:xie_luo_tan_2025">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - AI Pilot Zones and ESG</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/06_china_ai_policy/Xie_Luo_Tan_AI_Pilot_Zones_ESG_2025.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:guerzoni_raiteri_2015">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>Demand-Side vs. Supply-Side Technology Policies: Hidden Treatment and New Empirical Evidence on the Policy Mix</dc:title>
+    <dc:creator>Guerzoni</dc:creator>
+    <dc:creator>Raiteri</dc:creator>
+    <dc:date>2015</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>01 AI政策对创业与企业进入</dc:subject>
+    <z:abstractNote>需求侧技术政策与供给侧技术政策在创新促进上有何不同？ 需求侧政策，尤其创新性公共采购等工具，可以显著影响创新，不应被视为供给侧补贴的附属物。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/05_demand_side_scenario_policy/Guerzoni_Raiteri_Demand_vs_Supply_Side_Technology_Policies_2015.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:guerzoni_raiteri_2015"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:guerzoni_raiteri_2015">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - Demand-Side vs. Supply-Side Technology Policies: Hidden Treatment and New Empirical Evidence on the Policy Mix</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/05_demand_side_scenario_policy/Guerzoni_Raiteri_Demand_vs_Supply_Side_Technology_Policies_2015.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:monteiro_hlacs_boechat_oecd_2024">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>Public Procurement and Public Sector Innovation</dc:title>
+    <dc:creator>Monteiro</dc:creator>
+    <dc:creator>Hlacs</dc:creator>
+    <dc:creator>Boechat</dc:creator>
+    <dc:creator>OECD</dc:creator>
+    <dc:date>2024</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>01 AI政策对创业与企业进入</dc:subject>
+    <z:abstractNote>公共采购如何促进公共部门创新？ 公共采购可以通过需求定义、试点、采购设计和政府客户角色促进创新扩散。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/05_demand_side_scenario_policy/Monteiro_Hlacs_Boechat_Public_Procurement_Public_Sector_Innovation_OECD_2024.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:monteiro_hlacs_boechat_oecd_2024"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:monteiro_hlacs_boechat_oecd_2024">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - Public Procurement and Public Sector Innovation</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/05_demand_side_scenario_policy/Monteiro_Hlacs_Boechat_Public_Procurement_Public_Sector_Innovation_OECD_2024.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:raiteri_2015">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>A Time to Nourish? Evaluating the Impact of Public Procurement on Technological Generality through Patent Data</dc:title>
+    <dc:creator>Raiteri</dc:creator>
+    <dc:date>2015</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>01 AI政策对创业与企业进入</dc:subject>
+    <z:abstractNote>公共采购是否通过需求拉动和认证效应影响技术创新？ 公共采购不仅提供需求，也可能通过认证和背书机制影响创新方向和技术通用性。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/05_demand_side_scenario_policy/Raiteri_A_Time_To_Nourish_Public_Procurement_Technological_Generality_2015WP.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:raiteri_2015"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:raiteri_2015">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - A Time to Nourish? Evaluating the Impact of Public Procurement on Technological Generality through Patent Data</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/05_demand_side_scenario_policy/Raiteri_A_Time_To_Nourish_Public_Procurement_Technological_Generality_2015WP.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:westermann_klassen_2025">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>Breaking Tech Monopolies: Public Procurement and SME Innovation</dc:title>
+    <dc:creator>Westermann</dc:creator>
+    <dc:creator>Klassen</dc:creator>
+    <dc:date>2025</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>01 AI政策对创业与企业进入</dc:subject>
+    <z:abstractNote>公共采购能否帮助中小企业创新并突破大企业技术垄断？ 该文关注公共采购设计与中小企业创新机会，适合理解小企业如何响应政府需求。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/05_demand_side_scenario_policy/Westermann_Klassen_Breaking_Tech_Monopolies_Public_Procurement_SME_Innovation_2025.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:westermann_klassen_2025"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:westermann_klassen_2025">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - Breaking Tech Monopolies: Public Procurement and SME Innovation</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/05_demand_side_scenario_policy/Westermann_Klassen_Breaking_Tech_Monopolies_Public_Procurement_SME_Innovation_2025.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:vanwinden_carvalho_2019">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>Intermediation in Public Procurement of Innovation: Startup-in-Residence</dc:title>
+    <dc:creator>van Winden</dc:creator>
+    <dc:creator>Carvalho</dc:creator>
+    <dc:date>2019</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>01 AI政策对创业与企业进入</dc:subject>
+    <z:abstractNote>Startup-in-Residence 如何连接城市挑战和初创企业？ 中介机制能把政府需求翻译为创业机会，并通过信任、匹配、试点和采购转换连接初创企业。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/05_demand_side_scenario_policy/vanWinden_Carvalho_Startup_in_Residence_Intermediation_2019.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:vanwinden_carvalho_2019"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:vanwinden_carvalho_2019">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - Intermediation in Public Procurement of Innovation: Startup-in-Residence</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/05_demand_side_scenario_policy/vanWinden_Carvalho_Startup_in_Residence_Intermediation_2019.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:bracht_mahieu_vanhaverbeke_2024">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>The Signaling Value of Legal Form in Entrepreneurial Debt Financing</dc:title>
+    <dc:creator>Bracht</dc:creator>
+    <dc:creator>Mahieu</dc:creator>
+    <dc:creator>Vanhaverbeke</dc:creator>
+    <dc:date>2024</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>02 一人公司与法律组织形式</dc:subject>
+    <z:abstractNote>创业企业的法律形式是否会向债权人传递风险信号？ 低资本有限责任法律形式可能被债权人视为风险信号，进而影响债务融资可得性。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/03_legal_form_opc/Bracht_Mahieu_Vanhaverbeke_Legal_Form_Debt_Financing_JBV_2024.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:bracht_mahieu_vanhaverbeke_2024"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:bracht_mahieu_vanhaverbeke_2024">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - The Signaling Value of Legal Form in Entrepreneurial Debt Financing</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/03_legal_form_opc/Bracht_Mahieu_Vanhaverbeke_Legal_Form_Debt_Financing_JBV_2024.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:chen_yitong_2024">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>一人公司中举证责任倒置规则的存废与演进</dc:title>
+    <dc:creator>陈怡彤等</dc:creator>
+    <dc:date>2024</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>02 一人公司与法律组织形式</dc:subject>
+    <z:abstractNote>一人公司中股东财产独立举证责任倒置规则应如何存废和演进？ 围绕一人公司财产混同风险和债权人保护，讨论举证责任倒置规则的必要性、边界和新法下的调整。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/03_legal_form_opc/ChenYitong_etal_一人公司中举证责任倒置规则的存废与演进_2024.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:chen_yitong_2024"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:chen_yitong_2024">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - 一人公司中举证责任倒置规则的存废与演进</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/03_legal_form_opc/ChenYitong_etal_%E4%B8%80%E4%BA%BA%E5%85%AC%E5%8F%B8%E4%B8%AD%E4%B8%BE%E8%AF%81%E8%B4%A3%E4%BB%BB%E5%80%92%E7%BD%AE%E8%A7%84%E5%88%99%E7%9A%84%E5%AD%98%E5%BA%9F%E4%B8%8E%E6%BC%94%E8%BF%9B_2024.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:edmark_gordon_2013">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>The Choice of Organizational Form by Closely-Held Firms in Sweden</dc:title>
+    <dc:creator>Edmark</dc:creator>
+    <dc:creator>Gordon</dc:creator>
+    <dc:date>2013</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>02 一人公司与法律组织形式</dc:subject>
+    <z:abstractNote>closely-held firms 为什么选择公司制或非公司制组织形式？ 组织形式选择受到税收、有限责任、外部融资、最低资本和法律成本共同影响。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/03_legal_form_opc/Edmark_Gordon_Choice_Organizational_Form_Sweden_2012WP.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:edmark_gordon_2013"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:edmark_gordon_2013">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - The Choice of Organizational Form by Closely-Held Firms in Sweden</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/03_legal_form_opc/Edmark_Gordon_Choice_Organizational_Form_Sweden_2012WP.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:gordon_mackiemason_1994">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>Tax Distortions to the Choice of Organizational Form</dc:title>
+    <dc:creator>Gordon</dc:creator>
+    <dc:creator>MacKie-Mason</dc:creator>
+    <dc:date>1994</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>02 一人公司与法律组织形式</dc:subject>
+    <z:abstractNote>税制如何扭曲企业组织形式选择？ 不同组织形式面临的税负差异会系统性影响企业选择公司制还是非公司制。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/03_legal_form_opc/Gordon_MacKieMason_Tax_Distortions_Organizational_Form_EconWPA_1994.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:gordon_mackiemason_1994"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:gordon_mackiemason_1994">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - Tax Distortions to the Choice of Organizational Form</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/03_legal_form_opc/Gordon_MacKieMason_Tax_Distortions_Organizational_Form_EconWPA_1994.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:guo_wu_2024">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>新公司法视域下一人公司财产独立证明</dc:title>
+    <dc:creator>郭泽泽</dc:creator>
+    <dc:creator>吴嘉悦</dc:creator>
+    <dc:date>2024</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>02 一人公司与法律组织形式</dc:subject>
+    <z:abstractNote>新公司法下，一人公司或只有一个股东的公司如何证明财产独立？ 围绕财产独立证明的标准、责任边界和债权人保护展开，强调一人公司仍有严格责任约束。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/03_legal_form_opc/GuoZeze_WuJiayue_新公司法视域下一人公司财产独立证明_2024.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:guo_wu_2024"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:guo_wu_2024">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - 新公司法视域下一人公司财产独立证明</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/03_legal_form_opc/GuoZeze_WuJiayue_%E6%96%B0%E5%85%AC%E5%8F%B8%E6%B3%95%E8%A7%86%E5%9F%9F%E4%B8%8B%E4%B8%80%E4%BA%BA%E5%85%AC%E5%8F%B8%E8%B4%A2%E4%BA%A7%E7%8B%AC%E7%AB%8B%E8%AF%81%E6%98%8E_2024.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:li_huan_2023">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>一人公司的立法演进与司法驱动</dc:title>
+    <dc:creator>李欢</dc:creator>
+    <dc:date>2023</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>02 一人公司与法律组织形式</dc:subject>
+    <z:abstractNote>中国一人公司制度如何在立法和司法实践中演进？ 一人公司制度从严格限制逐步走向一般化，但司法上仍围绕财产独立、人格混同和债权人保护形成约束。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/03_legal_form_opc/Li_Huan_One_Member_Company_Legislative_Evolution_Judicial_Drive_2023.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:li_huan_2023"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:li_huan_2023">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - 一人公司的立法演进与司法驱动</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/03_legal_form_opc/Li_Huan_One_Member_Company_Legislative_Evolution_Judicial_Drive_2023.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:qu_xiaotong_2024">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>公司法人格否认规则的适用泛化及其限缩</dc:title>
+    <dc:creator>曲晓彤</dc:creator>
+    <dc:date>2024</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>02 一人公司与法律组织形式</dc:subject>
+    <z:abstractNote>公司法人格否认规则是否被过度适用，如何限缩？ 讨论人格否认规则的边界，避免因保护债权人而过度击穿公司独立人格。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/03_legal_form_opc/QuXiaotong_公司法人格否认规则的适用泛化及其限缩_2024.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:qu_xiaotong_2024"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:qu_xiaotong_2024">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - 公司法人格否认规则的适用泛化及其限缩</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/03_legal_form_opc/QuXiaotong_%E5%85%AC%E5%8F%B8%E6%B3%95%E4%BA%BA%E6%A0%BC%E5%90%A6%E8%AE%A4%E8%A7%84%E5%88%99%E7%9A%84%E9%80%82%E7%94%A8%E6%B3%9B%E5%8C%96%E5%8F%8A%E5%85%B6%E9%99%90%E7%BC%A9_2024.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:rattaphan_lertnuwat_2016">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>Creditors' Rights in Single Member Companies</dc:title>
+    <dc:creator>Rattaphan</dc:creator>
+    <dc:creator>Lertnuwat</dc:creator>
+    <dc:date>2016</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>02 一人公司与法律组织形式</dc:subject>
+    <z:abstractNote>单一成员公司中债权人权利应如何保护？ 单一股东控制会提高财产混同和有限责任滥用风险，因此需要更明确的债权人保护机制。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/03_legal_form_opc/Rattaphan_Lertnuwat_Creditors_Rights_Single_Member_Companies_2016.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:rattaphan_lertnuwat_2016"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:rattaphan_lertnuwat_2016">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - Creditors' Rights in Single Member Companies</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/03_legal_form_opc/Rattaphan_Lertnuwat_Creditors_Rights_Single_Member_Companies_2016.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:smith_miller_2023">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>Taxing Business Owner-Managers and Legal Form</dc:title>
+    <dc:creator>Smith</dc:creator>
+    <dc:creator>Miller</dc:creator>
+    <dc:date>2023</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>02 一人公司与法律组织形式</dc:subject>
+    <z:abstractNote>企业所有者经理人的税收待遇如何影响法律形式选择？ owner-manager 的税制安排会影响小企业法律形式和收入组织方式。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/03_legal_form_opc/Smith_Miller_Taxing_Business_Owner_Managers_Legal_Form_2023.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:smith_miller_2023"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:smith_miller_2023">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - Taxing Business Owner-Managers and Legal Form</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/03_legal_form_opc/Smith_Miller_Taxing_Business_Owner_Managers_Legal_Form_2023.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:becht_mayer_wagner_2008">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>Where Do Firms Incorporate?</dc:title>
+    <dc:creator>Becht</dc:creator>
+    <dc:creator>Mayer</dc:creator>
+    <dc:creator>Wagner</dc:creator>
+    <dc:date>2008</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>02 一人公司与法律组织形式</dc:subject>
+    <z:abstractNote>企业为何在特定司法辖区注册成立？ 公司注册地选择受法律环境、公司法竞争、税制和制度成本影响。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/07_background_lower_priority/Becht_Mayer_Wagner_Where_Do_Firms_Incorporate_2008.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:becht_mayer_wagner_2008"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:becht_mayer_wagner_2008">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - Where Do Firms Incorporate?</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/07_background_lower_priority/Becht_Mayer_Wagner_Where_Do_Firms_Incorporate_2008.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:braun_eidenmuller_engert_hornuf_2013">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>Does Charter Competition Foster Entrepreneurship? A Difference-in-Difference Approach to European Company Law Reforms</dc:title>
+    <dc:creator>Braun</dc:creator>
+    <dc:creator>Eidenmüller</dc:creator>
+    <dc:creator>Engert</dc:creator>
+    <dc:creator>Hornuf</dc:creator>
+    <dc:date>2013</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>02 一人公司与法律组织形式</dc:subject>
+    <z:abstractNote>公司法竞争和公司法改革是否促进创业？ 欧洲公司法改革和低成本有限责任形式可能影响创业和注册选择。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/04_entry_deregulation_company_law/Braun_Eidenmuller_Engert_Hornuf_Charter_Competition_Entrepreneurship_2013.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:braun_eidenmuller_engert_hornuf_2013"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:braun_eidenmuller_engert_hornuf_2013">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - Does Charter Competition Foster Entrepreneurship? A Difference-in-Difference Approach to European Company Law Reforms</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/04_entry_deregulation_company_law/Braun_Eidenmuller_Engert_Hornuf_Charter_Competition_Entrepreneurship_2013.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:cai_ai_cofounder_2025">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>AI as “Co-founder”: GenAI for Entrepreneurship</dc:title>
+    <dc:creator>Cai et al.</dc:creator>
+    <dc:date>2025</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>03 AI技术与创业进入</dc:subject>
+    <z:abstractNote>ChatGPT 发布后，GenAI 是否促进中国新企业进入，并改变企业规模和团队结构？ GenAI 促进小企业进入，增量企业注册资本更小、股东数更少、创始团队更小，效应在潜在 AI 应用行业、融资需求弱和首次创业者中更强。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/02_genai_solo_entry/Cai_etal_AI_as_Cofounder_GenAI_Entrepreneurship_arXiv.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:cai_ai_cofounder_2025"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:cai_ai_cofounder_2025">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - AI as “Co-founder”: GenAI for Entrepreneurship</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/02_genai_solo_entry/Cai_etal_AI_as_Cofounder_GenAI_Entrepreneurship_arXiv.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:generative_ai_solo_entrepreneurship">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>Generative AI Fuels Solo Entrepreneurship, but Teams Still Lead at the Top</dc:title>
+    <dc:creator>Kim et al.</dc:creator>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>03 AI技术与创业进入</dc:subject>
+    <z:abstractNote>生成式 AI 是否促进个人创业？个人创业项目的质量表现如何？ GenAI 降低 solo entry 门槛，个人创业增加；但高质量项目仍常由团队主导。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/02_genai_solo_entry/Generative_AI_Fuels_Solo_Entrepreneurship.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:generative_ai_solo_entrepreneurship"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:generative_ai_solo_entrepreneurship">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - Generative AI Fuels Solo Entrepreneurship, but Teams Still Lead at the Top</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/02_genai_solo_entry/Generative_AI_Fuels_Solo_Entrepreneurship.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:ai_as_cofounder_duplicate">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>AI as Co-founder: GenAI for Entrepreneurship</dc:title>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>03 AI技术与创业进入</dc:subject>
+    <z:abstractNote>同样围绕 GenAI 是否作为创业共同创始人发挥作用。 本地文件名显示与 Cai et al. 主题高度重合，可能是同一文献的不同版本或重复保存。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/02_genai_solo_entry/AI_as_Cofounder_GenAI_for_Entrepreneurship.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:ai_as_cofounder_duplicate"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:ai_as_cofounder_duplicate">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - AI as Co-founder: GenAI for Entrepreneurship</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/02_genai_solo_entry/AI_as_Cofounder_GenAI_for_Entrepreneurship.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:azoulay_krieger_nagaraj_2024">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>Old Moats, New Models</dc:title>
+    <dc:creator>Azoulay</dc:creator>
+    <dc:creator>Krieger</dc:creator>
+    <dc:creator>Nagaraj</dc:creator>
+    <dc:date>2024</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>03 AI技术与创业进入</dc:subject>
+    <z:abstractNote>新模型或 AI 技术如何改变创业机会和既有企业护城河？ 该文从创业生态和技术机会角度讨论新 AI 模型对进入壁垒、竞争优势和创业机会的影响。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/02_genai_solo_entry/Azoulay_Krieger_Nagaraj_Old_Moats_New_Models_NBER_2024.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:azoulay_krieger_nagaraj_2024"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:azoulay_krieger_nagaraj_2024">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - Old Moats, New Models</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/02_genai_solo_entry/Azoulay_Krieger_Nagaraj_Old_Moats_New_Models_NBER_2024.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:gallacher_ai_exposure">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>Firm Entry and AI Exposure in US Industries</dc:title>
+    <dc:creator>Gallacher</dc:creator>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>03 AI技术与创业进入</dc:subject>
+    <z:abstractNote>行业 AI 暴露是否影响美国行业层面的 firm entry？ 该文从行业 AI 暴露角度研究 AI 对企业进入的影响，是技术暴露 × 创业进入的直接近邻。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/02_genai_solo_entry/Gallacher_Firm_Entry_AI_Exposure_US_Industries.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:gallacher_ai_exposure"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:gallacher_ai_exposure">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - Firm Entry and AI Exposure in US Industries</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/02_genai_solo_entry/Gallacher_Firm_Entry_AI_Exposure_US_Industries.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:ardagna_lusardi_2009">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>Heterogeneity in the Effect of Regulation on Entrepreneurship and Entry Size</dc:title>
+    <dc:creator>Ardagna</dc:creator>
+    <dc:creator>Lusardi</dc:creator>
+    <dc:date>2009</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>04 进入规制与注册改革背景</dc:subject>
+    <z:abstractNote>规制对不同人群创业和进入规模的影响是否异质？ 创业规制影响并非平均作用，不同群体、行业和进入规模可能有不同反应。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/04_entry_deregulation_company_law/Ardagna_Lusardi_Heterogeneity_Regulation_Entrepreneurship_NBER_2009.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:ardagna_lusardi_2009"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:ardagna_lusardi_2009">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - Heterogeneity in the Effect of Regulation on Entrepreneurship and Entry Size</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/04_entry_deregulation_company_law/Ardagna_Lusardi_Heterogeneity_Regulation_Entrepreneurship_NBER_2009.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:bacher_fagereng_ring_wold_2025">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>Regulating Entrepreneurship: Capital Requirements and Firm Creation</dc:title>
+    <dc:creator>Bacher</dc:creator>
+    <dc:creator>Fagereng</dc:creator>
+    <dc:creator>Ring</dc:creator>
+    <dc:creator>Wold</dc:creator>
+    <dc:date>2025</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>04 进入规制与注册改革背景</dc:subject>
+    <z:abstractNote>最低资本要求如何影响创业和企业创建？ 资本要求会影响进入门槛、创业者选择和新企业结构。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/04_entry_deregulation_company_law/Bacher_Fagereng_Ring_Wold_Regulating_Entrepreneurship_Capital_Requirements_2025.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:bacher_fagereng_ring_wold_2025"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:bacher_fagereng_ring_wold_2025">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - Regulating Entrepreneurship: Capital Requirements and Firm Creation</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/04_entry_deregulation_company_law/Bacher_Fagereng_Ring_Wold_Regulating_Entrepreneurship_Capital_Requirements_2025.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:barwick_chen_li_zhang_2025">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>Entry Deregulation, Market Turnover, and Efficiency: China's Business Registration Reform</dc:title>
+    <dc:creator>Barwick</dc:creator>
+    <dc:creator>Chen</dc:creator>
+    <dc:creator>Li</dc:creator>
+    <dc:creator>Zhang</dc:creator>
+    <dc:date>2025</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>04 进入规制与注册改革背景</dc:subject>
+    <z:abstractNote>中国商事登记改革如何影响企业进入、退出、市场更替和效率？ 登记改革促进市场更替并影响配置效率，是中国进入规制改革的核心近邻。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/04_entry_deregulation_company_law/Barwick_Chen_Li_Zhang_Entry_Deregulation_China_Business_Registration_Reform_2025.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:barwick_chen_li_zhang_2025"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:barwick_chen_li_zhang_2025">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - Entry Deregulation, Market Turnover, and Efficiency: China's Business Registration Reform</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/04_entry_deregulation_company_law/Barwick_Chen_Li_Zhang_Entry_Deregulation_China_Business_Registration_Reform_2025.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:branstetter_lima_taylor_venancio_2010">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>Do Entry Regulations Deter Entrepreneurship and Job Creation? Evidence from Recent Reforms in Portugal</dc:title>
+    <dc:creator>Branstetter</dc:creator>
+    <dc:creator>Lima</dc:creator>
+    <dc:creator>Taylor</dc:creator>
+    <dc:creator>Venâncio</dc:creator>
+    <dc:date>2010</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>04 进入规制与注册改革背景</dc:subject>
+    <z:abstractNote>葡萄牙进入规制改革是否促进创业和就业创造？ 放松进入规制提升企业创建和就业，但进入增量往往偏向更小、更边际化的企业。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/04_entry_deregulation_company_law/Branstetter_Lima_Taylor_Venancio_Entry_Regulations_Portugal_NBER_2010.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:branstetter_lima_taylor_venancio_2010"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:branstetter_lima_taylor_venancio_2010">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - Do Entry Regulations Deter Entrepreneurship and Job Creation? Evidence from Recent Reforms in Portugal</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/04_entry_deregulation_company_law/Branstetter_Lima_Taylor_Venancio_Entry_Regulations_Portugal_NBER_2010.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:bruhn_2011">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>License to Sell: The Effect of Business Registration Reform on Entrepreneurial Activity in Mexico</dc:title>
+    <dc:creator>Bruhn</dc:creator>
+    <dc:date>2011</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>04 进入规制与注册改革背景</dc:subject>
+    <z:abstractNote>墨西哥企业登记改革是否提升创业活动？ 一站式登记改革提高注册企业数量和工资就业，但不一定大规模推动存量非正规主体转正。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/04_entry_deregulation_company_law/Bruhn_License_To_Sell_Business_Registration_Reform_Mexico_2011.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:bruhn_2011"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:bruhn_2011">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - License to Sell: The Effect of Business Registration Reform on Entrepreneurial Activity in Mexico</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/04_entry_deregulation_company_law/Bruhn_License_To_Sell_Business_Registration_Reform_Mexico_2011.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:cheng_ding_liu_2024">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>Entry Deregulation and Minimum Capital Requirements in China</dc:title>
+    <dc:creator>Cheng</dc:creator>
+    <dc:creator>Ding</dc:creator>
+    <dc:creator>Liu</dc:creator>
+    <dc:date>2024</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>04 进入规制与注册改革背景</dc:subject>
+    <z:abstractNote>取消最低实缴资本要求是放松进入门槛，还是移除了有价值的质量筛选？ 该文研究中国最低资本改革对进入、就业、企业组成和市场效率的影响，并关注 single-shareholder firm 相关异质性。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/04_entry_deregulation_company_law/Cheng_Ding_Liu_Entry_Deregulation_Minimum_Capital_China_2024.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:cheng_ding_liu_2024"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:cheng_ding_liu_2024">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - Entry Deregulation and Minimum Capital Requirements in China</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/04_entry_deregulation_company_law/Cheng_Ding_Liu_Entry_Deregulation_Minimum_Capital_China_2024.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:cui_wei_rc_reform">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>Unleashing Mass Entrepreneurship: Evidence from China's Registered Capital Reform</dc:title>
+    <dc:creator>Cui</dc:creator>
+    <dc:creator>Wei</dc:creator>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>04 进入规制与注册改革背景</dc:subject>
+    <z:abstractNote>中国注册资本制度改革是否释放大众创业？ 该文聚焦注册资本改革对创业进入的影响。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/04_entry_deregulation_company_law/Cui_Wei_Unleashing_Mass_Entrepreneurship_China_RC_Reform.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:cui_wei_rc_reform"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:cui_wei_rc_reform">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - Unleashing Mass Entrepreneurship: Evidence from China's Registered Capital Reform</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/04_entry_deregulation_company_law/Cui_Wei_Unleashing_Mass_Entrepreneurship_China_RC_Reform.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:djankov_2000">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>The Regulation of Entry</dc:title>
+    <dc:creator>Djankov</dc:creator>
+    <dc:creator>La Porta</dc:creator>
+    <dc:creator>Lopez-de-Silanes</dc:creator>
+    <dc:creator>Shleifer</dc:creator>
+    <dc:date>2000</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>04 进入规制与注册改革背景</dc:subject>
+    <z:abstractNote>各国企业进入规制与腐败、非正规经济和市场效率有何关系？ 更重的进入规制通常与更多腐败、更高非正规经济和更差市场结果相关。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/04_entry_deregulation_company_law/Djankov_LaPorta_LopezDeSilanes_Shleifer_Regulation_of_Entry_NBER_2000.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:djankov_2000"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:djankov_2000">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - The Regulation of Entry</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/04_entry_deregulation_company_law/Djankov_LaPorta_LopezDeSilanes_Shleifer_Regulation_of_Entry_NBER_2000.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:kaplan_piedra_seira_2011">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>Entry Regulation and Business Startups: Evidence from Mexico</dc:title>
+    <dc:creator>Kaplan</dc:creator>
+    <dc:creator>Piedra</dc:creator>
+    <dc:creator>Seira</dc:creator>
+    <dc:date>2011</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>04 进入规制与注册改革背景</dc:subject>
+    <z:abstractNote>降低企业开办程序和成本是否促进新企业创建？ 墨西哥登记改革提供了进入规制影响创业启动的证据。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/04_entry_deregulation_company_law/Kaplan_Piedra_Seira_Entry_Regulation_Business_Startups_Mexico_2011.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:kaplan_piedra_seira_2011"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:kaplan_piedra_seira_2011">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - Entry Regulation and Business Startups: Evidence from Mexico</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/04_entry_deregulation_company_law/Kaplan_Piedra_Seira_Entry_Regulation_Business_Startups_Mexico_2011.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:klapper_laeven_rajan_2004">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>Entry Regulation as a Barrier to Entrepreneurship</dc:title>
+    <dc:creator>Klapper</dc:creator>
+    <dc:creator>Laeven</dc:creator>
+    <dc:creator>Rajan</dc:creator>
+    <dc:date>2004</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>04 进入规制与注册改革背景</dc:subject>
+    <z:abstractNote>进入规制是否尤其压制天然进入率高的行业？ 进入规制对天然进入率高行业的抑制更明显，说明制度摩擦和行业进入倾向存在交互作用。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/04_entry_deregulation_company_law/Klapper_Laeven_Rajan_Entry_Regulation_Barrier_Entrepreneurship_NBER_2004.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:klapper_laeven_rajan_2004"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:klapper_laeven_rajan_2004">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - Entry Regulation as a Barrier to Entrepreneurship</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/04_entry_deregulation_company_law/Klapper_Laeven_Rajan_Entry_Regulation_Barrier_Entrepreneurship_NBER_2004.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:demel_mckenzie_woodruff_2012">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>The Demand for, and Consequences of, Formalization among Informal Firms in Sri Lanka</dc:title>
+    <dc:creator>De Mel</dc:creator>
+    <dc:creator>McKenzie</dc:creator>
+    <dc:creator>Woodruff</dc:creator>
+    <dc:date>2012</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>04 进入规制与注册改革背景</dc:subject>
+    <z:abstractNote>非正规企业是否愿意正规化，正规化后有什么后果？ 正规化政策的效果有限且异质，降低注册成本不一定自动让大量非正规企业转正。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/07_background_lower_priority/DeMel_McKenzie_Woodruff_Formalization_Sri_Lanka_NBER_2012.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:demel_mckenzie_woodruff_2012"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:demel_mckenzie_woodruff_2012">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - The Demand for, and Consequences of, Formalization among Informal Firms in Sri Lanka</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/07_background_lower_priority/DeMel_McKenzie_Woodruff_Formalization_Sri_Lanka_NBER_2012.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:mckenzie_sakho_2010">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>Does It Pay Firms to Register for Taxes?</dc:title>
+    <dc:creator>McKenzie</dc:creator>
+    <dc:creator>Sakho</dc:creator>
+    <dc:date>2010</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>04 进入规制与注册改革背景</dc:subject>
+    <z:abstractNote>企业正规注册和纳税是否带来净收益？ 正规化收益高度异质，部分企业受益，部分企业可能只承担成本。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/07_background_lower_priority/McKenzie_Sakho_Does_It_Pay_Register_Taxes_2010.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:mckenzie_sakho_2010"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:mckenzie_sakho_2010">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - Does It Pay Firms to Register for Taxes?</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/07_background_lower_priority/McKenzie_Sakho_Does_It_Pay_Register_Taxes_2010.pdf"/>
+  </rdf:Description>
+</rdf:RDF>

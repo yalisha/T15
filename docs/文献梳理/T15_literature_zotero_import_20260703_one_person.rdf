@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:link="http://purl.org/rss/1.0/modules/link/"
+  xmlns:z="http://www.zotero.org/namespaces/export#"
+>
+  <rdf:Description rdf:about="urn:t15:paper:bracht_mahieu_vanhaverbeke_2024">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>The Signaling Value of Legal Form in Entrepreneurial Debt Financing</dc:title>
+    <dc:creator>Bracht</dc:creator>
+    <dc:creator>Mahieu</dc:creator>
+    <dc:creator>Vanhaverbeke</dc:creator>
+    <dc:date>2024</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>02 一人公司与法律组织形式</dc:subject>
+    <z:abstractNote>创业企业的法律形式是否会向债权人传递风险信号？ 低资本有限责任法律形式可能被债权人视为风险信号，进而影响债务融资可得性。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/03_legal_form_opc/Bracht_Mahieu_Vanhaverbeke_Legal_Form_Debt_Financing_JBV_2024.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:bracht_mahieu_vanhaverbeke_2024"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:bracht_mahieu_vanhaverbeke_2024">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - The Signaling Value of Legal Form in Entrepreneurial Debt Financing</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/03_legal_form_opc/Bracht_Mahieu_Vanhaverbeke_Legal_Form_Debt_Financing_JBV_2024.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:chen_yitong_2024">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>一人公司中举证责任倒置规则的存废与演进</dc:title>
+    <dc:creator>陈怡彤等</dc:creator>
+    <dc:date>2024</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>02 一人公司与法律组织形式</dc:subject>
+    <z:abstractNote>一人公司中股东财产独立举证责任倒置规则应如何存废和演进？ 围绕一人公司财产混同风险和债权人保护，讨论举证责任倒置规则的必要性、边界和新法下的调整。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/03_legal_form_opc/ChenYitong_etal_一人公司中举证责任倒置规则的存废与演进_2024.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:chen_yitong_2024"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:chen_yitong_2024">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - 一人公司中举证责任倒置规则的存废与演进</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/03_legal_form_opc/ChenYitong_etal_%E4%B8%80%E4%BA%BA%E5%85%AC%E5%8F%B8%E4%B8%AD%E4%B8%BE%E8%AF%81%E8%B4%A3%E4%BB%BB%E5%80%92%E7%BD%AE%E8%A7%84%E5%88%99%E7%9A%84%E5%AD%98%E5%BA%9F%E4%B8%8E%E6%BC%94%E8%BF%9B_2024.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:edmark_gordon_2013">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>The Choice of Organizational Form by Closely-Held Firms in Sweden</dc:title>
+    <dc:creator>Edmark</dc:creator>
+    <dc:creator>Gordon</dc:creator>
+    <dc:date>2013</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>02 一人公司与法律组织形式</dc:subject>
+    <z:abstractNote>closely-held firms 为什么选择公司制或非公司制组织形式？ 组织形式选择受到税收、有限责任、外部融资、最低资本和法律成本共同影响。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/03_legal_form_opc/Edmark_Gordon_Choice_Organizational_Form_Sweden_2012WP.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:edmark_gordon_2013"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:edmark_gordon_2013">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - The Choice of Organizational Form by Closely-Held Firms in Sweden</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/03_legal_form_opc/Edmark_Gordon_Choice_Organizational_Form_Sweden_2012WP.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:gordon_mackiemason_1994">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>Tax Distortions to the Choice of Organizational Form</dc:title>
+    <dc:creator>Gordon</dc:creator>
+    <dc:creator>MacKie-Mason</dc:creator>
+    <dc:date>1994</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>02 一人公司与法律组织形式</dc:subject>
+    <z:abstractNote>税制如何扭曲企业组织形式选择？ 不同组织形式面临的税负差异会系统性影响企业选择公司制还是非公司制。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/03_legal_form_opc/Gordon_MacKieMason_Tax_Distortions_Organizational_Form_EconWPA_1994.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:gordon_mackiemason_1994"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:gordon_mackiemason_1994">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - Tax Distortions to the Choice of Organizational Form</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/03_legal_form_opc/Gordon_MacKieMason_Tax_Distortions_Organizational_Form_EconWPA_1994.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:guo_wu_2024">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>新公司法视域下一人公司财产独立证明</dc:title>
+    <dc:creator>郭泽泽</dc:creator>
+    <dc:creator>吴嘉悦</dc:creator>
+    <dc:date>2024</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>02 一人公司与法律组织形式</dc:subject>
+    <z:abstractNote>新公司法下，一人公司或只有一个股东的公司如何证明财产独立？ 围绕财产独立证明的标准、责任边界和债权人保护展开，强调一人公司仍有严格责任约束。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/03_legal_form_opc/GuoZeze_WuJiayue_新公司法视域下一人公司财产独立证明_2024.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:guo_wu_2024"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:guo_wu_2024">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - 新公司法视域下一人公司财产独立证明</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/03_legal_form_opc/GuoZeze_WuJiayue_%E6%96%B0%E5%85%AC%E5%8F%B8%E6%B3%95%E8%A7%86%E5%9F%9F%E4%B8%8B%E4%B8%80%E4%BA%BA%E5%85%AC%E5%8F%B8%E8%B4%A2%E4%BA%A7%E7%8B%AC%E7%AB%8B%E8%AF%81%E6%98%8E_2024.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:li_huan_2023">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>一人公司的立法演进与司法驱动</dc:title>
+    <dc:creator>李欢</dc:creator>
+    <dc:date>2023</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>02 一人公司与法律组织形式</dc:subject>
+    <z:abstractNote>中国一人公司制度如何在立法和司法实践中演进？ 一人公司制度从严格限制逐步走向一般化，但司法上仍围绕财产独立、人格混同和债权人保护形成约束。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/03_legal_form_opc/Li_Huan_One_Member_Company_Legislative_Evolution_Judicial_Drive_2023.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:li_huan_2023"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:li_huan_2023">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - 一人公司的立法演进与司法驱动</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/03_legal_form_opc/Li_Huan_One_Member_Company_Legislative_Evolution_Judicial_Drive_2023.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:qu_xiaotong_2024">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>公司法人格否认规则的适用泛化及其限缩</dc:title>
+    <dc:creator>曲晓彤</dc:creator>
+    <dc:date>2024</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>02 一人公司与法律组织形式</dc:subject>
+    <z:abstractNote>公司法人格否认规则是否被过度适用，如何限缩？ 讨论人格否认规则的边界，避免因保护债权人而过度击穿公司独立人格。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/03_legal_form_opc/QuXiaotong_公司法人格否认规则的适用泛化及其限缩_2024.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:qu_xiaotong_2024"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:qu_xiaotong_2024">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - 公司法人格否认规则的适用泛化及其限缩</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/03_legal_form_opc/QuXiaotong_%E5%85%AC%E5%8F%B8%E6%B3%95%E4%BA%BA%E6%A0%BC%E5%90%A6%E8%AE%A4%E8%A7%84%E5%88%99%E7%9A%84%E9%80%82%E7%94%A8%E6%B3%9B%E5%8C%96%E5%8F%8A%E5%85%B6%E9%99%90%E7%BC%A9_2024.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:rattaphan_lertnuwat_2016">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>Creditors' Rights in Single Member Companies</dc:title>
+    <dc:creator>Rattaphan</dc:creator>
+    <dc:creator>Lertnuwat</dc:creator>
+    <dc:date>2016</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>02 一人公司与法律组织形式</dc:subject>
+    <z:abstractNote>单一成员公司中债权人权利应如何保护？ 单一股东控制会提高财产混同和有限责任滥用风险，因此需要更明确的债权人保护机制。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/03_legal_form_opc/Rattaphan_Lertnuwat_Creditors_Rights_Single_Member_Companies_2016.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:rattaphan_lertnuwat_2016"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:rattaphan_lertnuwat_2016">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - Creditors' Rights in Single Member Companies</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/03_legal_form_opc/Rattaphan_Lertnuwat_Creditors_Rights_Single_Member_Companies_2016.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:smith_miller_2023">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>Taxing Business Owner-Managers and Legal Form</dc:title>
+    <dc:creator>Smith</dc:creator>
+    <dc:creator>Miller</dc:creator>
+    <dc:date>2023</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>02 一人公司与法律组织形式</dc:subject>
+    <z:abstractNote>企业所有者经理人的税收待遇如何影响法律形式选择？ owner-manager 的税制安排会影响小企业法律形式和收入组织方式。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/03_legal_form_opc/Smith_Miller_Taxing_Business_Owner_Managers_Legal_Form_2023.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:smith_miller_2023"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:smith_miller_2023">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - Taxing Business Owner-Managers and Legal Form</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/03_legal_form_opc/Smith_Miller_Taxing_Business_Owner_Managers_Legal_Form_2023.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:becht_mayer_wagner_2008">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>Where Do Firms Incorporate?</dc:title>
+    <dc:creator>Becht</dc:creator>
+    <dc:creator>Mayer</dc:creator>
+    <dc:creator>Wagner</dc:creator>
+    <dc:date>2008</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>02 一人公司与法律组织形式</dc:subject>
+    <z:abstractNote>企业为何在特定司法辖区注册成立？ 公司注册地选择受法律环境、公司法竞争、税制和制度成本影响。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/07_background_lower_priority/Becht_Mayer_Wagner_Where_Do_Firms_Incorporate_2008.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:becht_mayer_wagner_2008"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:becht_mayer_wagner_2008">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - Where Do Firms Incorporate?</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/07_background_lower_priority/Becht_Mayer_Wagner_Where_Do_Firms_Incorporate_2008.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:braun_eidenmuller_engert_hornuf_2013">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>Does Charter Competition Foster Entrepreneurship? A Difference-in-Difference Approach to European Company Law Reforms</dc:title>
+    <dc:creator>Braun</dc:creator>
+    <dc:creator>Eidenmüller</dc:creator>
+    <dc:creator>Engert</dc:creator>
+    <dc:creator>Hornuf</dc:creator>
+    <dc:date>2013</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>02 一人公司与法律组织形式</dc:subject>
+    <z:abstractNote>公司法竞争和公司法改革是否促进创业？ 欧洲公司法改革和低成本有限责任形式可能影响创业和注册选择。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/04_entry_deregulation_company_law/Braun_Eidenmuller_Engert_Hornuf_Charter_Competition_Entrepreneurship_2013.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:braun_eidenmuller_engert_hornuf_2013"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:braun_eidenmuller_engert_hornuf_2013">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - Does Charter Competition Foster Entrepreneurship? A Difference-in-Difference Approach to European Company Law Reforms</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/04_entry_deregulation_company_law/Braun_Eidenmuller_Engert_Hornuf_Charter_Competition_Entrepreneurship_2013.pdf"/>
+  </rdf:Description>
+</rdf:RDF>

@@ -1,0 +1,2 @@
+﻿gate,status,no_walk_post12_tmt_sell_events,no_walk_post12_broad_sell_events,post12_tmt_diff_no_walk_minus_walk,post12_tmt_fisher_p,pre6_tmt_diff_no_walk_minus_walk,reason
+v87_announcement_talk_no_walk_insider_pilot,RED_LOW_POWER_MAIN_CELL,12,16,0.0011648223645893963,1.0000000000000642,0.0302853814793244,"Main no-walk post-12m TMT secondary-market selling events=12, below the handoff <20 red threshold."

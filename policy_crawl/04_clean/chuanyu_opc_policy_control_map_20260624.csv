@@ -1,0 +1,27 @@
+province,city,district_or_zone,unit_type,upper_level_opc_common_shock,upper_level_opc_date,local_opc_policy_status,local_opc_policy_date,local_opc_policy_type,local_opc_source_url,scenario_open_treated,scenario_event_months,recommended_role,notes
+重庆,重庆,全市,municipality,1,2026-04-10,municipal_formal_policy,2026-04-10,重庆市迭代推进“满天星”行动计划打造“未来星”OPC创业生态工作方案,https://jjxxw.cq.gov.cn/zwgk_213/zcwj/qtwj/202604/t20260414_15610035.html,0,,common_shock,市级OPC共同冲击; 区县月模型中2026-04后需要月份固定效应吸收
+重庆,重庆,两江新区,new_district,1,2026-04-10,first_batch_opc_zone,2026-03-02,重庆首个人工智能OPC产业社区/星运OPC社区启动建设,https://www.cq.gov.cn/zt/yhyshj/zxdt/202603/t20260312_15525665_app.html,1,2025-03;2025-05,not_control,既是重庆OPC首批/先行区又有智慧城市场景开放批次
+重庆,重庆,渝中区,district,1,2026-04-10,strong_local_opc_carrier,2026-03-11,数字创意OPC产业社区和后续首批OPC社区授牌,https://www.cqyz.gov.cn/bm_229/dshxqgwh/zwxx_97154/dt/202603/t20260311_15522105.html,1,2025-03;2025-04;2025-06;2026-05,not_control,场景开放与OPC社区高度叠加; 一人公司Y下必须剔除或显式控制
+重庆,重庆,南岸区,district,1,2026-04-10,first_batch_opc_zone,2026-04-10,市级方案首批OPC建设区域之一,https://jjxxw.cq.gov.cn/zwgk_213/zcwj/qtwj/202604/t20260414_15610035.html,1,2025-04;2025-06,not_control,被市级方案点名且有智慧城市场景开放批次
+重庆,重庆,西部科学城重庆高新区,development_zone,1,2026-04-10,first_batch_opc_zone,2026-04-10,市级方案首批OPC建设区域之一,https://jjxxw.cq.gov.cn/zwgk_213/zcwj/qtwj/202604/t20260414_15610035.html,1,2025-03;2025-06,not_control,被市级方案点名且有智慧城市场景开放批次
+重庆,重庆,北碚区,district,1,2026-04-10,first_batch_opc_zone,2026-04-10,市级方案首批OPC建设区域之一,https://jjxxw.cq.gov.cn/zwgk_213/zcwj/qtwj/202604/t20260414_15610035.html,0,,not_strict_control_after_2026-04,无当前clean场景事件但被OPC首批点名; 不能作为2026-04后严格对照
+重庆,重庆,渝北区,district,1,2026-04-10,no_standalone_found,,未发现区级OPC专项政策,,1,2025-03;2025-04,treated_not_control,已有智慧城市场景开放批次; 不当对照
+重庆,重庆,九龙坡区,district,1,2026-04-10,no_standalone_found,,未发现区级OPC专项政策,,1,2025-03,treated_not_control,已有智慧城市场景开放批次; 不当对照
+重庆,重庆,巴南区,district,1,2026-04-10,no_standalone_found,,未发现区级OPC专项政策,,1,2025-06,treated_not_control,已有智慧城市场景开放批次; 不当对照
+重庆,重庆,江北区,district,1,2026-04-10,no_standalone_found,,未发现区级OPC专项政策,,0,,strict_control_candidate_before_local_opc,可作为重庆主城内部较干净候选; 需核软件业基线和是否有未收录场景清单
+重庆,重庆,沙坪坝区,district,1,2026-04-10,no_standalone_found,,仅检索到转发/解读市级OPC方案,,0,,strict_control_candidate_before_local_opc,可作候选; 需确认西部科学城高新区边界不要混入
+重庆,重庆,大渡口区,district,1,2026-04-10,no_standalone_found,,未发现区级OPC专项政策,,0,,strict_control_candidate_before_local_opc,可作候选; 软件业基线可能小
+四川,全省,全省,province,1,2026-04-16,provincial_formal_policy,2026-04-16,四川省支持人工智能OPC创新发展行动方案（2026—2027年）,https://finance.sina.com.cn/wm/2026-04-20/doc-inhvcvtw3780777.shtml,0,,common_shock,省级共同冲击; 省内城市月模型中2026-04后由月份固定效应吸收
+四川,成都,全市,city,1,2026-04-16,city_formal_policy,2026-03-26,成都市打造人工智能OPC创新发展新高地行动计划,https://sc.news.cn/20260327/c1427fb2bef64e2e863b5da187c73d66/c.html,0,,not_control_after_2026-03,成都全市OPC强冲击; outcome为一人公司时不能当干净对照
+四川,成都,四川天府新区,district,1,2026-04-16,first_batch_chengdu_opc_area,2026-03-26,成都OPC先行承载地之一,https://sc.news.cn/20260327/c1427fb2bef64e2e863b5da187c73d66/c.html,0,needs_attachment_2025-03,not_control,成都OPC先行区域且有天府新区20项场景候选
+四川,成都,成都高新区,district,1,2026-04-16,first_batch_chengdu_opc_area,2026-03-26,成都OPC先行承载地之一/诸葛空间样板,https://sc.news.cn/20260327/c1427fb2bef64e2e863b5da187c73d66/c.html,0,needs_attachment_2025-03,not_control,成都OPC先行区域且有高新区20项场景候选
+四川,成都,武侯区,district,1,2026-04-16,first_batch_chengdu_opc_area,2026-03-26,成都OPC先行承载地之一,https://sc.news.cn/20260327/c1427fb2bef64e2e863b5da187c73d66/c.html,0,,not_strict_control,被成都OPC计划明确列为先行布局区域
+四川,成都,成华区,district,1,2026-04-16,first_batch_chengdu_opc_area,2026-03-26,成都OPC先行承载地之一,https://sc.news.cn/20260327/c1427fb2bef64e2e863b5da187c73d66/c.html,0,,not_strict_control,被成都OPC计划明确列为先行布局区域
+四川,成都,锦江区,district,1,2026-04-16,first_batch_chengdu_opc_area,2026-03-26,成都OPC先行承载地之一,https://sc.news.cn/20260327/c1427fb2bef64e2e863b5da187c73d66/c.html,0,,not_strict_control,被成都OPC计划明确列为先行布局区域
+四川,成都,蓉数OPC社区,carrier,1,2026-04-16,strong_opc_carrier,2026-03-31,成都数据集团“蓉数”OPC社区开园并发布10个需求清单,https://sichuan.scol.com.cn/ggxw/202603/83231555.html,0,,separate_carrier,载体层事件; 地理映射需落实到具体区后再并入区县面板
+四川,绵阳,游仙区,district,1,2026-04-16,strong_local_opc_carrier,2026-04-18,绵阳首个AI·OPC创新社区投入运行,https://www.my.gov.cn/mysrmzf/c100003/202604/f8d03ad42d8e4a68800ddaad820ac404.shtml,1,2024-11;2026-01,not_control,绵阳已有AI场景清单clean事件且游仙有OPC社区; 一人公司Y下强混杂
+四川,德阳,旌阳区,district,1,2026-04-16,strong_local_opc_carrier,2026-05-20,旌阳·天府数谷OPC青年人才生态社区启动,https://deyang.scol.com.cn/sz/202605/83255188.html,0,,not_strict_control_after_2026-05,虽无当前clean场景事件但OPC载体强; 可作2026-05前弱对照
+四川,泸州,全市,city,1,2026-04-16,no_local_opc_found,,未发现市级OPC专项政策; 但有省级场景发布会承办,,0,provincial_cannot_assign_2025-07,weak_control_candidate,承办省级发布会不能给treatment; 若无本地OPC可作弱对照但需剔除发布会窗口
+四川,内江,全市,city,1,2026-04-16,no_local_opc_found,,未发现市级OPC专项政策; 但有省级场景发布会承办,,0,provincial_cannot_assign_2026-03,weak_control_candidate,承办省级发布会不能给treatment; 需剔除发布会窗口
+四川,南充,全市,city,1,2026-04-16,no_local_opc_found,,未发现市级OPC专项政策; 但有省级场景发布会承办,,0,provincial_cannot_assign_2025-12,weak_control_candidate,承办省级发布会不能给treatment; 需剔除发布会窗口
+四川,自贡/遂宁/乐山/雅安/巴中/资阳等,全市,city,1,2026-04-16,no_local_opc_found,,未发现本轮检索中的市级OPC专项政策或clean场景事件,,0,,strict_control_candidate_need_baseline,可作为四川城市月弱/严格候选池; 需要逐市核对软件业基线和未收录政策

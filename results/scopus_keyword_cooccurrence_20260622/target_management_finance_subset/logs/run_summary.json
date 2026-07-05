@@ -1,0 +1,870 @@
+{
+  "input_path": "/Users/mac/computerscience/23实证选题探索/T15/bib/export_e98d0c62-d3ba-4d58-8745-d9940c4e4dca_2026-06-21T225808.975439675.csv",
+  "output_dir": "/Users/mac/computerscience/23实证选题探索/T15/results/scopus_keyword_cooccurrence_20260622/target_management_finance_subset",
+  "source_filter": "target_management_finance",
+  "raw_records": 12027,
+  "excluded_by_source": 2908,
+  "total_records": 9119,
+  "records_with_author_keywords": 8970,
+  "records_with_index_keywords": 1553,
+  "unique_sources": 15,
+  "unique_document_types": 7,
+  "unique_author_keywords": 20684,
+  "unique_index_keywords": 10004,
+  "unique_combined_keywords": 26418,
+  "min_year": 2025,
+  "max_year": 2026,
+  "avg_author_keywords": 4.533940125013707,
+  "median_author_keywords": 4,
+  "avg_index_keywords": 2.6034652922469568,
+  "median_index_keywords": 0,
+  "avg_combined_keywords": 6.499945169426472,
+  "median_combined_keywords": 5,
+  "combined_graph_nodes": 160,
+  "combined_graph_edges": 900,
+  "author_graph_nodes": 174,
+  "author_graph_edges": 900,
+  "top_sources": [
+    {
+      "source_title": "Finance Research Letters",
+      "count": 3196,
+      "share_of_records": 0.350477
+    },
+    {
+      "source_title": "International Review of Economics and Finance",
+      "count": 1673,
+      "share_of_records": 0.183463
+    },
+    {
+      "source_title": "International Review of Financial Analysis",
+      "count": 1053,
+      "share_of_records": 0.115473
+    },
+    {
+      "source_title": "Technological Forecasting and Social Change",
+      "count": 768,
+      "share_of_records": 0.08422
+    },
+    {
+      "source_title": "Emerging Markets Finance and Trade",
+      "count": 699,
+      "share_of_records": 0.076653
+    },
+    {
+      "source_title": "Technovation",
+      "count": 352,
+      "share_of_records": 0.038601
+    },
+    {
+      "source_title": "Internet Research",
+      "count": 248,
+      "share_of_records": 0.027196
+    },
+    {
+      "source_title": "Asia Pacific Journal of Management",
+      "count": 221,
+      "share_of_records": 0.024235
+    },
+    {
+      "source_title": "Information and Management",
+      "count": 220,
+      "share_of_records": 0.024125
+    },
+    {
+      "source_title": "Decision Support Systems",
+      "count": 211,
+      "share_of_records": 0.023139
+    },
+    {
+      "source_title": "International Business Review",
+      "count": 170,
+      "share_of_records": 0.018642
+    },
+    {
+      "source_title": "Industry and Innovation",
+      "count": 120,
+      "share_of_records": 0.013159
+    },
+    {
+      "source_title": "Government Information Quarterly",
+      "count": 114,
+      "share_of_records": 0.012501
+    },
+    {
+      "source_title": "Information and Organization",
+      "count": 43,
+      "share_of_records": 0.004715
+    },
+    {
+      "source_title": "International Journal of Electronic Commerce",
+      "count": 31,
+      "share_of_records": 0.003399
+    }
+  ],
+  "top_author_keywords": [
+    {
+      "keyword": "digital transformation",
+      "count": 343,
+      "share_of_records": 0.037614
+    },
+    {
+      "keyword": "artificial intelligence",
+      "count": 334,
+      "share_of_records": 0.036627
+    },
+    {
+      "keyword": "financing constraints",
+      "count": 309,
+      "share_of_records": 0.033885
+    },
+    {
+      "keyword": "green innovation",
+      "count": 242,
+      "share_of_records": 0.026538
+    },
+    {
+      "keyword": "corporate governance",
+      "count": 174,
+      "share_of_records": 0.019081
+    },
+    {
+      "keyword": "esg performance",
+      "count": 172,
+      "share_of_records": 0.018862
+    },
+    {
+      "keyword": "china",
+      "count": 168,
+      "share_of_records": 0.018423
+    },
+    {
+      "keyword": "esg",
+      "count": 164,
+      "share_of_records": 0.017984
+    },
+    {
+      "keyword": "innovation",
+      "count": 143,
+      "share_of_records": 0.015682
+    },
+    {
+      "keyword": "digital finance",
+      "count": 142,
+      "share_of_records": 0.015572
+    },
+    {
+      "keyword": "digital economy",
+      "count": 125,
+      "share_of_records": 0.013708
+    },
+    {
+      "keyword": "machine learning",
+      "count": 121,
+      "share_of_records": 0.013269
+    },
+    {
+      "keyword": "green finance",
+      "count": 113,
+      "share_of_records": 0.012392
+    },
+    {
+      "keyword": "information asymmetry",
+      "count": 109,
+      "share_of_records": 0.011953
+    },
+    {
+      "keyword": "sustainability",
+      "count": 102,
+      "share_of_records": 0.011185
+    },
+    {
+      "keyword": "fintech",
+      "count": 101,
+      "share_of_records": 0.011076
+    },
+    {
+      "keyword": "climate risk",
+      "count": 91,
+      "share_of_records": 0.009979
+    },
+    {
+      "keyword": "corporate social responsibility",
+      "count": 89,
+      "share_of_records": 0.00976
+    },
+    {
+      "keyword": "climate change",
+      "count": 88,
+      "share_of_records": 0.00965
+    },
+    {
+      "keyword": "total factor productivity",
+      "count": 87,
+      "share_of_records": 0.009541
+    },
+    {
+      "keyword": "sustainable development",
+      "count": 82,
+      "share_of_records": 0.008992
+    },
+    {
+      "keyword": "corporate innovation",
+      "count": 81,
+      "share_of_records": 0.008883
+    },
+    {
+      "keyword": "geopolitical risk",
+      "count": 77,
+      "share_of_records": 0.008444
+    },
+    {
+      "keyword": "environmental regulation",
+      "count": 74,
+      "share_of_records": 0.008115
+    },
+    {
+      "keyword": "social media",
+      "count": 73,
+      "share_of_records": 0.008005
+    },
+    {
+      "keyword": "digital inclusive finance",
+      "count": 70,
+      "share_of_records": 0.007676
+    },
+    {
+      "keyword": "technological innovation",
+      "count": 70,
+      "share_of_records": 0.007676
+    },
+    {
+      "keyword": "generative artificial intelligence",
+      "count": 68,
+      "share_of_records": 0.007457
+    },
+    {
+      "keyword": "investment efficiency",
+      "count": 66,
+      "share_of_records": 0.007238
+    },
+    {
+      "keyword": "carbon emissions",
+      "count": 62,
+      "share_of_records": 0.006799
+    },
+    {
+      "keyword": "economic policy uncertainty",
+      "count": 60,
+      "share_of_records": 0.00658
+    },
+    {
+      "keyword": "emerging markets",
+      "count": 58,
+      "share_of_records": 0.00636
+    },
+    {
+      "keyword": "dynamic capabilities",
+      "count": 57,
+      "share_of_records": 0.006251
+    },
+    {
+      "keyword": "risk-taking",
+      "count": 57,
+      "share_of_records": 0.006251
+    },
+    {
+      "keyword": "human capital",
+      "count": 56,
+      "share_of_records": 0.006141
+    },
+    {
+      "keyword": "cryptocurrency",
+      "count": 56,
+      "share_of_records": 0.006141
+    },
+    {
+      "keyword": "climate policy uncertainty",
+      "count": 55,
+      "share_of_records": 0.006031
+    },
+    {
+      "keyword": "supply chain resilience",
+      "count": 55,
+      "share_of_records": 0.006031
+    },
+    {
+      "keyword": "investor sentiment",
+      "count": 55,
+      "share_of_records": 0.006031
+    },
+    {
+      "keyword": "information transparency",
+      "count": 54,
+      "share_of_records": 0.005922
+    }
+  ],
+  "top_combined_keywords": [
+    {
+      "keyword": "artificial intelligence",
+      "count": 499,
+      "share_of_records": 0.054721
+    },
+    {
+      "keyword": "digital transformation",
+      "count": 369,
+      "share_of_records": 0.040465
+    },
+    {
+      "keyword": "innovation",
+      "count": 362,
+      "share_of_records": 0.039697
+    },
+    {
+      "keyword": "financing constraints",
+      "count": 312,
+      "share_of_records": 0.034214
+    },
+    {
+      "keyword": "china",
+      "count": 302,
+      "share_of_records": 0.033118
+    },
+    {
+      "keyword": "green innovation",
+      "count": 258,
+      "share_of_records": 0.028293
+    },
+    {
+      "keyword": "sustainable development",
+      "count": 233,
+      "share_of_records": 0.025551
+    },
+    {
+      "keyword": "corporate governance",
+      "count": 175,
+      "share_of_records": 0.019191
+    },
+    {
+      "keyword": "esg performance",
+      "count": 172,
+      "share_of_records": 0.018862
+    },
+    {
+      "keyword": "esg",
+      "count": 164,
+      "share_of_records": 0.017984
+    },
+    {
+      "keyword": "sustainability",
+      "count": 160,
+      "share_of_records": 0.017546
+    },
+    {
+      "keyword": "machine learning",
+      "count": 151,
+      "share_of_records": 0.016559
+    },
+    {
+      "keyword": "technology adoption",
+      "count": 144,
+      "share_of_records": 0.015791
+    },
+    {
+      "keyword": "digital finance",
+      "count": 142,
+      "share_of_records": 0.015572
+    },
+    {
+      "keyword": "digital economy",
+      "count": 132,
+      "share_of_records": 0.014475
+    },
+    {
+      "keyword": "information asymmetry",
+      "count": 121,
+      "share_of_records": 0.013269
+    },
+    {
+      "keyword": "green finance",
+      "count": 113,
+      "share_of_records": 0.012392
+    },
+    {
+      "keyword": "investments",
+      "count": 112,
+      "share_of_records": 0.012282
+    },
+    {
+      "keyword": "social media",
+      "count": 111,
+      "share_of_records": 0.012172
+    },
+    {
+      "keyword": "fintech",
+      "count": 104,
+      "share_of_records": 0.011405
+    },
+    {
+      "keyword": "climate change",
+      "count": 102,
+      "share_of_records": 0.011185
+    },
+    {
+      "keyword": "performance",
+      "count": 101,
+      "share_of_records": 0.011076
+    },
+    {
+      "keyword": "supply chain",
+      "count": 99,
+      "share_of_records": 0.010856
+    },
+    {
+      "keyword": "corporate social responsibility",
+      "count": 99,
+      "share_of_records": 0.010856
+    },
+    {
+      "keyword": "technological development",
+      "count": 98,
+      "share_of_records": 0.010747
+    },
+    {
+      "keyword": "total factor productivity",
+      "count": 94,
+      "share_of_records": 0.010308
+    },
+    {
+      "keyword": "climate risk",
+      "count": 92,
+      "share_of_records": 0.010089
+    },
+    {
+      "keyword": "carbon emissions",
+      "count": 90,
+      "share_of_records": 0.00987
+    },
+    {
+      "keyword": "technological innovation",
+      "count": 90,
+      "share_of_records": 0.00987
+    },
+    {
+      "keyword": "corporate innovation",
+      "count": 86,
+      "share_of_records": 0.009431
+    },
+    {
+      "keyword": "commerce",
+      "count": 82,
+      "share_of_records": 0.008992
+    },
+    {
+      "keyword": "competition",
+      "count": 80,
+      "share_of_records": 0.008773
+    },
+    {
+      "keyword": "dynamic capabilities",
+      "count": 80,
+      "share_of_records": 0.008773
+    },
+    {
+      "keyword": "geopolitical risk",
+      "count": 77,
+      "share_of_records": 0.008444
+    },
+    {
+      "keyword": "sales",
+      "count": 75,
+      "share_of_records": 0.008225
+    },
+    {
+      "keyword": "economic and social effects",
+      "count": 74,
+      "share_of_records": 0.008115
+    },
+    {
+      "keyword": "environmental regulation",
+      "count": 74,
+      "share_of_records": 0.008115
+    },
+    {
+      "keyword": "generative artificial intelligence",
+      "count": 73,
+      "share_of_records": 0.008005
+    },
+    {
+      "keyword": "digital inclusive finance",
+      "count": 70,
+      "share_of_records": 0.007676
+    },
+    {
+      "keyword": "emerging markets",
+      "count": 69,
+      "share_of_records": 0.007567
+    }
+  ],
+  "top_combined_edges": [
+    {
+      "keyword_1": "china",
+      "keyword_2": "innovation",
+      "cooccurrence_count": 59,
+      "freq_1": 302,
+      "freq_2": 362,
+      "jaccard": 0.097521,
+      "cosine_association": 0.178441
+    },
+    {
+      "keyword_1": "sustainability",
+      "keyword_2": "sustainable development",
+      "cooccurrence_count": 50,
+      "freq_1": 160,
+      "freq_2": 233,
+      "jaccard": 0.145773,
+      "cosine_association": 0.25896
+    },
+    {
+      "keyword_1": "artificial intelligence",
+      "keyword_2": "sustainable development",
+      "cooccurrence_count": 41,
+      "freq_1": 499,
+      "freq_2": 233,
+      "jaccard": 0.059334,
+      "cosine_association": 0.120242
+    },
+    {
+      "keyword_1": "innovation",
+      "keyword_2": "technological development",
+      "cooccurrence_count": 40,
+      "freq_1": 362,
+      "freq_2": 98,
+      "jaccard": 0.095238,
+      "cosine_association": 0.21237
+    },
+    {
+      "keyword_1": "artificial intelligence",
+      "keyword_2": "innovation",
+      "cooccurrence_count": 39,
+      "freq_1": 499,
+      "freq_2": 362,
+      "jaccard": 0.047445,
+      "cosine_association": 0.091761
+    },
+    {
+      "keyword_1": "artificial intelligence",
+      "keyword_2": "china",
+      "cooccurrence_count": 38,
+      "freq_1": 499,
+      "freq_2": 302,
+      "jaccard": 0.049803,
+      "cosine_association": 0.097888
+    },
+    {
+      "keyword_1": "innovation",
+      "keyword_2": "sustainability",
+      "cooccurrence_count": 37,
+      "freq_1": 362,
+      "freq_2": 160,
+      "jaccard": 0.076289,
+      "cosine_association": 0.15374
+    },
+    {
+      "keyword_1": "innovation",
+      "keyword_2": "sustainable development",
+      "cooccurrence_count": 37,
+      "freq_1": 362,
+      "freq_2": 233,
+      "jaccard": 0.066308,
+      "cosine_association": 0.1274
+    },
+    {
+      "keyword_1": "innovation",
+      "keyword_2": "technology adoption",
+      "cooccurrence_count": 35,
+      "freq_1": 362,
+      "freq_2": 144,
+      "jaccard": 0.07431,
+      "cosine_association": 0.153297
+    },
+    {
+      "keyword_1": "artificial intelligence",
+      "keyword_2": "technology adoption",
+      "cooccurrence_count": 35,
+      "freq_1": 499,
+      "freq_2": 144,
+      "jaccard": 0.057566,
+      "cosine_association": 0.130568
+    },
+    {
+      "keyword_1": "artificial intelligence",
+      "keyword_2": "generative artificial intelligence",
+      "cooccurrence_count": 35,
+      "freq_1": 499,
+      "freq_2": 73,
+      "jaccard": 0.065177,
+      "cosine_association": 0.183382
+    },
+    {
+      "keyword_1": "learning systems",
+      "keyword_2": "machine learning",
+      "cooccurrence_count": 33,
+      "freq_1": 60,
+      "freq_2": 151,
+      "jaccard": 0.185393,
+      "cosine_association": 0.346697
+    },
+    {
+      "keyword_1": "supply chain",
+      "keyword_2": "supply chain management",
+      "cooccurrence_count": 32,
+      "freq_1": 99,
+      "freq_2": 61,
+      "jaccard": 0.25,
+      "cosine_association": 0.411782
+    },
+    {
+      "keyword_1": "sustainable development",
+      "keyword_2": "sustainable development goals",
+      "cooccurrence_count": 31,
+      "freq_1": 233,
+      "freq_2": 62,
+      "jaccard": 0.117424,
+      "cosine_association": 0.257922
+    },
+    {
+      "keyword_1": "social media",
+      "keyword_2": "social networking online",
+      "cooccurrence_count": 29,
+      "freq_1": 111,
+      "freq_2": 44,
+      "jaccard": 0.230159,
+      "cosine_association": 0.414964
+    },
+    {
+      "keyword_1": "financing constraints",
+      "keyword_2": "green innovation",
+      "cooccurrence_count": 28,
+      "freq_1": 312,
+      "freq_2": 258,
+      "jaccard": 0.051661,
+      "cosine_association": 0.098689
+    },
+    {
+      "keyword_1": "artificial intelligence",
+      "keyword_2": "investments",
+      "cooccurrence_count": 28,
+      "freq_1": 499,
+      "freq_2": 112,
+      "jaccard": 0.048027,
+      "cosine_association": 0.11844
+    },
+    {
+      "keyword_1": "digital transformation",
+      "keyword_2": "innovation",
+      "cooccurrence_count": 28,
+      "freq_1": 369,
+      "freq_2": 362,
+      "jaccard": 0.039829,
+      "cosine_association": 0.076611
+    },
+    {
+      "keyword_1": "digital transformation",
+      "keyword_2": "financing constraints",
+      "cooccurrence_count": 27,
+      "freq_1": 369,
+      "freq_2": 312,
+      "jaccard": 0.041284,
+      "cosine_association": 0.079574
+    },
+    {
+      "keyword_1": "innovation",
+      "keyword_2": "patents and inventions",
+      "cooccurrence_count": 26,
+      "freq_1": 362,
+      "freq_2": 60,
+      "jaccard": 0.065657,
+      "cosine_association": 0.176418
+    },
+    {
+      "keyword_1": "economic and social effects",
+      "keyword_2": "sustainable development",
+      "cooccurrence_count": 26,
+      "freq_1": 74,
+      "freq_2": 233,
+      "jaccard": 0.092527,
+      "cosine_association": 0.198007
+    },
+    {
+      "keyword_1": "artificial intelligence",
+      "keyword_2": "decision support systems",
+      "cooccurrence_count": 26,
+      "freq_1": 499,
+      "freq_2": 50,
+      "jaccard": 0.049713,
+      "cosine_association": 0.164603
+    },
+    {
+      "keyword_1": "knowledge management",
+      "keyword_2": "knowledge transfer",
+      "cooccurrence_count": 26,
+      "freq_1": 66,
+      "freq_2": 47,
+      "jaccard": 0.298851,
+      "cosine_association": 0.466823
+    },
+    {
+      "keyword_1": "innovation",
+      "keyword_2": "manufacturing",
+      "cooccurrence_count": 25,
+      "freq_1": 362,
+      "freq_2": 66,
+      "jaccard": 0.062035,
+      "cosine_association": 0.161739
+    },
+    {
+      "keyword_1": "investments",
+      "keyword_2": "sustainable development",
+      "cooccurrence_count": 25,
+      "freq_1": 112,
+      "freq_2": 233,
+      "jaccard": 0.078125,
+      "cosine_association": 0.154758
+    },
+    {
+      "keyword_1": "green development",
+      "keyword_2": "green economy",
+      "cooccurrence_count": 25,
+      "freq_1": 56,
+      "freq_2": 53,
+      "jaccard": 0.297619,
+      "cosine_association": 0.458889
+    },
+    {
+      "keyword_1": "china",
+      "keyword_2": "sustainable development",
+      "cooccurrence_count": 24,
+      "freq_1": 302,
+      "freq_2": 233,
+      "jaccard": 0.046967,
+      "cosine_association": 0.090475
+    },
+    {
+      "keyword_1": "artificial intelligence",
+      "keyword_2": "digital transformation",
+      "cooccurrence_count": 24,
+      "freq_1": 499,
+      "freq_2": 369,
+      "jaccard": 0.028436,
+      "cosine_association": 0.05593
+    },
+    {
+      "keyword_1": "artificial intelligence",
+      "keyword_2": "sustainability",
+      "cooccurrence_count": 24,
+      "freq_1": 499,
+      "freq_2": 160,
+      "jaccard": 0.037795,
+      "cosine_association": 0.084938
+    },
+    {
+      "keyword_1": "green economy",
+      "keyword_2": "innovation",
+      "cooccurrence_count": 24,
+      "freq_1": 53,
+      "freq_2": 362,
+      "jaccard": 0.061381,
+      "cosine_association": 0.173268
+    },
+    {
+      "keyword_1": "engineering research",
+      "keyword_2": "innovation",
+      "cooccurrence_count": 23,
+      "freq_1": 63,
+      "freq_2": 362,
+      "jaccard": 0.057214,
+      "cosine_association": 0.152301
+    },
+    {
+      "keyword_1": "sustainability",
+      "keyword_2": "sustainable development goals",
+      "cooccurrence_count": 23,
+      "freq_1": 160,
+      "freq_2": 62,
+      "jaccard": 0.115578,
+      "cosine_association": 0.230926
+    },
+    {
+      "keyword_1": "economics",
+      "keyword_2": "investments",
+      "cooccurrence_count": 22,
+      "freq_1": 65,
+      "freq_2": 112,
+      "jaccard": 0.141935,
+      "cosine_association": 0.257844
+    },
+    {
+      "keyword_1": "digital transformation",
+      "keyword_2": "green innovation",
+      "cooccurrence_count": 22,
+      "freq_1": 369,
+      "freq_2": 258,
+      "jaccard": 0.036364,
+      "cosine_association": 0.071302
+    },
+    {
+      "keyword_1": "competition",
+      "keyword_2": "innovation",
+      "cooccurrence_count": 21,
+      "freq_1": 80,
+      "freq_2": 362,
+      "jaccard": 0.049881,
+      "cosine_association": 0.123401
+    },
+    {
+      "keyword_1": "supply chain",
+      "keyword_2": "sustainable development",
+      "cooccurrence_count": 21,
+      "freq_1": 99,
+      "freq_2": 233,
+      "jaccard": 0.067524,
+      "cosine_association": 0.138269
+    },
+    {
+      "keyword_1": "green development",
+      "keyword_2": "green innovation",
+      "cooccurrence_count": 21,
+      "freq_1": 56,
+      "freq_2": 258,
+      "jaccard": 0.071672,
+      "cosine_association": 0.174709
+    },
+    {
+      "keyword_1": "economics",
+      "keyword_2": "sustainable development",
+      "cooccurrence_count": 21,
+      "freq_1": 65,
+      "freq_2": 233,
+      "jaccard": 0.075812,
+      "cosine_association": 0.170641
+    },
+    {
+      "keyword_1": "carbon emissions",
+      "keyword_2": "china",
+      "cooccurrence_count": 20,
+      "freq_1": 90,
+      "freq_2": 302,
+      "jaccard": 0.053763,
+      "cosine_association": 0.121312
+    },
+    {
+      "keyword_1": "artificial intelligence",
+      "keyword_2": "large language models",
+      "cooccurrence_count": 20,
+      "freq_1": 499,
+      "freq_2": 63,
+      "jaccard": 0.0369,
+      "cosine_association": 0.1128
+    }
+  ]
+}

@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:link="http://purl.org/rss/1.0/modules/link/"
+  xmlns:z="http://www.zotero.org/namespaces/export#"
+>
+  <rdf:Description rdf:about="urn:t15:paper:ardagna_lusardi_2009">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>Heterogeneity in the Effect of Regulation on Entrepreneurship and Entry Size</dc:title>
+    <dc:creator>Ardagna</dc:creator>
+    <dc:creator>Lusardi</dc:creator>
+    <dc:date>2009</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>04 进入规制与注册改革背景</dc:subject>
+    <z:abstractNote>规制对不同人群创业和进入规模的影响是否异质？ 创业规制影响并非平均作用，不同群体、行业和进入规模可能有不同反应。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/04_entry_deregulation_company_law/Ardagna_Lusardi_Heterogeneity_Regulation_Entrepreneurship_NBER_2009.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:ardagna_lusardi_2009"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:ardagna_lusardi_2009">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - Heterogeneity in the Effect of Regulation on Entrepreneurship and Entry Size</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/04_entry_deregulation_company_law/Ardagna_Lusardi_Heterogeneity_Regulation_Entrepreneurship_NBER_2009.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:bacher_fagereng_ring_wold_2025">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>Regulating Entrepreneurship: Capital Requirements and Firm Creation</dc:title>
+    <dc:creator>Bacher</dc:creator>
+    <dc:creator>Fagereng</dc:creator>
+    <dc:creator>Ring</dc:creator>
+    <dc:creator>Wold</dc:creator>
+    <dc:date>2025</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>04 进入规制与注册改革背景</dc:subject>
+    <z:abstractNote>最低资本要求如何影响创业和企业创建？ 资本要求会影响进入门槛、创业者选择和新企业结构。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/04_entry_deregulation_company_law/Bacher_Fagereng_Ring_Wold_Regulating_Entrepreneurship_Capital_Requirements_2025.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:bacher_fagereng_ring_wold_2025"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:bacher_fagereng_ring_wold_2025">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - Regulating Entrepreneurship: Capital Requirements and Firm Creation</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/04_entry_deregulation_company_law/Bacher_Fagereng_Ring_Wold_Regulating_Entrepreneurship_Capital_Requirements_2025.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:barwick_chen_li_zhang_2025">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>Entry Deregulation, Market Turnover, and Efficiency: China's Business Registration Reform</dc:title>
+    <dc:creator>Barwick</dc:creator>
+    <dc:creator>Chen</dc:creator>
+    <dc:creator>Li</dc:creator>
+    <dc:creator>Zhang</dc:creator>
+    <dc:date>2025</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>04 进入规制与注册改革背景</dc:subject>
+    <z:abstractNote>中国商事登记改革如何影响企业进入、退出、市场更替和效率？ 登记改革促进市场更替并影响配置效率，是中国进入规制改革的核心近邻。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/04_entry_deregulation_company_law/Barwick_Chen_Li_Zhang_Entry_Deregulation_China_Business_Registration_Reform_2025.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:barwick_chen_li_zhang_2025"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:barwick_chen_li_zhang_2025">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - Entry Deregulation, Market Turnover, and Efficiency: China's Business Registration Reform</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/04_entry_deregulation_company_law/Barwick_Chen_Li_Zhang_Entry_Deregulation_China_Business_Registration_Reform_2025.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:branstetter_lima_taylor_venancio_2010">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>Do Entry Regulations Deter Entrepreneurship and Job Creation? Evidence from Recent Reforms in Portugal</dc:title>
+    <dc:creator>Branstetter</dc:creator>
+    <dc:creator>Lima</dc:creator>
+    <dc:creator>Taylor</dc:creator>
+    <dc:creator>Venâncio</dc:creator>
+    <dc:date>2010</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>04 进入规制与注册改革背景</dc:subject>
+    <z:abstractNote>葡萄牙进入规制改革是否促进创业和就业创造？ 放松进入规制提升企业创建和就业，但进入增量往往偏向更小、更边际化的企业。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/04_entry_deregulation_company_law/Branstetter_Lima_Taylor_Venancio_Entry_Regulations_Portugal_NBER_2010.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:branstetter_lima_taylor_venancio_2010"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:branstetter_lima_taylor_venancio_2010">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - Do Entry Regulations Deter Entrepreneurship and Job Creation? Evidence from Recent Reforms in Portugal</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/04_entry_deregulation_company_law/Branstetter_Lima_Taylor_Venancio_Entry_Regulations_Portugal_NBER_2010.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:bruhn_2011">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>License to Sell: The Effect of Business Registration Reform on Entrepreneurial Activity in Mexico</dc:title>
+    <dc:creator>Bruhn</dc:creator>
+    <dc:date>2011</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>04 进入规制与注册改革背景</dc:subject>
+    <z:abstractNote>墨西哥企业登记改革是否提升创业活动？ 一站式登记改革提高注册企业数量和工资就业，但不一定大规模推动存量非正规主体转正。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/04_entry_deregulation_company_law/Bruhn_License_To_Sell_Business_Registration_Reform_Mexico_2011.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:bruhn_2011"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:bruhn_2011">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - License to Sell: The Effect of Business Registration Reform on Entrepreneurial Activity in Mexico</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/04_entry_deregulation_company_law/Bruhn_License_To_Sell_Business_Registration_Reform_Mexico_2011.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:cheng_ding_liu_2024">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>Entry Deregulation and Minimum Capital Requirements in China</dc:title>
+    <dc:creator>Cheng</dc:creator>
+    <dc:creator>Ding</dc:creator>
+    <dc:creator>Liu</dc:creator>
+    <dc:date>2024</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>04 进入规制与注册改革背景</dc:subject>
+    <z:abstractNote>取消最低实缴资本要求是放松进入门槛，还是移除了有价值的质量筛选？ 该文研究中国最低资本改革对进入、就业、企业组成和市场效率的影响，并关注 single-shareholder firm 相关异质性。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/04_entry_deregulation_company_law/Cheng_Ding_Liu_Entry_Deregulation_Minimum_Capital_China_2024.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:cheng_ding_liu_2024"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:cheng_ding_liu_2024">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - Entry Deregulation and Minimum Capital Requirements in China</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/04_entry_deregulation_company_law/Cheng_Ding_Liu_Entry_Deregulation_Minimum_Capital_China_2024.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:cui_wei_rc_reform">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>Unleashing Mass Entrepreneurship: Evidence from China's Registered Capital Reform</dc:title>
+    <dc:creator>Cui</dc:creator>
+    <dc:creator>Wei</dc:creator>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>04 进入规制与注册改革背景</dc:subject>
+    <z:abstractNote>中国注册资本制度改革是否释放大众创业？ 该文聚焦注册资本改革对创业进入的影响。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/04_entry_deregulation_company_law/Cui_Wei_Unleashing_Mass_Entrepreneurship_China_RC_Reform.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:cui_wei_rc_reform"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:cui_wei_rc_reform">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - Unleashing Mass Entrepreneurship: Evidence from China's Registered Capital Reform</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/04_entry_deregulation_company_law/Cui_Wei_Unleashing_Mass_Entrepreneurship_China_RC_Reform.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:djankov_2000">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>The Regulation of Entry</dc:title>
+    <dc:creator>Djankov</dc:creator>
+    <dc:creator>La Porta</dc:creator>
+    <dc:creator>Lopez-de-Silanes</dc:creator>
+    <dc:creator>Shleifer</dc:creator>
+    <dc:date>2000</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>04 进入规制与注册改革背景</dc:subject>
+    <z:abstractNote>各国企业进入规制与腐败、非正规经济和市场效率有何关系？ 更重的进入规制通常与更多腐败、更高非正规经济和更差市场结果相关。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/04_entry_deregulation_company_law/Djankov_LaPorta_LopezDeSilanes_Shleifer_Regulation_of_Entry_NBER_2000.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:djankov_2000"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:djankov_2000">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - The Regulation of Entry</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/04_entry_deregulation_company_law/Djankov_LaPorta_LopezDeSilanes_Shleifer_Regulation_of_Entry_NBER_2000.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:kaplan_piedra_seira_2011">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>Entry Regulation and Business Startups: Evidence from Mexico</dc:title>
+    <dc:creator>Kaplan</dc:creator>
+    <dc:creator>Piedra</dc:creator>
+    <dc:creator>Seira</dc:creator>
+    <dc:date>2011</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>04 进入规制与注册改革背景</dc:subject>
+    <z:abstractNote>降低企业开办程序和成本是否促进新企业创建？ 墨西哥登记改革提供了进入规制影响创业启动的证据。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/04_entry_deregulation_company_law/Kaplan_Piedra_Seira_Entry_Regulation_Business_Startups_Mexico_2011.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:kaplan_piedra_seira_2011"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:kaplan_piedra_seira_2011">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - Entry Regulation and Business Startups: Evidence from Mexico</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/04_entry_deregulation_company_law/Kaplan_Piedra_Seira_Entry_Regulation_Business_Startups_Mexico_2011.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:klapper_laeven_rajan_2004">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>Entry Regulation as a Barrier to Entrepreneurship</dc:title>
+    <dc:creator>Klapper</dc:creator>
+    <dc:creator>Laeven</dc:creator>
+    <dc:creator>Rajan</dc:creator>
+    <dc:date>2004</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>04 进入规制与注册改革背景</dc:subject>
+    <z:abstractNote>进入规制是否尤其压制天然进入率高的行业？ 进入规制对天然进入率高行业的抑制更明显，说明制度摩擦和行业进入倾向存在交互作用。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/04_entry_deregulation_company_law/Klapper_Laeven_Rajan_Entry_Regulation_Barrier_Entrepreneurship_NBER_2004.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:klapper_laeven_rajan_2004"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:klapper_laeven_rajan_2004">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - Entry Regulation as a Barrier to Entrepreneurship</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/04_entry_deregulation_company_law/Klapper_Laeven_Rajan_Entry_Regulation_Barrier_Entrepreneurship_NBER_2004.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:demel_mckenzie_woodruff_2012">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>The Demand for, and Consequences of, Formalization among Informal Firms in Sri Lanka</dc:title>
+    <dc:creator>De Mel</dc:creator>
+    <dc:creator>McKenzie</dc:creator>
+    <dc:creator>Woodruff</dc:creator>
+    <dc:date>2012</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>04 进入规制与注册改革背景</dc:subject>
+    <z:abstractNote>非正规企业是否愿意正规化，正规化后有什么后果？ 正规化政策的效果有限且异质，降低注册成本不一定自动让大量非正规企业转正。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/07_background_lower_priority/DeMel_McKenzie_Woodruff_Formalization_Sri_Lanka_NBER_2012.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:demel_mckenzie_woodruff_2012"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:demel_mckenzie_woodruff_2012">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - The Demand for, and Consequences of, Formalization among Informal Firms in Sri Lanka</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/07_background_lower_priority/DeMel_McKenzie_Woodruff_Formalization_Sri_Lanka_NBER_2012.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:mckenzie_sakho_2010">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>Does It Pay Firms to Register for Taxes?</dc:title>
+    <dc:creator>McKenzie</dc:creator>
+    <dc:creator>Sakho</dc:creator>
+    <dc:date>2010</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>04 进入规制与注册改革背景</dc:subject>
+    <z:abstractNote>企业正规注册和纳税是否带来净收益？ 正规化收益高度异质，部分企业受益，部分企业可能只承担成本。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/07_background_lower_priority/McKenzie_Sakho_Does_It_Pay_Register_Taxes_2010.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:mckenzie_sakho_2010"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:mckenzie_sakho_2010">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - Does It Pay Firms to Register for Taxes?</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/07_background_lower_priority/McKenzie_Sakho_Does_It_Pay_Register_Taxes_2010.pdf"/>
+  </rdf:Description>
+</rdf:RDF>

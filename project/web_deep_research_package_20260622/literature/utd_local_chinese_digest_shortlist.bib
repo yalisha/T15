@@ -1,0 +1,1401 @@
+% UTD local paper-reading digest shortlist with Chinese notes.
+% Generated from local paper-reading BibTeX files under 论文泛读.
+
+@article{SichenGuo2026AnOnlineMirrorDescentLearningA,
+  author = {Sichen Guo and Cong Shi and Chaolin Yang and Christos Zacharias},
+  title = {An Online Mirror Descent Learning Algorithm for Multiproduct Inventory Systems},
+  journal = {Operations Research},
+  year = {2026},
+  doi = {10.1287/opre.2024.0982},
+  url = {https://doi.org/10.1287/opre.2024.0982},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Policy_regulation_institutional_shock; Platform_data_privacy_market_design; Operations_marketing_decision_lever; 中文解说：本文研究一个多产品、定期评审、有缺货且包含仓库容量约束的库存控制问题，并从审查数据中的需求学习角度重新考察这一经典问题。与传统文献不同，研究不假设需求分布先验已知；决策者只能观察销售数据，而未观测到的缺货数量不可见。现有在线学习算法在大规模产品菜单库存系统中提供高质量解方面存在局限。作者采用并创新循环更新技术下的镜像下降法，以应对产品菜单高维度挑战。理论上，算法遗憾界对产品数量呈对数依赖，相比既有文献中平方根型依赖有显著改进。基于实证数据的数值研究显示，该方法能产生优于现有先进方法的库存策略，尤其适合大量产品目录管理，并据此给出实施指南和调参建议。；Published online April 29, 2026}
+}
+
+@article{DmitryMitrofanov2026AssortmentOptimizationwithRepl,
+  author = {Dmitry Mitrofanov and Huseyin Topaloglu and Yuheng Wang},
+  title = {Assortment Optimization with Replacement Options for Retail Platforms with Stockout Risk},
+  journal = {Operations Research},
+  year = {2026},
+  doi = {10.1287/opre.2024.1074},
+  url = {https://doi.org/10.1287/opre.2024.1074},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Platform_data_privacy_market_design; Operations_marketing_decision_lever; 中文解说：许多在线平台作为市场促进者运营，并不直接控制所售商品库存，客户下单时所选产品可能有较大概率缺货。平台因此常要求客户同时选择首选项和替代项。本文研究这类零售平台在缺货风险下的选品优化问题：若首选可用则提供首选；若首选不可用但替代可用则提供替代；否则不提供产品。作者使用多项 logit 模型刻画顾客选择过程，并考虑非自适应和自适应两类问题，前者中顾客在同一产品集合中选择首选和替代，后者中可选替代集合取决于首选项。两类问题均为 NP 难。主要技术贡献是为自适应变体提出多项式时间近似方案，并为非自适应变体提出完全多项式时间近似方案。基于 Instacart 数据的分析表明，显式建模替换选项并采用自适应替代组合策略可以带来显著收入收益。；Published online May 11, 2026}
+}
+
+@article{WenzhiGao2026BeyondmathcalOsqrtTRegretDecou,
+  author = {Wenzhi Gao and Dongdong Ge and Chunlin Sun and Chenyu Xue and Yinyu Ye},
+  title = {Beyond {$\mathcal{O}(\sqrt{T})$} Regret: Decoupling Learning and Decision Making in Online Linear Programming},
+  journal = {Operations Research},
+  year = {2026},
+  doi = {10.1287/opre.2024.1575},
+  url = {https://doi.org/10.1287/opre.2024.1575},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Platform_data_privacy_market_design; 中文解说：在线线性规划在收入管理和资源分配中都很重要，近期研究重点是开发高效的一阶在线学习算法。尽管一阶方法在实证中表现良好，它们通常只能达到 O(sqrt T) 遗憾，弱于最先进基于线性规划的在线算法所保证的 O(log T) 界。本文建立一个一般框架：当线性规划对偶问题满足特定误差界条件时，可改进 O(sqrt T) 遗憾结果。作者首次展示，在连续支撑集下，一阶学习算法可实现 o(sqrt T) 遗憾；在超出非退化假设的有限支撑集下，可实现 O(log T) 遗憾。研究显著改善现有遗憾结果，并为顺序决策提供了将学习与决策解耦的新见解。；Published online April 2, 2026}
+}
+
+@article{JinchengYang2026DecisionMakingwithSideInformat,
+  author = {Jincheng Yang and Luhao Zhang and Ningyuan Chen and Rui Gao and Ming Hu},
+  title = {Decision Making with Side Information: A Causal Transport Robust Approach},
+  journal = {Operations Research},
+  year = {2026},
+  doi = {10.1287/opre.2024.0997},
+  url = {https://doi.org/10.1287/opre.2024.0997},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Disclosure_reporting_information; Platform_data_privacy_market_design; Operations_marketing_decision_lever; 中文解说：本文研究带有辅助信息的随机优化问题，即决策前可以观察协变量数据以更好地指导决策。为同时利用随机问题参数在给定协变量值下的条件分布信息结构，并防范数据不确定性，作者提出基于因果运输距离的分布鲁棒模型。研究推导了用于评估最坏情况预期成本的对偶重表述，并表明因果运输距离球内的最坏情况分布保留了从名义分布传递而来的条件信息结构。在优化仿射决策规则时，作者识别出整体问题可通过凸规划求解的情形。在成本函数相对于一维决策变量凸的情况下，研究进一步识别出一类新的鲁棒最优非参数决策规则。；Published online April 29, 2026}
+}
+
+@article{SongchenJiang2026DualSourcingMadeEasyDistributi,
+  author = {Songchen Jiang and Zhaolin Li and Sheng Bi and Chung-Piaw Teo and Min Huang},
+  title = {Dual Sourcing Made Easy: Distributionally Robust Optimization of Inventory Systems Under Independent Demand},
+  journal = {Operations Research},
+  year = {2026},
+  doi = {10.1287/opre.2024.1481},
+  url = {https://doi.org/10.1287/opre.2024.1481},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Platform_data_privacy_market_design; Operations_marketing_decision_lever; 中文解说：本文将 Scarf 的经典最小-最大 newsvendor 模型从单周期设定推广到跨期独立需求的多周期库存系统。该扩展利用均值-方差分析捕捉提前期动态效应，从而得到最优基础库存水平的封闭形式表达式。作为应用，作者研究一个具有固定提前期和缺货延期的单产品双源补给系统，并证明最优的定制基础-高峰策略允许一个可处理的封闭形式近似，其中基础库存被明确校准以考虑提前期影响。该方法提供了一个简单的无分布规则，用于在双源系统中权衡库存成本和服务水平。使用跨国食品制造商数据的实证验证显示，该模型可提高服务水平、减少缺货，并保持成本效率；其根据不同提前期和需求条件调整基础库存的能力，对于缓解供应链波动尤其有价值。；Published online April 9, 2026}
+}
+
+@article{TianhuDeng2026DualSourcinginanAssemblySystem,
+  author = {Tianhu Deng and Feiyu Shao and Jing-Sheng Jeannette Song and Yi Yu},
+  title = {Dual Sourcing in an Assembly System: A Simple and Effective Critical-Set Base-Surge Policy},
+  journal = {Operations Research},
+  year = {2026},
+  doi = {10.1287/opre.2023.0411},
+  url = {https://doi.org/10.1287/opre.2023.0411},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Policy_regulation_institutional_shock; Operations_marketing_decision_lever; 中文解说：为增强供应链韧性，组装制造商越来越多采用双源策略，利用常规来源和更快但成本更高的快递来源为关键部件供货。既有研究主要关注单一项目系统，而组装系统中多个组件双源订单协调仍较少被探索。本文提出临界集基础-急增政策 CSBS：用固定订单政策满足常规来源的基本需求，并用临界集政策处理快速来源的激增需求。在 CS 政策下，只有临界集合内的组件才从快速来源补充，并将其净库存提高到共同阈值。作者揭示一种较弱的加法可分离性，证明 CSBS 政策下状态指数收敛，建立性能理论界限，并证明当常规提前期增长时其渐近最优性。结果可扩展到只有部分组件双源供应的情形。数值实验显示，相较基准 Tailored Base-Surge 政策，CSBS 显著缩小最优差距；作者还提出参数易于计算的 CSBS 版本，并证明其性能与完整 CSBS 相近。；Published online April 8, 2026}
+}
+
+@article{WenshuoGuo2026LeveragingReviewsLearningtoPri,
+  author = {Wenshuo Guo and Nika Haghtalab and Kirthevasan Kandasamy and Ellen Vitercik},
+  title = {Leveraging Reviews: Learning to Price with Buyer and Seller Uncertainty},
+  journal = {Operations Research},
+  year = {2026},
+  doi = {10.1287/opre.2023.0447},
+  url = {https://doi.org/10.1287/opre.2023.0447},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Platform_data_privacy_market_design; Operations_marketing_decision_lever; 中文解说：在线市场中，买家经常使用来自相同类型客户的评论来估计商品价值，例如服装中的身高或护肤品中的皮肤类型。缺少相关评论的客户可能只愿意以较低价格购买，因此卖家在设定高价和积累足够评论以便买家形成价值判断之间存在权衡。同时，卖家也可利用评论衡量商品需求。本文研究在线环境中的定价问题：卖家依次与有限类型买家互动，每轮设定价格；买家到来后检查相同类型先前买家的评论，并在认为自身事前效用为正时购买。卖家在定价时不知道买家类型和类型分布。研究提供了一个无遗憾算法，使卖家获得高收入，并给出匹配的下界。；Published online May 6, 2026}
+}
+
+@article{YongLiang2026OnlineJointAssortmentInventory,
+  author = {Yong Liang and Xiaojie Mao and Shiyuan Wang},
+  title = {Online Joint Assortment-Inventory Optimization Under {MNL} Choices},
+  journal = {Operations Research},
+  year = {2026},
+  doi = {10.1287/opre.2023.0167},
+  url = {https://doi.org/10.1287/opre.2023.0167},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Platform_data_privacy_market_design; Operations_marketing_decision_lever; 中文解说：本文研究在线联合商品组合-库存优化问题，假设每个顾客选择行为遵循多项 logit 选择模型，且吸引参数事先未知。零售商定期做出商品组合和库存决策，在最大化预期总利润的同时从客户选择观察中动态学习吸引参数。作者提出一种新算法，在在线决策中的产品组合和库存管理中有效平衡探索与利用。算法基于新的 MNL 吸引参数估计器、一种通过自适应调整已知和未知参数来激励探索的方法，以及一个用于给定参数静态单周期选品-库存规划问题的优化预言机。研究建立算法遗憾上界，并给出问题下界，表明当静态优化预言机精确时，算法实现接近最优的遗憾率。作者还将近似静态优化算子纳入算法，约束静态优化误差对遗憾的影响，并通过数值研究证明算法有效性。最后，研究扩展到库存结转和客户到达分布学习情形。；Published online April 7, 2026}
+}
+
+@article{ZiyanZhou2026OptimalInventoryAllocationforI,
+  author = {Ziyan Zhou and Tong Wang and Jingwei Zhang},
+  title = {Optimal Inventory Allocation for Indifferent Goods Under Dynamic Substitution},
+  journal = {Operations Research},
+  year = {2026},
+  doi = {10.1287/opre.2025.2228},
+  url = {https://doi.org/10.1287/opre.2025.2228},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Operations_marketing_decision_lever; 中文解说：缺货引起的替代即使在高度对称设定中也会产生复杂的库存随机动态。本文研究联合产品组合和库存分配问题：企业将固定总库存 m 单位分配给 n 种完全可替代的产品类型，例如颜色或设计。顾客对可用类型无偏好，并依次到达，每位顾客随机均匀地从非空类型中选择一种购买一单位；销售过程在只剩一种产品类型有库存时终止。目标是选择最大化预期总销售数量的初始库存分配。该问题此前仅在 n=2 和 n=3 情形下通过复杂归纳法求解。本文解决任意 n 和 m 的一般情形，证明最优分配策略是平衡的，即任意两种产品库存水平相差不超过一单位。证明依赖于通过独立指数时钟将离散销售过程嵌入连续时间，从而将库存耗尽时间转换为独立 Erlang 随机变量。作者还在固定顾客数量和多项 logit 选择模型的经典设定中展示该嵌入方法的适用范围。；Published online April 7, 2026}
+}
+
+@article{KatherineBAdams2026PlanningaCommunityApproachtoDi,
+  author = {Katherine B. Adams and Justin J. Boutilier and Sarang Deo and Yonatan Mintz},
+  title = {Planning a Community Approach to Diabetes Care in Low- and Middle-Income Countries Using Optimization},
+  journal = {Operations Research},
+  year = {2026},
+  doi = {10.1287/opre.2023.0248},
+  url = {https://doi.org/10.1287/opre.2023.0248},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Disclosure_reporting_information; Platform_data_privacy_market_design; Operations_marketing_decision_lever; 中文解说：糖尿病是全球卫生优先事项，尤其是在低收入和中等收入国家，这些国家超过 50 percent 的早死归因于高血糖。社区卫生工作者项目可以为糖尿病早期发现和管理提供负担得起且符合文化情境的方案。本文提出一个优化框架，以确定个性化社区卫生工作者访问计划，在社区层面最大化血糖控制。框架显式建模筛查新患者与管理已治疗个体之间的权衡，并考虑患者动机状态，因为这些状态会影响其是否参加治疗或中途退出。通过估计患者健康和动机状态，模型构建访问计划，以减少退出率并改善资源分配。作者将该方法应用于印度城市贫民窟的运营数据，生成社区卫生工作者访问计划。结果显示，在保持与最佳基准方法相同容量的情况下，该方法最多可将空腹血糖降低 25 percent，并且在信息不完整时仍表现良好。；Published online May 8, 2026}
+}
+
+@article{JingweiJi2026RiskAwareLinearBanditsTheoryan,
+  author = {Jingwei Ji and Renyuan Xu and Ruihao Zhu},
+  title = {Risk-Aware Linear Bandits: Theory and Applications in Smart Order Routing},
+  journal = {Operations Research},
+  year = {2026},
+  doi = {10.1287/opre.2024.0771},
+  url = {https://doi.org/10.1287/opre.2024.0771},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Disclosure_reporting_information; Platform_data_privacy_market_design; Operations_marketing_decision_lever; 中文解说：受金融决策中机器学习实践因素的启发，例如风险规避和大型动作空间，本文研究带有智能订单路由应用的风险感知型多臂赌博机优化问题。基于 NASDAQ TotalView-ITCH 数据中初步观察到的线性价格影响，作者研究风险感知线性上下文 bandits。目标是在动作奖励为未知参数线性函数的设定中，通过均值方差度量最小化遗憾。基于方差最小化的全局最优设计，作者提出实例无关的风险感知探索后承诺算法 RISE 和实例相关的风险感知逐步淘汰算法 RISE++，并分析近似最优遗憾上界。使用合成数据和 NASDAQ ITCH 数据的智能订单路由实验显示，线性结构假设得到数据支持，且 RISE 与 RISE++ 在均值方差遗憾方面显著优于竞争方法，尤其是在复杂决策场景中。；Published online May 15, 2026}
+}
+
+@article{SpyrosAngelopoulos2026SearchGameswithPredictions,
+  author = {Spyros Angelopoulos and Thomas Lidbetter and Konstantinos Panagiotou},
+  title = {Search Games with Predictions},
+  journal = {Operations Research},
+  year = {2026},
+  doi = {10.1287/opre.2024.1498},
+  url = {https://doi.org/10.1287/opre.2024.1498},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Disclosure_reporting_information; 中文解说：本文提出一种新的搜索博弈研究背景：移动搜索者与静止隐藏者博弈，搜索者拥有关于隐藏者位置的可能有误信息或预测。目标是在搜索策略的一致性和鲁棒性之间建立紧密权衡；一致性指预测正确时最坏情况下的预期收益，鲁棒性指不对预测质量作任何假设时最坏情况下的预期收益。研究是学习增强算法领域中首个处理混合策略全部力量的搜索博弈工作；此前研究主要关注确定性策略，或依赖不能保证对抗情形下最坏情况稳健性的随机假设。作者提供一个证明一致性与鲁棒性权衡最优性的框架，适用于离散和连续空间、有界和无界空间中的搜索博弈，并通过离散位置搜索、带随机遗漏的搜索和无限线上搜索三个经典例子说明方法。该技术也可推广到学习增强环境下的一般两人零和博弈。；Published online April 9, 2026}
+}
+
+@article{KayhanBehdin2026SparseGaussianGraphicalModelsw,
+  author = {Kayhan Behdin and Wenyu Chen and Rahul Mazumder},
+  title = {Sparse Gaussian Graphical Models with Discrete Optimization: Computational and Statistical Perspectives},
+  journal = {Operations Research},
+  year = {2026},
+  doi = {10.1287/opre.2023.0381},
+  url = {https://doi.org/10.1287/opre.2023.0381},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Platform_data_privacy_market_design; 中文解说：本文研究无向高斯图模型下稀疏图学习问题，这是统计机器学习中的关键问题。给定来自 p 个变量多元高斯分布的 n 个样本，目标是在精度矩阵稀疏的假设下估计 p 乘 p 逆协方差矩阵。作者提出 GraphL0BnB，这是一种基于伪似然函数的 L0 惩罚估计器；多数早期方法基于 L1 松弛。该估计量可表述为凸混合整数规划问题，但当 p 约为 100 时商业求解器计算可能困难。为解决该问题，作者提出自定义非线性分支定界框架，并用定制一阶方法求解节点松弛问题。作为框架关键组成部分，研究还提出用于获得高质量原始解的大规模求解器。作者推导新的统计保证，包括估计和变量选择，并说明该方法如何改进既有估计器。真实和合成数据实验表明，该分支定界框架相较商业求解器有显著优势，并在运行时间和统计性能上优于学习稀疏图模型的先进方法。；Published online April 9, 2026}
+}
+
+@article{AliAouad2026ThePandorasBoxProblemwithSeque,
+  author = {Ali Aouad and Jingwei Ji and Yaron Shaposhnik},
+  title = {The Pandora's Box Problem with Sequential Inspections},
+  journal = {Operations Research},
+  year = {2026},
+  doi = {10.1287/opre.2024.0733},
+  url = {https://doi.org/10.1287/opre.2024.0733},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Disclosure_reporting_information; Operations_marketing_decision_lever; 中文解说：潘多拉魔盒问题是经济理论中的核心模型，刻画代理人在不确定选项中寻找最佳选择的过程。本文研究一个重要推广：代理人可以支付较高费用完全打开盒子以揭示精确价值，也可以以较低成本部分打开盒子，从而引入信息获取与成本效率之间的新权衡。作者建立难度结果，并运用随机优化技术系统分析该模型，包括识别最优策略结构属性、推导问题松弛和可证明接近最优的解、刻画特殊但非平凡情况下的最优策略，以及通过广泛数值研究比较不同策略表现。研究表明，基于直觉的阈值策略可以有效指导搜索决策，并扩展经典潘多拉魔盒问题的最优解思想。；Published online May 7, 2026}
+}
+
+@article{BradfordLevy2026CautionAheadNumericalReasoning,
+  author = {Bradford Levy},
+  title = {Caution Ahead: Numerical Reasoning and Look-Ahead Bias in {AI} Models},
+  journal = {Journal of Accounting Research},
+  year = {2026},
+  doi = {10.1111/1475-679x.70058},
+  url = {https://doi.org/10.1111/1475-679x.70058},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Disclosure_reporting_information; 中文解说：近来会计和金融研究强调现代人工智能系统在多个基础任务中表现出超人类性能，但相关文献通常缺乏经济理由来解释 AI 模型为何表现更佳，因为这些模型多为黑箱。本文通过一系列实验打开黑箱，直接解释 AI 模型在会计和金融相关任务上为何表现出色。研究表明，AI 模型的许多优越表现可归因于模型本身产生的伪像，而非经济机制。聚焦可能使相关论文产生偏差的两个关键组件，作者首先显示大型语言模型数值推理能力很差，因此在这些场景中的应用应谨慎；其次，商业 LLM 存在显著后见之明偏差，这可能解释其在多种设定中的大部分预测能力。；Published online May 6, 2026}
+}
+
+@article{ElizabethBlankespoor2026GenerativeAIinFinancialReporti,
+  author = {Elizabeth Blankespoor and Ed deHaan and Qianqian Li},
+  title = {Generative {AI} in Financial Reporting},
+  journal = {Journal of Accounting Research},
+  year = {2026},
+  doi = {10.1111/1475-679x.70050},
+  url = {https://doi.org/10.1111/1475-679x.70050},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Disclosure_reporting_information; 中文解说：生成式人工智能（GAI）可能会改变财务报告过程的许多方面，并催生大量的学术研究。我们通过考察企业在报告过程的一个重要部分，也就是编写披露信息时，已经开始使用 GAI 的程度，迈出了早期一步。我们首先评估一种商用工具检测披露文件中 GAI 写作的能力，并发现它能够可靠地识别现实样本中非常少量的 GAI 使用。然后我们分析了公司实际的收益公告、电话会议准备发言稿、风险因素、管理层讨论与分析（MD\&A）以及首次公开募股（IPO）文件直至 2024 年，并发现所有五种披露类型中都存在统计上显著的人工智能生成内容使用情况，在 2024 年高达 4.5% 的新文本是由人工智能生成的。使用量在横截面中如预期地更高，并且具有较高 GAI 的文件在语言特性上系统地不同。我们的研究提供了关于 GAI 在财务报告中的使用和影响的初步见解，并激励了未来在这个不断发展的领域中的研究。；Published online April 7, 2026}
+}
+
+@article{FrankEcker2026HowStockMarketParticipantsUseG,
+  author = {Frank Ecker and Xitong Li and Yilan Li and Fan Wu},
+  title = {How Stock Market Participants Use Generative Artificial Intelligence: Evidence from User-Platform Interaction Data},
+  journal = {Journal of Accounting Research},
+  year = {2026},
+  doi = {10.1111/1475-679x.70051},
+  url = {https://doi.org/10.1111/1475-679x.70051},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Disclosure_reporting_information; Platform_data_privacy_market_design; Governance_finance_actor; 中文解说：本文提供了关于股票市场参与者如何使用生成式人工智能（GenAI）处理投资相关信息的描述性证据。利用来自中国最大的 GenAI 平台之一在 2024 年上半年的 170 万条股票相关查询数据集，我们记录了用户查询涵盖广泛的主题和任务，并且随着使用强度和金融素养的不同而系统性变化。查询活动在公司披露事件周围增加，但这些增加主要跟踪同期的媒体报道。我们也发现了证据，这与自愿的管理层披露信息量与投资者对 GenAI 的依赖之间的替代关系一致。简洁且包含方向上准确的交易信号的答案更有可能促使平台持续参与。随着时间推移，用户后续的查询越来越多地反映了早期 GenAI 回答中的具体性和金融术语。在市场层面，GenAI 的使用与更高的知情交易衡量标准和更低的流动性相关联，而 GenAI 生成答案中的聚合情绪与同日异常收益相关联，特别是在用户反馈积极的情况下。总体而言，我们的研究结果提供了关于散户投资者在早期采用 GenAI 的见解，并为讨论 GenAI 如何塑造金融市场中的信息处理提供了参考。；Published online April 8, 2026}
+}
+
+@article{JungHoChoi2026HumanAIinAccountingEarlyEviden,
+  author = {Jung Ho Choi and Chloe L. Xie},
+  title = {Human + {AI} in Accounting: Early Evidence from the Field},
+  journal = {Journal of Accounting Research},
+  year = {2026},
+  doi = {10.1111/1475-679x.70052},
+  url = {https://doi.org/10.1111/1475-679x.70052},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Disclosure_reporting_information; Platform_data_privacy_market_design; Operations_marketing_decision_lever; 中文解说：本文提供了生成式人工智能（GenAI）在会计领域中于会计师和任务层面的整合及影响的初步证据。利用来自 277 名专业会计师的调查数据，我们记录了关于 GenAI 采用模式、感知收益以及担忧方面的显著异质性。利用来自一个服务于 79 家小型和中型企业的 AI 赋能会计平台的专有现场数据，我们分析了超过 200,000 条交易级记录。我们记录了生成式人工智能的采用与显著的生产力提升以及劳动力从常规数据录入向商业沟通和质量保证任务的系统性重新分配相关联。生成式 AI 的使用还与财务报告质量的提高有关，表现为更详细的分类账以及月末结账速度更快。通过考察人与人工智能之间的互动，我们发现会计师会选择性地在人工智能置信度评分较低时进行干预，这与专业技能和 AI 之间的互补性一致。一个框架化的田野实验进一步表明，虽然 AI 辅助提高了分类的平均准确率，依赖非共识的 AI 建议可以增加错误的风险。总体而言，我们的研究结果强调了 GenAI 在会计领域中的潜力和风险，并表明在实践中，人工智能最有效的方式是作为增强而不是替代专业判断的工具。；Published online April 16, 2026}
+}
+
+@article{MaryBrookeBillings2026IncidenceRiskandDisclosureofCo,
+  author = {Mary Brooke Billings and Robert W. Holthausen and Christine Petrovits and Danye Wang},
+  title = {Incidence, Risk, and Disclosure of Corporate Litigation: Insights from Federal Court Filings},
+  journal = {Journal of Accounting Research},
+  year = {2026},
+  doi = {10.1111/1475-679x.70071},
+  url = {https://doi.org/10.1111/1475-679x.70071},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=Disclosure_reporting_information; Policy_regulation_institutional_shock; Platform_data_privacy_market_design; 中文解说：本文汇总并描述 2006 年至 2021 年在联邦地区法院提起的 174,782 起诉讼案件，涉及 218,437 名公共公司诉讼被告。诉讼涵盖产品责任、民权歧视、合同违约、不当薪酬和劳动做法、反垄断、腐败、证券违规、污染以及知识产权侵权等指控。样本在公司、行业、时间、诉讼类型、原告和结果方面具有丰富差异，既反映公司活动，也反映社会、政治和监管趋势。虽然许多主张并不重大，但有些在个别或汇总层面很重要；23 percent 的被告在诉讼立案前后经历市场价值下降超过现有资产 10 percent。总体法律暴露与更高收益波动性和更低盈利能力相关。后续测试表明，重大性、公共和私人执行、企业信息环境以及其他公司特征，会影响管理层披露这些索赔的决定。研究为进一步考察被忽视的公司诉讼类型奠定基础。；Published online May 11, 2026}
+}
+
+@article{PietroABianchi2026MonitoringQualityofMafiaConnec,
+  author = {Pietro A. Bianchi and Jere R. Francis and Antonio Marra and Nicola Pecchiari},
+  title = {Monitoring Quality of Mafia-Connected Accountants},
+  journal = {Journal of Accounting Research},
+  year = {2026},
+  doi = {10.1111/1475-679x.70055},
+  url = {https://doi.org/10.1111/1475-679x.70055},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=Disclosure_reporting_information; Policy_regulation_institutional_shock; Platform_data_privacy_market_design; Governance_finance_actor; Operations_marketing_decision_lever; 中文解说：我们调查了具有黑手党关系的会计师在其作为“清白”公司，也就是没有已知有组织犯罪联系的公司的审计师角色中的监控质量。利用一个专有的政府数据库，我们通过这些公司的高管、董事或股东识别出据称与黑手党有联系的意大利企业。我们将“可疑会计师”定义为那些为这些有黑手党背景的公司担任审计师的人，承认他们可能与犯罪实体有关联。我们预测并发现了证据表明，受到有嫌疑会计师监控的“清白”客户更有可能采取减少应税收入的盈余管理行为，相比之下，对照样本中的“清白”公司由没有已知黑手党联系的会计师监控。我们的研究结果表明，与黑手党有联系的会计师在“清洁”经济中充当低质量的监督者。；Published online April 8, 2026}
+}
+
+@article{EunjeeKim2026QuidProQuoPrivateInformationFl,
+  author = {Eunjee Kim and Hai Pham},
+  title = {Quid Pro Quo? Private Information Flows in Shareholder Activism: Evidence from Mutual Fund Families},
+  journal = {Journal of Accounting Research},
+  year = {2026},
+  doi = {10.1111/1475-679x.70059},
+  url = {https://doi.org/10.1111/1475-679x.70059},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=Disclosure_reporting_information; Governance_finance_actor; 中文解说：本文假设在激进投资者活动期间，信息会从目标公司流向大股东，并且这些信息流动具有治理后果。聚焦于积极管理的共同基金家族，我们发现，在激进投资者发起运动期间，持股量大的基金家族的知情交易增加，相对于投资于相同公司的持股量小的基金家族。这种影响在参加更多私人邀请投资会议的企业中更强，这些企业面临更大的激进投资者运动威胁，并且更难估值。与从管理层流向大型基金家族的信息一致，当公平披露条例执行不力以及信息对企业有利时，这种影响会增强。此外，增加的信息优势与这些投资者更友好的管理层投票行为，以及目标公司更可能在激进投资者活动中获胜并保留董事会席位相关。总体而言，我们的研究结果与一种可能的利益交换一致，在这种交换中，投资者从管理层获取信息并采取支持管理的行为。；Published online April 16, 2026}
+}
+
+@article{AndreaTillet2026RevenueRecognitionComparabilit,
+  author = {Andrea Tillet},
+  title = {Revenue Recognition Comparability and Analysts' Disclosure Processing Costs},
+  journal = {Journal of Accounting Research},
+  year = {2026},
+  doi = {10.1111/1475-679x.70068},
+  url = {https://doi.org/10.1111/1475-679x.70068},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=Disclosure_reporting_information; Policy_regulation_institutional_shock; 中文解说：本文考察财务会计准则委员会在 ASC 606 下的收入确认指南是否影响企业间以及行业间的收入可比性，以及收入可比性是否降低分析师的信息披露处理成本。作者从 10-K 文件中提取企业收入政策披露，衡量其文本相似度，并比较不同企业和行业之间的收入政策。研究发现，采用 ASC 606 后，来自不同行业但具有类似收入生成交易的公司收入可比性提高；相比之下，同一行业中具有类似收入生成交易的公司之间收入可比性下降。此外，虽然分析师在公司收入可比性更高时更可能预测收入，但 ASC 606 下这种收入可比性的益处不那么明显，表明 ASC 606 相关的收入可比性变化给分析师带来了披露处理成本。；Published online May 12, 2026}
+}
+
+@article{WayneGuay2026InternalInformationQualityandP,
+  author = {Wayne Guay and Chongho Kim and Oscar Timmermans},
+  title = {Internal Information Quality and, Performance Metric Selection},
+  journal = {Journal of Accounting and Economics},
+  year = {2026},
+  doi = {10.1016/j.jacceco.2026.101894},
+  url = {https://doi.org/10.1016/j.jacceco.2026.101894},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=Disclosure_reporting_information; 中文解说：我们考察了公司内部信息质量（IIQ）在设计高管激励合同中的作用。我们发现，更高的 IIQ 与更多的绩效指标相关，并且与同行业公司的合同差异更大，特别是在非财务维度。这些关系在我们考察由于两个金融会计准则可能引起的外生变化而引发的 IIQ 变动时成立。我们进一步发现，当 IIQ 较高时，纳入更多数量和类型更不相同的非财务指标与未来的盈利能力正相关。我们的结果与公司的内部信息质量是绩效指标选择中的摩擦力这一假设一致。；Published online April 18, 2026}
+}
+
+@article{LeonardoPBarcellos2026ProfitFueledCorporateCynicism,
+  author = {Leonardo P. Barcellos and Scott A. Emett},
+  title = {Profit-Fueled Corporate Cynicism},
+  journal = {Journal of Accounting and Economics},
+  year = {2026},
+  doi = {10.1016/j.jacceco.2026.101896},
+  url = {https://doi.org/10.1016/j.jacceco.2026.101896},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=Disclosure_reporting_information; Platform_data_privacy_market_design; Governance_finance_actor; 中文解说：大量的文献记录了许多家庭在股票上的投资不足，但这种行为背后的信念仍然知之甚少。我们研究了美国人对公共公司的愤世嫉俗态度作为一种信念结构，它有助于解释有限的市场参与度，并考察其流行程度、潜在机制以及减轻它的策略。在全国代表性调查中，我们发现企业犬儒主义普遍存在，并且负面预测个人投资股票的可能性。基于这些发现，我们进行了一系列实验，并提供了因果证据表明企业愤世嫉俗态度减少了股票投资。我们将进一步证明，认为公司追求利润最大化会滋生企业犬儒主义，并且通过重塑对利润最大化或利润本身的信念可以减少犬儒主义。具体而言，当公司在叙述性披露中强调更广泛的利益相关者责任时，当人们被提示从投资者的角度出发时，以及当财经媒体关注公司利润如何使大多数美国人受益而不是加剧不平等的时候，犬儒主义就会减少。；Published online April 17, 2026}
+}
+
+@article{AndreyGolubov2026AnAccountingBasedMeasureofValu,
+  author = {Andrey Golubov and Theodosia Konstantinidi},
+  title = {An Accounting-Based Measure of Valuation Uncertainty},
+  journal = {The Accounting Review},
+  year = {2026},
+  doi = {10.2308/tar-2023-0399},
+  url = {https://doi.org/10.2308/tar-2023-0399},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Disclosure_reporting_information; Governance_finance_actor; Operations_marketing_decision_lever; 中文解说：现有的估值不确定性衡量方法要么是间接的，要么仅限于小样本。我们使用一种基于会计的估值模型来估算一系列假设的内在股权价值，并通过它们之间的差异来衡量不确定性。我们表明，我们的度量反映了现金流和折现率的不确定性，并解释了首次公开募股招股说明书和并购公平意见中的价格范围，并且能够增量预测各种未来结果，这些结果表明存在不确定性。我们的度量在流行资产定价背景下的应用产生了关于价值溢价性质的新见解。我们的论文展示了会计信息如何被用来总结内在股权价值的不确定性。；Published online April 3, 2026}
+}
+
+@article{VivekPandey2026ContractualPrivateDisclosuresi,
+  author = {Vivek Pandey},
+  title = {Contractual Private Disclosures in Supply Chains and Managerial Learning from Financial Markets},
+  journal = {The Accounting Review},
+  year = {2026},
+  doi = {10.2308/tar-2024-0472},
+  url = {https://doi.org/10.2308/tar-2024-0472},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Disclosure_reporting_information; Platform_data_privacy_market_design; Operations_marketing_decision_lever; 中文解说：本文考察要求客户向供应商私下分享未来需求预测的合同（“需求预测合同”或 DF 合同）是否会影响供应商在投资决策中对股价这一替代信息来源的依赖程度。如果供应商认为这些预测比股价更直接反映未来需求，就可能减少依赖股价来指导投资。使用手工收集数据，作者发现供应商首次进入 DF 合同后，投资对股价的敏感度显著降低；该效应在预测更可信、需求更不确定以及投资更不可逆时更强。供应商绩效（以资产回报率和经营现金流衡量）在 DF 合同后改善。总体而言，当更直接的未来需求信息可得时，管理者会减少在实际决策中对股价的依赖。；Published online May 11, 2026}
+}
+
+@article{YongtaeKim2026CrossBorderImpactoftheESGDiscl,
+  author = {Yongtae Kim and Chengzhu Sun and Yi Xiang and Cheng Zeng},
+  title = {Cross-Border Impact of the {ESG} Disclosure Mandate: Evidence from Foreign Government Procurement Contracts},
+  journal = {The Accounting Review},
+  year = {2026},
+  doi = {10.2308/tar-2024-0178},
+  url = {https://doi.org/10.2308/tar-2024-0178},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=Disclosure_reporting_information; Policy_regulation_institutional_shock; Governance_finance_actor; Operations_marketing_decision_lever; 中文解说：本研究考察强制披露环境、社会和治理（ESG）信息如何影响企业竞标外国政府采购合同的竞争力。利用各国 ESG 披露要求的错位实施，我们发现企业在其母国强制实施 ESG 披露后，从外国政府获得了更多且更大的合同。我们表明，ESG 披露要求通过两个渠道影响政府采购的全球分配：增加 ESG 信息的透明度和增强 ESG 表现。该指令的效果在政府客户更加关注 ESG、采购过程包含 ESG 相关要求、政府客户拥有更大的潜在供应商池、指令执行更为严格以及投标人在指令发布后显著提高其 ESG 透明度的情况下更为明显。总体而言，我们的研究结果提供了关于强制性 ESG 披露跨境影响的新见解。；Published online April 8, 2026}
+}
+
+@article{DanyeWang2026FinancialReportingandDetection,
+  author = {Danye Wang},
+  title = {Financial Reporting and Detection of Labor Union Misconduct},
+  journal = {The Accounting Review},
+  year = {2026},
+  doi = {10.2308/tar-2024-0710},
+  url = {https://doi.org/10.2308/tar-2024-0710},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=Disclosure_reporting_information; Policy_regulation_institutional_shock; Platform_data_privacy_market_design; 中文解说：工会是促进工人保护和公平的核心，但不当行为会削弱其倡导能力。尽管已有超过 60 年的规定要求工会提交财务报告，关于这些规定有效性的争议仍然存在。支持者认为透明度揭露了不当行为，批评者则质疑报告是否能限制不当行为。会计研究表明财务信息可以揭露上市公司欺诈，但其是否适用于工会尚不清楚。使用手工收集数据，本文考察财务报告在发现和惩戒工会不当行为方面的作用。结果显示，报告信息可以揭露不当行为，并且 2004 年监管变更后，受加强报告要求约束的工会检出率和惩罚率增加。进一步分析表明，工会利益相关者，包括成员、雇主、媒体以及反工会组织，会利用这些信息帮助揭露不当行为。总体而言，财务报告在促进工会内部问责方面发挥重要作用。；Published online May 4, 2026}
+}
+
+@article{TravisChow2026MandatoryInformationExchangeCr,
+  author = {Travis Chow and Edward L. Maydew and Guoman She},
+  title = {Mandatory Information Exchange, Cross-Border Income Shifting, and the Physical Flow of Tangible Goods},
+  journal = {The Accounting Review},
+  year = {2026},
+  doi = {10.2308/tar-2024-0525},
+  url = {https://doi.org/10.2308/tar-2024-0525},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=Disclosure_reporting_information; Policy_regulation_institutional_shock; Platform_data_privacy_market_design; 中文解说：我们考察政府之间的强制性税收信息交换协议是否对企业实体商品贸易产生实际影响。我们提出，通过低税管辖区流动的部分有形商品的实体贸易旨在便利收入转移。因此，通过强制性信息交换协议对执法的冲击可能导致企业改变商品的实体流动。利用企业层面的集装箱数据，我们发现，美国采用双边税收信息交换协议（TIEAs）后，美国企业从相关管辖区的进口量显著下降。我们也发现了重新配置效应：美国企业增加了从与受影响管辖区处于同一子区域的司法管辖区的进口量，导致总进口量几乎没有总体变化。据我们所知，本研究是首次记录执法相关税收披露、收入转移和实际贸易流量之间联系的研究。；Published online April 13, 2026}
+}
+
+@article{MichelleLNessa2026MarketLeadersTaxMotivatedIncom,
+  author = {Michelle L. Nessa and Xinjie Tang and Ryan J. Wilson},
+  title = {Market Leaders' Tax-Motivated Income Shifting and {U.S.} Domestic Firms' Investment Efficiency},
+  journal = {The Accounting Review},
+  year = {2026},
+  doi = {10.2308/tar-2024-0328},
+  url = {https://doi.org/10.2308/tar-2024-0328},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=Disclosure_reporting_information; Policy_regulation_institutional_shock; Platform_data_privacy_market_design; 中文解说：本文考察美国国内企业的投资决策是否受到其对市场领导者税收驱动收入转移预期的影响。市场领导者的财务报告可以帮助同行评估行业状况和潜在投资回报，但收入转移会掩盖利润的地域来源并降低披露信息量。因此，当同侪预期领导者会转移收入时，它们对自身投资结果面临更大不确定性。与不确定性下投资理论一致，研究发现当市场领导者预期收入转移增加时，美国国内企业对投资机会的反应不那么敏感；这一效应集中在投资不可逆性更高、且市场领导者地域披露透明度更低的企业中。研究识别出收入转移的一种新溢出成本，并表明提高跨国公司地域报告透明度或限制收入转移的政策可能改善国内企业投资决策。；Published online May 12, 2026}
+}
+
+@article{IonelaAndreicovici2026MeteringProblemsandResourceAll,
+  author = {Ionela Andreicovici and Valeri Nikolaev and Laurence van Lent and Ruishen Zhang},
+  title = {Metering Problems and Resource Allocation},
+  journal = {The Accounting Review},
+  year = {2026},
+  doi = {10.2308/tar-2024-0698},
+  url = {https://doi.org/10.2308/tar-2024-0698},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=Disclosure_reporting_information; 中文解说：为什么看似相似的企业表现出如此不同的生产率？我们主张未解决的测量问题，即经济交易与其会计表述之间的持续不一致，会影响资源配置。我们的指标量化了公司在披露中使用的会计术语，以捕捉这些未解决的计量问题 UMP，使用超过 90,000 份 10-K 文件。UMP 增加一个标准差与较低的资本投资（6 percent）、研发（5 percent）和招聘增长（30 percent）相关。我们还发现全要素生产率（5 percent）和 Tobin's q（4 percent）下降。此外，首席执行官的薪酬对会计业绩的敏感度随着 UMP 而下降，而基于股票的敏感度保持不变。我们的推论在使用 Bartik 工具变量时仍然成立，该工具利用对 GAAP 变化的不同暴露程度来分离会计驱动的变动与企业的内在经济因素。结果表明，未解决的测量问题是资源配置中的一个重要摩擦。；Published online April 17, 2026}
+}
+
+@article{StevenAMaex2026ModernPrivacyRegulationInterna,
+  author = {Steven A. Maex},
+  title = {Modern Privacy Regulation, Internal Information Quality, and Operational Efficiency: Evidence from the General Data Protection Regulation},
+  journal = {The Accounting Review},
+  year = {2026},
+  doi = {10.2308/tar-2022-0542},
+  url = {https://doi.org/10.2308/tar-2022-0542},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=Disclosure_reporting_information; Policy_regulation_institutional_shock; Platform_data_privacy_market_design; Governance_finance_actor; 中文解说：2016 年 4 月，欧盟采纳通用数据保护条例（GDPR），显著扩大企业处理个人数据时的隐私保护。本文考察该法规对美国企业内部信息质量（IIQ）和运营效率的影响。尽管隐私法规针对的是企业信息资产的一个子集（即个人数据），它们可能会推动企业在信息治理实践和系统方面进行全面改进，从而提高可用于决策的信息质量，并进而提升运营效率。采用差分法设计，作者发现具有欧洲业务的美国公司（即处理组）在 GDPR 采用前后 IIQ 有所改善。此外，尽管 GDPR 的整体监管负担对企业来说成本高昂，但该法规引发的信息完整性质量提升对运营效率做出了积极贡献。这些发现表明，隐私法规可以作为企业提高 IIQ 的催化剂，产生可能部分抵消法规成本的运营收益。；Published online May 8, 2026}
+}
+
+@article{XuJiang2026TransparencyandBankLiabilitySt,
+  author = {Xu Jiang and Lucas Mahieux},
+  title = {Transparency and Bank Liability Structure},
+  journal = {The Accounting Review},
+  year = {2026},
+  doi = {10.2308/tar-2024-0705},
+  url = {https://doi.org/10.2308/tar-2024-0705},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Disclosure_reporting_information; Policy_regulation_institutional_shock; Governance_finance_actor; 中文解说：本文研究在不同银行负债结构下透明会计信息的可取性。模型中，银行用未投保存款和投保存款融资长期项目；未投保存款虽然增加展期风险，但也可能带来有效清算。透明制度比不透明制度能更及时地提供项目收益信息。研究表明，当投保存款较少时，透明制度有利于增加盈余，因为银行会发行最优数量的未投保存款且透明度导致有效清算；当投保存款较多时，低效清算成本占主导，不透明制度更优。此外，即便透明度减少银行盈余，银行也可能为了降低融资成本而偏好更高透明度。总体而言，透明会计并非万能药，并为 mark-to-funding 规则提供了一定支持。；Published online May 12, 2026}
+}
+
+@article{YongohRoh2026WhenLargeEmployersCometoTownLa,
+  author = {Yongoh Roh},
+  title = {When Large Employers Come to Town: Labor Market Entry and Corporate Disclosure},
+  journal = {The Accounting Review},
+  year = {2026},
+  doi = {10.2308/tar-2024-0309},
+  url = {https://doi.org/10.2308/tar-2024-0309},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=Disclosure_reporting_information; Platform_data_privacy_market_design; Governance_finance_actor; Operations_marketing_decision_lever; 中文解说：本文考察了在劳动力市场竞争加剧的情况下，现有企业如何调整其信息披露行为。利用大型雇主进入当地劳动力市场的公告，我发现受影响县内的在位企业增加了正面的前瞻性信息披露。这种反应集中在与新进入企业直接争夺相似工人的现有企业中，并且在员工留存压力更大的本地劳动力市场中最为强烈。进一步的分析表明，这种反应延伸到了定性披露，特别是与工作相关和提升声誉的新闻稿，并且与更有利的后续就业结果有关，不太可能通过与生产率溢出效应、供应链联系、产品市场竞争或资本市场考虑相关的其他动机来解释。总体而言，证据支持这样一种观点，即企业在人才竞争加剧时利用公开披露来塑造员工的认知并降低流失风险。；Published online April 8, 2026}
+}
+
+@article{JordanASamet2026AIAugmentedDesignandtheExperti,
+  author = {Jordan A. Samet and Michael G. Williamson and Michael A. Yip},
+  title = {{AI}-Augmented Design and the Expertise Bias in Subjective Evaluations of Creative Output},
+  journal = {The Accounting Review},
+  year = {2026},
+  doi = {10.2308/tar-2024-0592},
+  url = {https://doi.org/10.2308/tar-2024-0592},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; 中文解说：多个实验结果表明，评估者更倾向于给高技能设计者产生的创意成果更高评价，即使这些成果的内在创造力保持不变，作者称之为 expertise bias。然而，当评估者知道人工智能可以增强创意设计过程时，这种偏见会减轻，因为 AI 能力降低了对设计师专业知识领域排他性的感知。研究还表明，设计者可以通过选择不使用可用 AI 工具来恢复其专业知识被感知到的独特性，从而重新建立专业知识偏见。相比于既有研究侧重 AI 增强或抑制输出创造力的能力，本文强调 AI 还可以通过减轻人类在主观评价创意成果时的普遍偏见来增强创造过程，并解释了为什么一些有经验的设计师会拒绝使用 AI。；Published online May 11, 2026}
+}
+
+@article{TayebMhamedi2026ABranchPriceandCutAlgorithmfor,
+  author = {Tayeb Mhamedi and Marilène Cherkesly and Guy Desaulniers},
+  title = {A Branch-Price-and-Cut Algorithm for the Multicommodity Two-Echelon Vehicle Routing Problem with Time Windows},
+  journal = {INFORMS Journal on Computing},
+  year = {2026},
+  doi = {10.1287/ijoc.2024.1010},
+  url = {https://doi.org/10.1287/ijoc.2024.1010},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Policy_regulation_institutional_shock; Operations_marketing_decision_lever; 中文解说：在多商品两层带时间窗车辆路线问题(MC-2E-VRPTW)中，第一层级的车辆将货物从配送中心运输到卫星点，而第二层级的车辆确保货物在客户的时间窗口内从卫星点运送到客户。给定一组客户，每个客户的需求在一处配送中心可用，MC-2E-VRPTW旨在确定成本最低且容量可行的第一级和第二级路线，使得每个客户在其时间窗口内通过一条第二级路线得到服务，并有一条第一级路线供应其全部需求。对于这个问题，我们提出了一种基于路线的模型，该模型包含与第二梯队路线相关的指数数量的变量，并开发了一个定制的分支定价和切割算法。该算法针对每颗卫星考虑一个子问题，通过标签算法解决，生成第二梯队路线，并确定供应每个访问客户的负载的第一梯队路线。我们设计了一种恢复程序以在存在对偶不等式的情况下强制整数解的可行性，并提出了一条适应多商品环境的分支规则。通过在基准实例上进行广泛的计算实验，我们证明了我们的算法优于最先进的算法。；Published online May 15, 2026}
+}
+
+@article{TianhaoLiu2026ANewCrossoverAlgorithmforLPIns,
+  author = {Tianhao Liu and Haihao Lu},
+  title = {A New Crossover Algorithm for {LP} Inspired by the Spiral Dynamic of {PDHG}},
+  journal = {INFORMS Journal on Computing},
+  year = {2026},
+  doi = {10.1287/ijoc.2024.0996},
+  url = {https://doi.org/10.1287/ijoc.2024.0996},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Platform_data_privacy_market_design; 中文解说：本文从几何角度分析原始对偶混合梯度算法 PDHG 在线性规划中的行为，证明当变量基保持不变时，PDHG 迭代表现出具有闭式解的螺旋模式。该模式由旋转和前进两部分组成，前者改善原始和对偶可行性，后者推进对偶间隙。基于这一机制，作者设计了一种从任意最优 LP 解获得顶点解的新交叉算法，作为传统单纯形基交叉方法的替代方案；Published online April 6, 2026。}
+}
+
+@article{YidongChai2026ANovelPersonalizedFederatedLea,
+  author = {Yidong Chai and Haoxin Liu and Xiao Liu and Liuan Wang and Yi Liu and Junqiu Wang},
+  title = {A Novel Personalized Federated Learning Method for Privacy-Preserving Smart Mobile Health Monitoring},
+  journal = {INFORMS Journal on Computing},
+  year = {2026},
+  doi = {10.1287/ijoc.2023.0521},
+  url = {https://doi.org/10.1287/ijoc.2023.0521},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Disclosure_reporting_information; Platform_data_privacy_market_design; 中文解说：本文提出一种用于隐私保护智能移动健康监测的个性化联邦学习方法，以解决现有 FL 方法难以识别关键健康特征且聚合过程忽视患者多维异质性的问题。方法包括基于空间和时间注意力的预测模型 STA-Pred，以及基于多维异质性的聚合协议 MDH-Aggr；三个数据集的实验显示该方法在多种患者监护情境中优于现有方法；Published online April 20, 2026。}
+}
+
+@article{JianguangFeng2026AssortmentOptimizationwithGene,
+  author = {Jianguang Feng and Ada Che and Zhi-Long Chen},
+  title = {Assortment Optimization with General Linear Constraints Under the Paired Combinatorial Logit Choice Model},
+  journal = {INFORMS Journal on Computing},
+  year = {2026},
+  doi = {10.1287/ijoc.2024.0830},
+  url = {https://doi.org/10.1287/ijoc.2024.0830},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Platform_data_privacy_market_design; Operations_marketing_decision_lever; 中文解说：我们在一般线性约束条件下考虑配对组合Logit模型支配顾客选择行为的品类优化问题。在文献中，仅研究了无约束问题以及可以写作“≤≤”形式的线性不等式且系数非负的约束问题，例如基数约束和背包约束，并且这些问题仅有近似算法存在。我们开发了四种精确求解方法来解决具有任意线性约束的优化问题。首先，我们将问题重新表述为一个混合整数线性规划（MILP）模型，在其原始形式中是一个分数规划，并直接通过商业求解器解决由此产生的模型。然后我们开发了一个经典的Benders分解算法，并通过增加额外的切割来增强它。我们进一步开发了一种参数搜索方法，通过解决一系列非分数参数问题来最优地求解原始的分数规划问题。我们的广泛计算实验表明，尽管直接混合整数线性规划方法和经典贝纳尔斯分解法可以解决多达100种产品的实例，并达到最优解，参数搜索方法和增强的贝纳尔斯分解方法则更为有效，在合理计算时间内可以解决更大规模的实例（包含500种产品）并达到最优解。我们还得出了一些关于主要问题参数如何影响最优预期收入的宝贵见解，以及最优产品组合中的产品与未包含的产品有何不同。此外，我们考虑了三种问题的扩展，包括纳入定价决策或者更一般的设置，涉及多个客户细分市场或多阶段，并为每种扩展开发了精确的解决方案方法。；Published online May 28, 2026}
+}
+
+@article{RayenTan2026InformativePathPlanningwithLim,
+  author = {Rayen Tan and Rohan Ghuge and Viswanath Nagarajan},
+  title = {Informative Path Planning with Limited Adaptivity},
+  journal = {INFORMS Journal on Computing},
+  year = {2026},
+  doi = {10.1287/ijoc.2024.0893},
+  url = {https://doi.org/10.1287/ijoc.2024.0893},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Disclosure_reporting_information; Platform_data_privacy_market_design; Operations_marketing_decision_lever; 中文解说：我们研究了一个在机器人领域出现的随机车辆路径规划问题（IPP）。在这个问题中，一个机器人需要通过访问各种地点来收集不确定环境中的信息。目标是使预期的旅行成本最小化以便覆盖给定的单调次模函数。在一个完全自适应的解决方案中，机器人可以融合所有观察到的信息以选择下一个访问的位置。尽管这样的自适应解决方案实现了最佳目标值，但由于它们需要在访问每个地点后重新计算，因此资源消耗较大。在本文中，我们考虑了一类更为实际的解决方案，这些方案只需要少量的自适应“轮次”，其中机器人仅在每一轮开始时重新计算一次。我们设计了一个由自适应轮数参数化的算法，并在轮数和解决方案质量（相对于完全自适应方案）之间提供了平滑的权衡。我们通过在先前使用的合成实例以及一个真实的道路网络上的实验验证了我们的理论结果。我们观察到仅使用两轮自适应的成本通常在合成实例的情况下相差不超过12\%，而在道路网络实例的情况下相差不超过50\%。此外，运行时间超过15倍快。；Published online May 27, 2026}
+}
+
+@article{SenXue2026LearntoFormulateASurrogateMode,
+  author = {Sen Xue and Chuanhou Gao},
+  title = {Learn to Formulate: A Surrogate Model Framework for Generalized Assignment Problem with Routing Constraints},
+  journal = {INFORMS Journal on Computing},
+  year = {2026},
+  doi = {10.1287/ijoc.2024.0736},
+  url = {https://doi.org/10.1287/ijoc.2024.0736},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Operations_marketing_decision_lever; 中文解说：带路由约束的广义分配问题（例如车辆路径问题）具有重要的实际意义。本文聚焦于通过学习一个具有减少变量和重构约束的替代模型来解决该问题的复杂性。提出了一种代理模型框架，包括一类代理模型和一种学习方法来获取参数。本文进一步提供了关于该框架的表征能力及统计性质的理论结果以探索其有效性。基于三类实际问题的数值实验展示了该框架的准确性和效率。所得的代理模型在平均性能上与最先进的启发式方法相当或优于后者。我们的研究结果提供了利用尺寸减小和重建的代理模型产生高质量解决方案的有效性的实证证据。；Published online May 19, 2026}
+}
+
+@article{ZhongyuanLyu2026MultistageMobileAnchorRedeploy,
+  author = {Zhongyuan Lyu and Tom Chan and Daniel P. K. Lun},
+  title = {Multistage Mobile Anchor Redeployment in an Indoor Positioning System Using Hierarchical State Lagrangian Cut-Augmented Stochastic Dual Dynamic Integer Programming},
+  journal = {INFORMS Journal on Computing},
+  year = {2026},
+  doi = {10.1287/ijoc.2024.0969},
+  url = {https://doi.org/10.1287/ijoc.2024.0969},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Disclosure_reporting_information; Operations_marketing_decision_lever; 中文解说：本文研究室内定位系统中移动锚点的多阶段重部署策略，在动态目标移动、信号衰减和非视距连接障碍下，构建随机优化模型以最小化移动成本、路径损耗和 NLOS 惩罚。作者基于随机双动态整数规划提出层次化状态拉格朗日切割 HSLC，并加入动态系数更新方案控制转换成本。展览厅 IPS 仿真实验显示，该算法在大规模实例中相对基准切割能显著缩小上下界差距，最高超过 95\%；Published online April 6, 2026。}
+}
+
+@article{MerveBodur2026NetworkFlowModelsforRobustBina,
+  author = {Merve Bodur and Timothy C. Y. Chan and Ian Yihang Zhu},
+  title = {Network Flow Models for Robust Binary Optimization with Selective Adaptability},
+  journal = {INFORMS Journal on Computing},
+  year = {2026},
+  doi = {10.1287/ijoc.2024.0718},
+  url = {https://doi.org/10.1287/ijoc.2024.0718},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Platform_data_privacy_market_design; Operations_marketing_decision_lever; 中文解说：本文研究具有选择性适应能力的目标不确定性自适应鲁棒二进制优化问题，提出借鉴决策图思想的网络流重构与近似模型。该模型能够生成可行解、原问题界和对偶界，并且不需要专门算法，可直接用标准优化求解器处理。大量计算实验表明，相比流行基准方法，所提出模型能在更短时间内产生高质量解和对偶界；Published online April 20, 2026。}
+}
+
+@article{ChenyiFu2026RankConstrainedMixedIntegerOpt,
+  author = {Chenyi Fu and Li Chen and Zhiyuan Lou},
+  title = {Rank-Constrained Mixed-Integer Optimization for Heterogeneous Sensor Location in Route Reconstruction},
+  journal = {INFORMS Journal on Computing},
+  year = {2026},
+  doi = {10.1287/ijoc.2024.0965},
+  url = {https://doi.org/10.1287/ijoc.2024.0965},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Platform_data_privacy_market_design; Operations_marketing_decision_lever; 中文解说：在本文中，我们介绍了用于路线重建导向的异构传感器定位问题的混合整数秩约束优化模型。尽管秩约束通常是非凸的且不能用混合整数凸表示，我们证明通过利用秩约束的结构，该模型等价于一个混合整数线性优化模型。为了提高计算效率，我们首先提出了一种精确的基于逻辑的贝纳德斯分解算法，该算法具有增强后的主问题和定制的可行性切割。对于大规模实例，我们进一步提出了一种可扩展的两步启发式方法，在此过程中，我们首先开发混合整数优化模型的上界，然后通过贪婪算法消除多余的传感器。数值结果表明，我们的基于逻辑的Benders分解算法比最先进的商用求解器快一个数量级到两个数量级。此外，两步启发式方法在大规模实例上表现出更优的可扩展性，并且在保持可接受的解质量方面优于精确方法。它在计算时间和解决方案质量方面也始终优于基准方法。总体而言，我们的模型在投资成本方面实现了显著的降低——相对于经典的路由区分基准，在小型网络中节省了5.56％－24.81％，在中型和大型网络中分别节省了8.51％－42.60％和2.62％－32.75％。；Published online May 18, 2026}
+}
+
+@article{FuliangWu2026TheRoutingandDrivingProblemfor,
+  author = {Fuliang Wu and Yossiri Adulyasak and Jean-François Cordeau},
+  title = {The Routing-and-Driving Problem for Plug-in Hybrid Electric Vehicles},
+  journal = {INFORMS Journal on Computing},
+  year = {2026},
+  doi = {10.1287/ijoc.2024.1016},
+  url = {https://doi.org/10.1287/ijoc.2024.1016},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Operations_marketing_decision_lever; 中文解说：本文研究插电式混合动力电动汽车的路线和驾驶联合优化问题，将带时间窗口车辆路径问题扩展到路线、充电、速度和运行模式选择。文章考虑仅燃油、仅电力、油电组合和能量回收四种模式，并分别处理连续速度和离散速度两类模型；通过有效不等式和定制分支定界算法，在现实规模客户和充电站实例上实现最优求解，并显示速度优化可显著降低车队能耗成本；Published online April 24, 2026。}
+}
+
+@article{WeiLv2026TowardsLargeScaleProbabilistic,
+  author = {Wei Lv and Wei-Kun Chen and Yi-Long Chen and Yu-Hong Dai},
+  title = {Towards Large-Scale Probabilistic Set Covering Problems: An Efficient Benders Decomposition Approach},
+  journal = {INFORMS Journal on Computing},
+  year = {2026},
+  doi = {10.1287/ijoc.2025.1307},
+  url = {https://doi.org/10.1287/ijoc.2025.1307},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; 中文解说：本文研究了概率集覆盖问题(PSCP)，其中右侧是一个二进制随机向量，并且覆盖约束需要以预设的概率得到满足。我们考虑随机向量具有有限离散分布的情况，这种情况通常出现在样本平均近似方法的背景下。我们开发了一种有效的Benders分解（BD）算法来解决大规模PSCP问题，该算法具有两个关键优势：（i）基础Benders重构中的变量数量与场景规模无关，（ii）Benders切割可以通过一个高效的组合算法分离。对于随机向量是几个独立的随机块/子向量的组合这种特殊情况，我们明确考虑了这种块结构，并开发了一种更高效的BD算法。此外，为了进一步加快两个提出的BD算法，我们开发了一类强有效不等式，这些不等式保证了对于由概率约束诱导的多面体是面界定的。数值结果表明，在多达一百万个场景的实例上，所提出的BD算法优于黑盒混合整数规划求解器的分支切割和自动BD算法以及文献中的一种最先进的算法。；Published online May 20, 2026}
+}
+
+@article{QiDeng2026UniformlyOptimalandParameterFr,
+  author = {Qi Deng and Guanghui Lan and Zhenwei Lin},
+  title = {Uniformly Optimal and Parameter-Free First-Order Methods for Convex and Function-Constrained Optimization},
+  journal = {INFORMS Journal on Computing},
+  year = {2026},
+  doi = {10.1287/ijoc.2025.1177},
+  url = {https://doi.org/10.1287/ijoc.2025.1177},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Operations_marketing_decision_lever; 中文解说：本文提出用于凸优化及凸函数约束优化的一阶方法，目标是在未知光滑度、Hölder 连续性参数和无需额外线搜索的情况下达到最优 oracle 复杂度。对于最优值已知的问题，作者结合修改后的 Polyak 步长与 Nesterov 动量；对于最优值未知的问题，将其改写为最优值函数求根，并用不精确固定点迭代、割线法和加速近似水平法求解，实验显示该方法在函数约束优化中优于现有方法；Published online April 22, 2026。}
+}
+
+@article{OscarDowson2026MathOptAIjlEmbedTrainedMachine,
+  author = {Oscar Dowson and Robert B. Parker and Russell Bent},
+  title = {{MathOptAI.jl}: Embed Trained Machine-Learning Predictors into {JuMP} Models},
+  journal = {INFORMS Journal on Computing},
+  year = {2026},
+  doi = {10.1287/ijoc.2025.1446},
+  url = {https://doi.org/10.1287/ijoc.2025.1446},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Disclosure_reporting_information; Platform_data_privacy_market_design; Operations_marketing_decision_lever; 中文解说：本文介绍开源 Julia 库 MathOptAI.jl，用于将训练好的机器学习预测模型嵌入 JuMP 优化模型。该库支持神经网络、决策树和高斯过程，并可对接 Lux.jl、Flux.jl 以及通过 Julia Python 接口支持 PyTorch。结合灰盒公式时，PyTorch 模型相关的函数、雅可比矩阵和黑塞矩阵评估可卸载到 Python GPU，其余非线性 oracle 由 Julia CPU 处理；Published online April 3, 2026。}
+}
+
+@article{ShaiVardi2026ARandomWalkModelingFrameworkfo,
+  author = {Shai Vardi and Vidyanand Choudhary},
+  title = {A Random Walk Modeling Framework for Boosting the Creativity of Humans and {AI}},
+  journal = {Information Systems Research},
+  year = {2026},
+  doi = {10.1287/isre.2024.0982},
+  url = {https://doi.org/10.1287/isre.2024.0982},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Platform_data_privacy_market_design; 中文解说：在快速变化和高度竞争的环境中，不断创新是保持竞争优势所必需的。这使得理解导致创新的过程以及寻求增强创造力的方法变得至关重要。我们开发了一个结合心理学和网络科学概念的创意过程模型。我们使用这个创意网络模型来解释对创作过程的某些干预如何能提升创造力。创意网络框架也可以用于生成新的干预措施；我们提出几种新颖的干预措施来展示这一概念。我们通过分析以及对生成式AI模型和人类受试者进行一系列实验来验证这些干预措施的有效性。；Published online May 22, 2026}
+}
+
+@article{XiaoyiSylviaGao2026AnAlternativeModelofBrandLoyal,
+  author = {Xiaoyi (Sylvia) Gao and Vidyanand Choudhary},
+  title = {An Alternative Model of Brand Loyalty},
+  journal = {Information Systems Research},
+  year = {2026},
+  doi = {10.1287/isre.2022.0278},
+  url = {https://doi.org/10.1287/isre.2022.0278},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Policy_regulation_institutional_shock; Platform_data_privacy_market_design; Operations_marketing_decision_lever; 中文解说：分析建模传统上将品牌忠诚度描述为一种基于摩擦的现象，由转换成本驱动。然而，忠诚也源于基于亲和力的偏好转变，其中过去的消费重塑了消费者的内在品味。本文开发了一个依次进入的双寡头模型来考察这两种机制的不同战略含义。我们发现尽管两种形式的忠诚度都导致了高留存率，但它们触发了相反的竞争动态。偏好变化引发增强的竞争从而侵蚀企业的利润，而转换成本则创造出一种有利于既得利益者的环境，在这种环境中领先者可以持续保持主导地位。这些差异还导致了追随者的定位策略不同，在偏好变化时她会更靠近领导者。我们证明了尽管转换成本对社会福利造成了无谓损失，偏好转移忠诚度可以通过减少不匹配成本和价格来提高消费者剩余和社会福利。这些发现表明，在产品功能和用户体验上的忠诚度建设投资（偏好转变）与在锁定效应上的投资（转换成本）导致显著不同的市场结果，为管理者、政策制定者和监管机构提供了重要的启示。；Published online May 28, 2026}
+}
+
+@article{ZhongbinWang2026AreAuctionBasedPromotionsMoreP,
+  author = {Zhongbin Wang and Shiliang Cui and Zhong-Zhong Jiang},
+  title = {Are Auction-Based Promotions More Profitable for Short Video Platforms than Fixed Pricing?},
+  journal = {Information Systems Research},
+  year = {2026},
+  doi = {10.1287/isre.2024.1493},
+  url = {https://doi.org/10.1287/isre.2024.1493},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Platform_data_privacy_market_design; Operations_marketing_decision_lever; 中文解说：本文比较短视频平台中拍卖式推广与固定定价推广的收益和福利效果。基于经典优先拍卖模型，研究发现只有当创作者与观众比例足够高时，拍卖才会比固定定价带来更高平台收入；竞争不足时拍卖反而可能降低收入。拍卖会提高创作者推广参与度但降低推广视频平均互动率，并对高吸引力、低吸引力和中等吸引力内容创作者产生不同福利影响；Published online April 21, 2026。}
+}
+
+@article{JyotishkaRay2026BargainingoverDataandAnalytics,
+  author = {Jyotishka Ray and Syam Menon and Vijay Mookerjee},
+  title = {Bargaining over Data and Analytics: Sellers, Buyers and Consultants},
+  journal = {Information Systems Research},
+  year = {2026},
+  doi = {10.1287/isre.2023.0404},
+  url = {https://doi.org/10.1287/isre.2023.0404},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Platform_data_privacy_market_design; Operations_marketing_decision_lever; 中文解说：本文用纳什议价框架分析数据货币化中的卖家、买家和顾问三方策略，讨论卖家应出售独立数据还是数据加分析服务，买家应分别谈判还是三方同时谈判。结果表明，即使卖家具备分析能力，单独出售数据仍可能更有利；即便卖家分析服务弱于外部顾问，集成数据产品也可能最优。文章进一步说明议价能力、独家和非独家合同安排会改变数据价值分配和行业数据货币化策略；Published online April 21, 2026。}
+}
+
+@article{JunzhiXue2026CanChatGPTKillUserGeneratedQAP,
+  author = {Junzhi Xue and Lizheng Wang and Jinyang Zheng and Yongjun Li and Yong Tan},
+  title = {Can {ChatGPT} Kill User-Generated {Q\\&A} Platforms?},
+  journal = {Information Systems Research},
+  year = {2026},
+  doi = {10.1287/isre.2023.0561},
+  url = {https://doi.org/10.1287/isre.2023.0561},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Platform_data_privacy_market_design; 中文解说：大型语言模型（LLMs），如ChatGPT，预计将显著重塑学习、技能获取和知识创造。它们对用户生成的知识共享问答(Q\\&A)平台的影响对于比较Q\\&A平台和大型语言模型(LLMs)的价值以及未来共进化具有重要意义，同时也对未来LLMs的学习具有影响。使用多种经验设计，我们估计ChatGPT的发布导致Stack Overflow上提问数量平均减少了14.09\%，这一影响随时间加深，并在2023年5月达到了27.88\%的下降。有趣的是，数量的减少伴随着剩余问题平均质量的大幅提高。进一步分析表明，这些数量和质量的变化可以通过两种机制来解释：(1)ChatGPT不均匀替代，其中更简单以及中等至低质量的问题更容易消失，(2)在考虑了数量减少之后直接提高问题质量，这表明由于ChatGPT提供的时间和搜索成本节约产生的积极溢出效应促进了问题质量的提升。额外的异质性分析显示，在经验不足的用户中，对问题数量和质量的影响更强；用户留存率和新用户获取量均显著下降；并且在由任期、广度和深度特征化的话题上存在系统性的差异。这些发现界定了大型语言模型(LLMs)与问答平台共存的边界，表明向着更小但专业化程度更高、专家水平更高的问答社区演进的趋势，并且伴随着向LLMs增长的福利收益和价值转移。他们还为平台管理人员和LLM开发者提供了可操作的见解，在维持用户生成内容生态系统价值的同时支持长期模型改进。；Published online May 21, 2026}
+}
+
+@article{JingwenZhang2026DebiasingMLorAIGeneratedRegres,
+  author = {Jingwen Zhang and Wendao Xue and Yifan Yu and Yong Tan},
+  title = {Debiasing {ML}- or {AI}-Generated Regressors in Partially Linear Models},
+  journal = {Information Systems Research},
+  year = {2026},
+  doi = {10.1287/isre.2024.1370},
+  url = {https://doi.org/10.1287/isre.2024.1370},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Disclosure_reporting_information; Platform_data_privacy_market_design; 中文解说：信息系统(IS)研究人员越来越多地利用机器学习(ML)或人工智能(AI)技术从数据中预测特征变量，并将其作为后续计量经济学模型中的回归因子。然而，由于ML/AI预测不完美，这些生成的回归量不可避免地会包含测量误差。这样的回归量直接用于后续的计量经济学模型中可能导致估计偏差，最终导致不准确的结论。鉴于此，我们研究了在部分线性回归模型中对机器学习/人工智能生成的回归量进行去偏的方法问题。我们提出了一种利用双重机器学习（DML）框架下的两阶段最小二乘法（TSLS）和广义矩方法（GMM）的估计量。我们展示了我们的估计量的渐近一致性和正态性。此外，我们进行了广泛的蒙特卡洛模拟和实证应用，展示了我们的估计方法与其他方法相比的优越性。我们的工作推进了因果推断在解决部分线性模型中由ML/AI生成的回归量引起的测量误差问题方面的应用，从而为设计实验系统和克服ML/AI偏差提供了宝贵的实用意义。；Published online May 27, 2026}
+}
+
+@article{TahaHavakhor2026DisclosureofCybersecurityInves,
+  author = {Taha Havakhor and Mohammad S. Rahman and Tianjian Zhang},
+  title = {Disclosure of Cybersecurity Investments and the Cost of Capital},
+  journal = {Information Systems Research},
+  year = {2026},
+  doi = {10.1287/isre.2023.0260},
+  url = {https://doi.org/10.1287/isre.2023.0260},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=Disclosure_reporting_information; Policy_regulation_institutional_shock; Platform_data_privacy_market_design; 中文解说：本文利用美国证券交易委员会评论信引发的外生冲击，考察披露网络安全投资是否能降低企业资本成本。研究发现披露网络安全投资的公司债务资本成本、股权资本成本和总体资本成本显著下降；机制上，披露减少套话式声明并提高信息含量，分析师覆盖和机构持股较高的公司收益更明显，实际网络安全投资也强化披露与资本成本之间的关系；Published online April 20, 2026。}
+}
+
+@article{SaidatAbidemiSanni2026EnhancingtheBenefitsofSimilari,
+  author = {Saidat Abidemi Sanni and Sherae L. Daniel and Lauren Rhue},
+  title = {Enhancing the Benefits of Similarity for Marginalized Identities: How Technology Features Influence Online Reviews When One Evaluates a Similar Other},
+  journal = {Information Systems Research},
+  year = {2026},
+  doi = {10.1287/isre.2023.0363},
+  url = {https://doi.org/10.1287/isre.2023.0363},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Policy_regulation_institutional_shock; Platform_data_privacy_market_design; 中文解说：相似性是数字平台上互动的关键方面，强调了其内在的人际性质。本研究调查了相似性、社会身份以及技术特征如何相互作用并对用户与类似他人的互动体验感知产生影响。基于权力不对称理论、社会认同理论以及数字平台理论，提出了关于技术特征的调节作用的三个假设。通过超过500,000条来自Airbnb客人留下的在线评论来检验这些假设，这些客人与其房东具有相同的社会身份。虽然具有类似边缘化身份的房东房客配对并不总是体验到相似性所预期的好处，但有助于权力共享的技术特性，例如即时预订和宽松的取消政策，与更有可能获得正面评价相关联。理论发展和实证分析推进了我们对技术特征如何增强数字平台上边缘群体体验的理解。；Published online May 28, 2026}
+}
+
+@article{RezaMousavi2026FromLexiconstoLargeLanguageMod,
+  author = {Reza Mousavi and Brent Kitchens and Abbie Griffith Oliver and Ahmed Abbasi},
+  title = {From Lexicons to Large Language Models: A Holistic Evaluation of Psychometric Text Analysis in Social Science Research},
+  journal = {Information Systems Research},
+  year = {2026},
+  doi = {10.1287/isre.2024.1143},
+  url = {https://doi.org/10.1287/isre.2024.1143},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Disclosure_reporting_information; Platform_data_privacy_market_design; 中文解说：本文系统比较词典、自建机器学习模型、微调掩码语言模型和大型语言模型四类心理测量文本分析方法，评估其在社会科学文本标注中的性能、一致性和公平性。研究结合双过程理论说明人类标注质量取决于标注者认知或情感能力与被编码心理结构的匹配，并提出认知-情感提示策略，使大型语言模型在无需大量标注数据或专门 NLP 专业知识的条件下达到或超过监督方法表现；Published online April 22, 2026。}
+}
+
+@article{YiGao2026MoreCanBeLessTheEconomicsofAns,
+  author = {Yi Gao and Amit Mehra and Dengpan Liu},
+  title = {More Can Be Less: The Economics of Answer Viewing on Paid {Q\\&A} Platforms},
+  journal = {Information Systems Research},
+  year = {2026},
+  doi = {10.1287/isre.2022.0641},
+  url = {https://doi.org/10.1287/isre.2022.0641},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Platform_data_privacy_market_design; Operations_marketing_decision_lever; 中文解说：本文建立博弈论模型，分析付费问答平台引入答案查看功能对平台、回答者和用户的影响。该功能允许用户低价访问他人已提问问题的答案，可能扩大市场，但也可能蚕食个性化回答需求。研究发现平台并非总能获益，即便平台获益，回答者和用户也不一定同步受益；尽管查看答案功能引入回答者与平台之间的直接竞争，回答者仍可能提高咨询费；Published online April 3, 2026。}
+}
+
+@article{NingLuo2026TokenIncentiveandBlockchainDev,
+  author = {Ning Luo and Zhiqiang (Eric) Zheng},
+  title = {Token Incentive and Blockchain Developer Contribution},
+  journal = {Information Systems Research},
+  year = {2026},
+  doi = {10.1287/isre.2023.0480},
+  url = {https://doi.org/10.1287/isre.2023.0480},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Platform_data_privacy_market_design; 中文解说：本文利用拉高出货事件冲击代币激励的情境，考察区块链项目中代币激励扭曲对开发者贡献的影响。基于 GitHub 细粒度代码开发数据，作者构造贡献数量和原创性指标，并用交互固定效应反事实模型估计影响。结果显示 P\\&D 事件后，开发者贡献频率下降且代码原创性降低；较低去中心化程度会放大激励扭曲的负面影响；Published online April 6, 2026。}
+}
+
+@article{TruongJackLuu2026UnderstandingInformationPrivac,
+  author = {Truong (Jack) Luu and Andrew Harrison},
+  title = {Understanding Information Privacy Concerns: A Meta-Analytic of Three Decades of Research},
+  journal = {Information Systems Research},
+  year = {2026},
+  doi = {10.1287/isre.2023.0797},
+  url = {https://doi.org/10.1287/isre.2023.0797},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=Disclosure_reporting_information; Platform_data_privacy_market_design; 中文解说：大量的研究探讨了信息隐私担忧的前因和后果。然而，其他理论框架以及观察到的结果差异使我们对这些关系的理解变得混乱。我们对现有文献进行一系列元分析以解决这些不一致之处，并绘制围绕信息隐私关注的同名网络。我们从305篇实证论文中收集了数据，识别出24个前因变量，7个结果变量以及6个既被提议作为前因变量又被提议作为结果变量的协变量。我们评估了这些变量与信息隐私担忧之间的关系，并比较了它们在几种相关调节变量的作用下的影响。通过我们的元分析分析，我们确定了信息隐私担忧的关键前因、后果、伴随变量和调节变量的相对重要性。我们的见解阐明了理论发现，为研究人员提供了指导，并为管理信息隐私实践提供了指引。；Published online May 20, 2026}
+}
+
+@article{YanLeng2026WhenBehavioralDataBetrayUsersA,
+  author = {Yan Leng and Yijun Chen and Xiaowen Dong and Junfeng Wu and Guodong Shi},
+  title = {When Behavioral Data Betray Users: A Diagnostic and Protective Framework Against Social Interaction Leakages},
+  journal = {Information Systems Research},
+  year = {2026},
+  doi = {10.1287/isre.2024.1469},
+  url = {https://doi.org/10.1287/isre.2024.1469},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Platform_data_privacy_market_design; Operations_marketing_decision_lever; 中文解说：数字平台经常分享公开可见的行为数据（如评分和评论），以提高服务质量。然而，这些看似无害的数据也可以揭示用户之间的隐藏社会联系。我们开发了一个两阶段框架，首先通过从行为数据中推断潜在的社会互动来诊断这种泄露风险，然后在保持数据效用的同时缓解该风险。我们确定了隐藏联系在观察到的行为中可以被识别的条件，并使用来自路易斯安那州和宾夕法尼亚州的公开Yelp数据表明，攻击者可以在10％的假阳性率下恢复大约一半的真实社会联系，在20％的假阳性率下恢复超过60％的真实社会联系。这些推断出的联系可以显著增加网络风险：当用于鱼叉式网络钓鱼攻击时，包含500次冒充尝试的活动的投资回报率从109％上升到包含10,000次尝试的活动的1,098％。为了减少这种泄漏，我们提出了两种具有正式差分隐私保证的扰动机制：一种直接向发布的动作矩阵中添加高斯噪声，另一种在重新合成发布数据之前向学习到的表示添加拉普拉斯噪声。这两种机制都降低了链接推理的准确性，并且大幅降低了估计的攻击者收益；在我们主要的安全设置下，较小规模活动的回报变为负数，并且在更大规模的情况下仍然保持较低。本文提供了诊断社会互动泄露以及评估平台共享行为数据时隐私与效用权衡的实际框架。；Published online May 28, 2026}
+}
+
+@article{VenuPuthineedi2026WheretheBallStartsRollingAnEmp,
+  author = {Venu Puthineedi and Ashish Kumar Jha},
+  title = {Where the Ball Starts Rolling? An Empirical Investigation into Initial Opinion Formation on Social Media Platforms},
+  journal = {Information Systems Research},
+  year = {2026},
+  doi = {10.1287/isre.2024.1589},
+  url = {https://doi.org/10.1287/isre.2024.1589},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=Disclosure_reporting_information; Platform_data_privacy_market_design; 中文解说：本文通过三个实验考察社交媒体平台上初始意见如何形成，以及认知机制和数字身份线索如何影响信息消费。研究发现，用户在一定数量一致性暴露后初始观点开始稳定；早期低努力处理阶段中，用户互动基本不受信息真实性影响；用户也更可能信任显示未验证头衔如 Dr. 的个人资料，而不是已验证专家影响者。文章为早期、身份意识型干预提供了证据；Published online April 7, 2026。}
+}
+
+@article{AnneBurmeister2026AProsocialPerspectiveonAdviceS,
+  author = {Anne Burmeister and Daniel Z. Levin},
+  title = {A Prosocial Perspective on Advice Seeking and Networking: How Focusing on What Advice Givers Can Gain Motivates Advice Seekers to Reach Out More},
+  journal = {Academy of Management Journal},
+  year = {2026},
+  doi = {10.5465/amj.2024.0635},
+  url = {https://doi.org/10.5465/amj.2024.0635},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; 中文解说：人们常常因为预期的情绪不适而不愿结交人脉或向他人寻求建议。然而，大多数先前的研究要么对这种不适的确切性质含糊其辞，要么主要识别出自我导向（即自我导向）的关注。虽然充分关注不够的是关于寻求建议作为一种不公平的交换所带来的顾虑，这种行为可能会给提供建议的人带来负担。悖论的是，提供建议的人可以从提供建议中获得很多好处。为了解决寻求建议的‘不平等错觉’问题，我们将利他影响理论和公平理论结合起来。我们提出，一种利他的寻求建议的框架（即，寻求建议对提供建议者有益的想法）作为一种心理权益恢复技术发挥作用，降低了寻求建议者的“负担焦虑”——从而增加了寻求建议的行为。我们进一步考察了利他性框架在放大潜在不公平担忧的关系设置中是否更为有效，例如来自地位较高或不熟悉的建议提供者的情况。采用多研究实验设计，包括两项随机对照现场实验，我们发现利他性寻求建议的好处框架通过减轻焦虑中介增加了建议的寻求。我们也发现了初步证据表明，当建议者具有更高的相对地位或更不熟悉时，利他性框架是一种更为强大的动机。；Published online April 9, 2026}
+}
+
+@article{SilviaStroe2026AlgorithmicFacialExpressionAna,
+  author = {Silvia Stroe and Charlotta Sirén and Vivianna Fang He and Barbara Burkhard and Vangelis Souitaris},
+  title = {Algorithmic Facial Expression Analysis: A Novel Methodology to Advance Management Research on Emotions},
+  journal = {Academy of Management Journal},
+  year = {2026},
+  doi = {10.5465/amj.2024.0826},
+  url = {https://doi.org/10.5465/amj.2024.0826},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; 中文解说：随着人工智能技术的迅速发展，算法面部表情分析（AFEA）已成为衡量情绪的一种有前景的方法论然而，尽管AFEA在管理各个子领域中迅速被采纳，其理论潜力的全部范围仍尚未得到充分探索。本文提供了一个框架，将AFEA测量创新与组织中情绪理论进步的主要机会联系起来。我们首先描述AFEA的方法论基础，并回顾迄今为止它在管理研究中的应用。然后我们概述了AFEA的两种核心能力——即捕捉情绪的时间结构和检测情绪表达的不真实性——并展示了这些能力如何能够推动管理研究中的理论进步。通过展示AFEA的能力的实证演示以及使用它的实用分步指南，我们总结讨论了实现AFEA研究未来潜力的关键考虑因素。；Published online April 8, 2026}
+}
+
+@article{MyrtoChliova2026BeingtheChangePrefigurationand,
+  author = {Myrto Chliova and Saku Mantere and Henri Schildt and Anna Salvanou},
+  title = {Being the Change: Prefiguration and Moral Exclusion in a Refugee Relief Organization},
+  journal = {Academy of Management Journal},
+  year = {2026},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=Disclosure_reporting_information; 中文解说：即便组织公开承诺平等，也可能在微观互动中借由道德框架去边缘化异质观点，逐步形成并固化“道德排除”，这解释了预示性组织为何仍会产生排他性动态。；Published online March 9, 2026；DOI 待核对。}
+}
+
+@article{HeeChanSong2026ConstructingAgencyUnderPersist,
+  author = {Hee-Chan Song and Winnie Y. Jiang},
+  title = {Constructing Agency Under Persistent Precarity: Shame, Anger, and Compassion in the Self-Narratives of Thai Sex Workers},
+  journal = {Academy of Management Journal},
+  year = {2026},
+  doi = {10.5465/amj.2023.1415},
+  url = {https://doi.org/10.5465/amj.2023.1415},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; 中文解说：在持续脆弱处境中，个体会借由羞耻、愤怒和同情三类情感线索来组织自我叙事，并分别形成被动幻想者、赋权受害者和同情照料者等不同能动性取向，进而影响工作行为与收入。；Published online March 12, 2026}
+}
+
+@article{RyanTAllen2026ListentoYourUsersSelfSelection,
+  author = {Ryan T. Allen and Robert Bremner and Rory M. McDonald},
+  title = {Listen to Your Users? Self-Selection in User Community Feedback and Commercial Impact},
+  journal = {Academy of Management Journal},
+  year = {2026},
+  doi = {10.5465/amj.2024.0178},
+  url = {https://doi.org/10.5465/amj.2024.0178},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=Disclosure_reporting_information; Platform_data_privacy_market_design; Operations_marketing_decision_lever; 中文解说：企业越来越多地让用户社区参与产品开发，并且先前的研究记录了许多在创意生成、知识共享和成本降低方面的益处。然而我们认为，纳入这些社区关于产品的市场反馈可能会损害产品的商业表现。由于社区反馈是由自选参与者自愿提供的而不是被抽样来代表更广泛的市场，当狭隘的社区偏好与主流需求相偏离时，它可能会误导企业。我们预测更广泛地融入社区反馈将增加产品在社区内的正面评价，但当存在强烈用户自我选择压力（如针对最初利基市场的游戏）时，会损害其更广泛的商业成功。我们通过Steam抢先体验在个人计算机(PC)视频游戏行业测试这一理论，在此过程中开发者会在发布前整合社区反馈。采用结合大规模档案分析与开发者、高管及社区成员访谈的多方法设计，我们发现只有当抢先体验社区在用户分布上紧密反映更广泛的Steam市场时，抢先体验期间采纳反馈才能改善游戏发布后的商业结果。然而，在代表性不足的社区中——即使这些社区规模很大——更高的融入度预测了较低的上线后收入，尽管社区评价良好。；Published online April 9, 2026}
+}
+
+@article{Denizztrk2026RelationshipSplinteringandRepa,
+  author = {Deniz Öztürk and John M. Amis},
+  title = {Relationship Splintering and Repair: The Dynamics of Marginalization in Organizations},
+  journal = {Academy of Management Journal},
+  year = {2026},
+  doi = {10.5465/amj.2022.1042},
+  url = {https://doi.org/10.5465/amj.2022.1042},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; 中文解说：基于叙利亚难民在土耳其非正式劳动中的研究，作者提出“关系破裂”过程模型，说明归咎、沉默和疏离如何递归地瓦解工作场所关系，并在特定条件下又如何被逆转以实现修复。；Published online March 19, 2026}
+}
+
+@article{RomainBoulongne2026ShortTermDemandsandLongTermCom,
+  author = {Romain Boulongne and Trevor Young-Hyman and Pascual Berrone},
+  title = {Short-Term Demands and Long-Term Commitments: A Temporal Model of Stakeholder Governance},
+  journal = {Academy of Management Journal},
+  year = {2026},
+  doi = {10.5465/amj.2023.1164},
+  url = {https://doi.org/10.5465/amj.2023.1164},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Disclosure_reporting_information; Governance_finance_actor; 中文解说：作者提出利益相关者治理的时间模型：短期内扩大治理范围会增加协调成本并重新分配价值，压低股东回报；但长期看，企业特定投资和关系承诺会增强韧性与生存能力。；Published online March 18, 2026}
+}
+
+@article{TimothyDHubbard2026TheResourceInsecurityMindsetWh,
+  author = {Timothy D. Hubbard and Lívia Markóczy and Aten Zaandam},
+  title = {The Resource Insecurity Mindset: Why {CEOs} from Lower-Class Origins Are Both Greedier and More Generous},
+  journal = {Academy of Management Journal},
+  year = {2026},
+  doi = {10.5465/amj.2024.0347},
+  url = {https://doi.org/10.5465/amj.2024.0347},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=Disclosure_reporting_information; Policy_regulation_institutional_shock; Platform_data_privacy_market_design; Governance_finance_actor; 中文解说：理解高管的背景如何影响公司行为对于组织科学和社会至关重要。以往的研究对童年资源匮乏是否会导致自我中心倾向或亲社会倾向提出了相互矛盾的预测，进化理论预测会出现贪婪，而社会心理学理论则指出会出现慷慨。这种矛盾尤其适用于首席执行官(CEOs)，他们的决定会对利益相关者产生重大影响。这里我们表明，来自较低社会阶层的首席执行官比他们的较高阶层同行表现出更多的贪婪行为（例如，追求过度补偿）和更多利他行为（例如，内部企业社会责任）。利用来自135名S\&P 1500首席执行官的调查数据，我们证明这两种行为都源于同一种心理机制：在童年时期形成的资源不安全感心态。这种心态使来自较低社会阶层的首席执行官们同时对个人资源积累保持警惕并对面临限制的他人表现出同情。我们考察了首席执行官的工作不安全感和过度自信如何影响这些效应。通过实验、编码的CEO访谈以及高管定性访谈，我们发现对我们的理论有广泛的支持。这些发现通过表明自利行为和其他利益行为可以共存并且共享共同根源解决了重要的理论矛盾。理解这些双重行为倾向对企业治理、高管选拔和组织不平等具有重要的意义。；Published online April 1, 2026}
+}
+
+@article{AlexandraRheinhardtBeer2026WereNotDesigningwiththeSameBra,
+  author = {Alexandra Rheinhardt Beer and Amnah Ameen and Dhvani Badwaik and Monique Domingo and Nora Madjar},
+  title = {{"We're Not Designing with the Same Brain": How Tattoo Artists Navigate Authority-Expertise Asymmetry to Sustain Creator-Client Co-Creation}},
+  journal = {Academy of Management Journal},
+  year = {2026},
+  doi = {10.5465/amj.2024.1212},
+  url = {https://doi.org/10.5465/amj.2024.1212},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Operations_marketing_decision_lever; 中文解说：创作者与客户之间的共创在创意服务工作中变得越来越普遍。在这种情况下，客户对创意决策拥有权威，而提供者则具备评估和执行工作的专业知识，从而导致权威与专业不对等。然而，对于权威与专业知识不对等所带来的独特挑战知之甚少，以及创意服务提供商如何应对这些挑战以维持共同创造也鲜为人知。我们通过一项归纳研究来探讨这一问题，该研究对象是51位与客户合作创作永久且极具个人特色的纹身艺术家。我们的分析表明，创意服务提供商经历权威驱动的输入会阻碍协同创作，具体表现为愿景受阻、可行性受限以及参与度降低。为了应对这些挑战而维持共同创造，提供者参与促进共同创造实践，我们将其定义为客户输入在权威与专业知识不对等的情况下如何进入和发挥作用的一系列有意图的实践。这包括三个相互关联的做法：促进创意生成、实施和协调。我们的研究共同推进了一个模型，展示了当权威和专业知识在结构上脱钩时，如何能够维持共创行为，并对共创理论、协调理论以及创造力理论具有启示意义。；Published online April 22, 2026}
+}
+
+@article{ElenaDoldor2026PolyphonicCareerScriptingPolit,
+  author = {Elena Doldor and Madeleine Wyatt and Doyin Atewologun},
+  title = {{Polyphonic Career Scripting: Political and Relational Dynamics in the Construction of Promotion Norms}},
+  journal = {Academy of Management Journal},
+  year = {2026},
+  doi = {10.5465/amj.2022.1039},
+  url = {https://doi.org/10.5465/amj.2022.1039},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Operations_marketing_decision_lever; 中文解说：职业脚本通常被视为静态框架，概述了对职业路径的期望。关于它们是如何被职业演员在实际操作中编写出来的知之甚少。on the ground”我们通过考察一家专业服务公司中的晋升脚本来弥补这一不足。通过对91名参与者的归纳研究，我们识别出人力资源专业人员和作为守门人的合作伙伴之间不同的促销脚本变化。采用关系视角，我们揭示了守门人和寻求推广者共同通过相互主观的方式构建剧本的过程和模式。我们从两个方面扩展了职业剧本的研究。首先，我们将晋升脚本理论化为多声部的、多声音的，并且在晋升者之间部分地存在争议，质疑了将职业脚本视为集体共享表征的观点。其次，我们将研究重点扩大到脚本内容之外，以实证支持职业编纂的概念。我们证明了多声部推广规范是如何通过（a）守门人之间的正式化和政治性脚本编写，以及（b）推广寻求者与守门赞助商之间的关系赞助实践，在这些实践中他们共同构建并差异性放大脚本变化的。我们的模型揭示了四种脚本模式如何在职业规范的推广脚本中维持复调性，突出多角色、政治性和关系动态在职业规范脚本中的关联。；Published online May 8, 2026}
+}
+
+@article{LiLu2026SyncingMindsandMachinesHybridC,
+  author = {Li Lu and Bei Yan},
+  title = {Syncing Minds and Machines: Hybrid Cognitive Alignment as an Emergent Coordination Mechanism in Human--{AI} Collaboration},
+  journal = {Academy of Management Review},
+  year = {2026},
+  doi = {10.5465/amr.2024.0546},
+  url = {https://doi.org/10.5465/amr.2024.0546},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; 中文解说：本文提出“混合认知对齐”理论，解释人在与不同类型 AI 协作时，如何通过任务理解、角色预期与物质属性的互动逐步形成功能兼容，从而实现动态分工与协调。；Published online March 18, 2026}
+}
+
+@article{YasirDewan2026TheOriginsandEvolutionofRedBlu,
+  author = {Yasir Dewan and Abhinav Gupta and Donald C. Hambrick},
+  title = {The Origins and Evolution of Red, Blue, and Purple Employee Populations: A Theory of How Organizations Become Ideologically Skewed},
+  journal = {Academy of Management Review},
+  year = {2026},
+  doi = {10.5465/amr.2025.0229},
+  url = {https://doi.org/10.5465/amr.2025.0229},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=Disclosure_reporting_information; Platform_data_privacy_market_design; 中文解说：研究显示，一些公司的员工群体呈现出明显的意识形态色彩，主要由左倾或右倾的个人组成，并且这种偏差的影响是相当大的。然而，对于意识形态偏斜的员工群体是如何形成的却知之甚少。我们提出了一种理论，该理论预测在公司生命周期的某一时刻，公司的员工群体将在多大程度上表现出意识形态上的偏斜，而不是正态分布。我们的理论分为三个阶段展开。首先，我们认为成立条件——社会分化、相关劳动力市场的意识形态偏差以及创始人的意识形态——决定了企业的初始员工队伍是否会存在意识形态偏差。其次，我们提出如果最初出现意识形态偏差，吸引力—选择性—流失（ASA）过程将会强化这种偏差，导致其随时间增加。第三，我们强调ASA驱动的结果不是确定性的；相反，创始后的突发性偶然事件——例如意识形态重要性的变化、成为主流的压力以及逆转指令——可以加剧或减轻意识形态的偏差。通过识别这些偶然性，我们解释了为什么一些公司成为鲜明的“红色”或“蓝色”，而其他公司是“紫色”，并为理解社会极化与员工意识形态倾向之间的相互作用提供了基础。；Published online May 18, 2026}
+}
+
+@article{OlliPekkaKauppila2026TriadicAttentionalProcessingan,
+  author = {Olli-Pekka Kauppila and Eero Vaara},
+  title = {Triadic Attentional Processing and Buildup of Joint Attentional Engagement in Emergent Strategic Initiatives},
+  journal = {Academy of Management Review},
+  year = {2026},
+  doi = {10.5465/amr.2024.0120},
+  url = {https://doi.org/10.5465/amr.2024.0120},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; 中文解说：基于注意力的观点（ABV）认为，战略行动受到成员关注的问题的影响。经典的理论阐述了高层管理在分配和执行注意力方面的作用，但我们对组织的注意力如何通过自下而上的战略举措产生了解较少。传统ABV采用二元方法来处理出席问题（出席者和关注对象），而我们引入了一种三元方法（出席者、共同出席者和联合关注对象）来解释在自下而上的战略举措中联合注意力参与度的建立。基于对社会认知和社会代理的研究，我们构建了一个三阶段过程模型，包括：(1)作为个体发起和维持共同注意参与的关键形式的中介和修辞工作；(2)作为集体关注实体和集体注意力出现机制的认知一致性和共享信任，使共同关注的问题发展成为一个战略倡议；以及(3)在竞争性问题和倡议中吸引并引导更广泛的组织关注，从而将新兴的战略倡议与组织的整体战略议程联系起来。通过将组织注意力理论化为一种联合的、涌现的和递归的现象，我们推进了ABV和战略过程研究，从而提供了一个微观基础解释，说明自下而上的倡议如何获得支持并促进战略变革。；Published online June 1, 2026}
+}
+
+@article{MichaelYLee2026DemocraticDeviationsHowOrganiz,
+  author = {Michael Y. Lee and Trevor Young-Hyman},
+  title = {Democratic Deviations: How Organizations Sustain Decentralization Commitments in the Face of Centralization Pressures},
+  journal = {Administrative Science Quarterly},
+  year = {2026},
+  doi = {10.1177/00018392261421927},
+  url = {https://doi.org/10.1177/00018392261421927},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Disclosure_reporting_information; 中文解说：去中心化组织在集中化压力下，如果由集体授权集中并以透明方式执行，仍可能维持其去中心化承诺；相反，隐性且个人化的集中会破坏这种承诺。；Published online March 11, 2026}
+}
+
+@article{FangfangLi2026Ametaanalysisoftheimpactofsoci,
+  author = {Fangfang Li and Leonidas C. Leonidou and Jieke Chen and Constantine S. Katsikeas},
+  title = {A meta-analysis of the impact of social media content strategies: the moderating role of culture},
+  journal = {Journal of International Business Studies},
+  year = {2026},
+  doi = {10.1057/s41267-026-00870-x},
+  url = {https://doi.org/10.1057/s41267-026-00870-x},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Disclosure_reporting_information; Platform_data_privacy_market_design; Operations_marketing_decision_lever; 中文解说：社交媒体已成为全球企业推动客户参与(CE)和提升业务绩效的战略工具，然而，系统地研究社交媒体内容策略(SMCSs)在不同文化背景下表现的研究仍然有限。为了解决这一缺口，我们将SMCS概念化为三个关键维度——内容特征、内容来源和内容价值，并基于信号理论发展了一个元分析模型。基于148项实证研究（包含869个效应量），我们考察了CE在这些内容维度间接影响品牌、产品市场和金融市场表现中的中介作用。我们也评估了国家文化价值观（即个人主义，不确定性规避，权力距离，男性气质，长期导向和纵容）如何调节内容与参与之间的联系。研究发现CE作为SMCSs与企业绩效之间的关键机制。此外，这些效应的强度和方向在不同的文化价值观中系统地变化，强调了由于国家文化造成的重要边界条件对社交媒体内容有效性的影响。本研究通过提供一种系统性的跨文化账户，阐述了数字内容策略如何转化为参与度和绩效结果，从而推进了社交媒体与国际商务交叉领域的研究。；Published online June 1, 2026}
+}
+
+@article{HaijieHuang2026CrossbordereffectsofUSFCPAenfo,
+  author = {Haijie Huang and Jeong-Bon Kim and Junsheng Zhang},
+  title = {Cross-border effects of US FCPA enforcement: information and institutional spillovers in China through industry peers},
+  journal = {Journal of International Business Studies},
+  year = {2026},
+  doi = {10.1057/s41267-026-00845-y},
+  url = {https://doi.org/10.1057/s41267-026-00845-y},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=Disclosure_reporting_information; Policy_regulation_institutional_shock; 中文解说：美国 FCPA 执法披露会通过行业同行向中国传递信息和制度溢出，对未被处罚但被怀疑涉腐的中国企业造成估值折价或溢价，并进一步影响盈利表现和腐败支出。；Published online March 8, 2026}
+}
+
+@article{InGyunBaek2026Forecastingunderuncertaintyimp,
+  author = {In Gyun Baek and Minjae Koo},
+  title = {Forecasting under uncertainty: import penetration and analysts’ cultural advantage},
+  journal = {Journal of International Business Studies},
+  year = {2026},
+  doi = {10.1057/s41267-026-00877-4},
+  url = {https://doi.org/10.1057/s41267-026-00877-4},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Disclosure_reporting_information; Platform_data_privacy_market_design; 中文解说：来自外国经济体的进口渗透如何影响金融分析师的预测准确性，而与该经济体的文化联系是否提供了信息优势？我们使用了504,491份美国分析师的收益预测来研究这些问题。从2001年到2024年的制造企业，利用中国生产率增长及其加入世贸组织所驱动的中国进口渗透的外生变化。我们发现，上升的中国进口渗透率显著损害了预测准确性：平均而言，增加一个标准差会减少12.1％的准确性。然而，华裔分析师明显较少受到这种准确率下降的影响，在覆盖面临进口渗透的公司时，其预测比非华裔背景的分析师准确33\%。这一信息优势在拥有更丰富的行业专业知识和与中国公司先前经验的分析师中更为明显，在中国分析师集中度更高的行业中或经纪商中，以及在美国与中国的地缘政治紧张局势加剧期间。资本市场似乎认识到了这一优势：随着来自中国的进口渗透加剧，中国背景的分析师发布的预测周围的交易量和流动性不成比例地增加。我们的研究强调了国际经济冲击如何重塑国内信息中介，并证明了文化嵌入的知识可能作为一种战略性信息资源发挥作用。；Published online June 2, 2026}
+}
+
+@article{MyungSukKim2026GuiltyaschargedReassessingthep,
+  author = {Myung Suk Kim and Khan-Pyo Lee},
+  title = {Guilty as charged? Reassessing the problem of single-country samples in cultural distance studies},
+  journal = {Journal of International Business Studies},
+  year = {2026},
+  doi = {10.1057/s41267-026-00840-3},
+  url = {https://doi.org/10.1057/s41267-026-00840-3},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; 中文解说：单一国家样本并不必然导致文化距离研究出现严重混杂，只要研究者纳入相关文化和情境变量并使用多层模型；更现实的问题往往是统计功效不足。；Published online March 11, 2026}
+}
+
+@article{JelenaCerar2026Hypothesistestingresearchinint,
+  author = {Jelena Cerar and B. Sebastian Reiche and Phillip C. Nell},
+  title = {Hypothesis-testing research in international business: progress, pitfalls, and a way forward},
+  journal = {Journal of International Business Studies},
+  year = {2026},
+  doi = {10.1057/s41267-026-00859-6},
+  url = {https://doi.org/10.1057/s41267-026-00859-6},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=Disclosure_reporting_information; Platform_data_privacy_market_design; 中文解说：在梅耶、范·维特洛斯蒂恩和比格尔代克（2017）关于国际商务（IB）中进行和报告假设检验研究的最佳实践的编辑评论的基础上，我们考察了他们的指导原则——以及哈恩和安格（2017）的相关建议——在领先的国际商务期刊中的采纳程度。我们分析了在2012年至2024年间发表于《国际商业研究杂志》和《世界商业杂志》的所有基于零假设显著性检验的文章，使用细致的推断趋势分析方法学和报告标准，并结合最先进的p值操纵和出版偏差测试。我们的结果表明在多个领域取得了有意义的进步，包括方法论的严谨性和透明度。然而，采用情况仍然不均衡，并且几种做法的采用率已经趋于平稳。持续的不足包括有限的标准误差、置信区间和效应量报告，稳健性分析和异常值处理披露不完整，以及经证实假设的持续主导地位。此外，我们没有发现p-操纵或出版偏误随时间有所下降的证据。基于这些结果，我们提出了推进国际商务(IB)方法论和报告标准的可操作建议：(1)增强透明度报告，(2)提供有说服力的证据，(3)报告和探究无效和负面的结果。总体而言，我们的研究为加强IB的研究可信度提供了路线图。；Published online April 26, 2026}
+}
+
+@article{ZeerimCheung2026Parallelinternationalizationdu,
+  author = {Zeerim Cheung and Aleksi Niittymies},
+  title = {Parallel internationalization during radical industry transformations: the case of {Telecom Finland}},
+  journal = {Journal of International Business Studies},
+  year = {2026},
+  doi = {10.1057/s41267-026-00871-w},
+  url = {https://doi.org/10.1057/s41267-026-00871-w},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Platform_data_privacy_market_design; 中文解说：我们考察了产业剧变如何塑造企业的国际化进程，探讨了关于产业层面动态如何影响国际化过程的理论化不足问题。通过对芬兰电信在欧洲电信行业中经历的两次重大变革期间国际化历程的历史案例研究（1987–1998），我们展示了行业转型如何同时使企业面向平行国际化，并通过系统性的行业不确定性限制其执行，从而导致两项贡献。首先，我们提供了一个行业驱动的解释，说明为什么企业会平行地进入多个市场。产业转型通过创造同时机会并积极引导企业走向平行化，使并行进入成为可能，因为行业状况塑造了管理者所认为的可行反应（）。其次，我们通过引入系统性行业不确定性这一概念来扩展对国际化过程中不确定性的理解，这是一种源自产业层面、在各参与方之间共享、跨市场相互依存且在相关决策窗口期内不可减少的转型驱动型不确定性。不同于国际化过程文献中强调的市场特定不确定性，系统性行业不确定性阻碍了现有的减少不确定性的机制——学习、基于网络的知识以及多元化，表明不确定性以前所未有的方式塑造着国际化。我们的研究结果表明，管理者应密切关注行业层面的发展，因为这些在塑造国际化方面发挥的作用比现有模型所假设的更为重要。；Published online May 28, 2026}
+}
+
+@article{JohnSedunov2026Spillovereffectsofcrossborderb,
+  author = {John Sedunov and Alvaro G. Taboada},
+  title = {Spillover effects of cross-border bank acquisitions on systemic risk},
+  journal = {Journal of International Business Studies},
+  year = {2026},
+  doi = {10.1057/s41267-026-00861-y},
+  url = {https://doi.org/10.1057/s41267-026-00861-y},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=Disclosure_reporting_information; Policy_regulation_institutional_shock; Platform_data_privacy_market_design; Governance_finance_actor; Operations_marketing_decision_lever; 中文解说：利用1995年至2019年间65个国家的639起跨境银行收购案例，我们考察了此类收购对东道国非目标（peer）银行系统性风险的溢出效应。我们发现跨境银行收购导致同行银行的系统性风险增加。我们评估了与调节制度因素以及潜在作用渠道相关的竞争假设。我们的研究结果表明，CB银行的收购降低了同行银行的市场和定价能力，这促使它们转向更易波动的非利息收入活动。转向此类收费活动(这些活动往往更具周期性且需要较少资本)会导致系统性风险累积。我们发现几乎没有证据表明信贷风险或融资冲击渠道在发挥作用。不利的溢出效应在东道国得到了缓解，在这些国家中，同行银行由于其较低的外国性负债(负的foreignness liability)，可能比外来者享有信息优势。具体而言，在东道国的文化对外国人不那么开放和信任的情况下，溢出效应会被缓解，在银行监管更严格的国家也是如此。我们的研究结果有助于关于银行全球化的利弊的持续辩论。；Published online April 21, 2026}
+}
+
+@article{SadokElGhoul2026TaxavoidanceandESGdisclosurema,
+  author = {Sadok El Ghoul and Omrane Guedhami and Yongtae Kim and Hyo Jin Yoon},
+  title = {Tax avoidance and {ESG} disclosure mandates: international evidence},
+  journal = {Journal of International Business Studies},
+  year = {2026},
+  doi = {10.1057/s41267-026-00846-x},
+  url = {https://doi.org/10.1057/s41267-026-00846-x},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=Disclosure_reporting_information; Policy_regulation_institutional_shock; Governance_finance_actor; 中文解说：本文考察了强制环境、社会和治理（ESG）披露的法规如何影响企业税收行为。使用来自48个国家的公司样本进行双重差分分析，我们发现ESG披露要求导致避税行为显著减少，其中包含税收相关规定的强制要求影响更大。我们识别出通过增加ESG信息披露透明度和改善企业的ESG表现这两种渠道，ESG披露要求可以减少税收规避。我们进一步发现，在财务披露要求较弱、法律和税收执行力度较小以及环境和社会制度较为薄弱的国家中，ESG信息披露规定后出现的避税减少现象更为明显。总体而言，证据表明非财务披露规定可以遏制激进的税务行为，支持更广泛的公司问责制和可持续发展目标。；Published online April 9, 2026}
+}
+
+@article{QingqingChen2026Technonationalismsparadoxinint,
+  author = {Qingqing Chen and Hong Yu Xiao},
+  title = {Techno-nationalism's paradox in international standard setting},
+  journal = {Journal of International Business Studies},
+  year = {2026},
+  doi = {10.1057/s41267-026-00856-9},
+  url = {https://doi.org/10.1057/s41267-026-00856-9},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=Disclosure_reporting_information; Policy_regulation_institutional_shock; Operations_marketing_decision_lever; 中文解说：基于现实主义，地缘政治技术民族主义主张限制向来自竞争对手国家的目标实体输出技术，以保障国家安全和技术优势。我们在国际标准制定组织(ISSOs)中考察这种逻辑，这些组织体现了塑造未来技术的去中心化创新生态系统。我们发现了一个悖论：技术民族主义限制措施无意中会削弱而不是增强本国企业相对于目标外国企业在国际标准方面的影响。这个悖论出现是因为技术民族主义逻辑与去中心化创新生态系统中的两个决定性特征相冲突：(1) 多边互补性，在这种情况下，企业之间广泛分布着共同创造价值所需的相关知识，以及(2) 呈现的技术进化，其中存在多个潜在的发展路径，并且最终的技术路径是社会构建的。这两个特征使得企业间在国际标准化组织中的互动和协调对于影响标准至关重要，然而技术披露限制直接扰乱了这些过程。倒灌效应会在本国企业与目标外国公司展示出深层次的技术互补性、参与早期标准化、或者开创需要整个生态系统验证的前沿创新时加剧。最近的美国的证据对华为的制裁在一个有影响力的ISSO的支持下证实了我们的假设。我们的研究警告政策制定者，在分散化的创新生态系统中，技术民族主义控制可能会产生反作用，并提醒企业注意可能增加其对地缘政治紧张局势脆弱性的因素。；Published online April 27, 2026}
+}
+
+@article{DanielRClark2026Whatmakesaninternationalizingf,
+  author = {Daniel R. Clark and Robert J. Pidduck and Nicole E. Coviello},
+  title = {What makes an internationalizing firm entrepreneurial?},
+  journal = {Journal of International Business Studies},
+  year = {2026},
+  doi = {10.1057/s41267-026-00857-8},
+  url = {https://doi.org/10.1057/s41267-026-00857-8},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=Disclosure_reporting_information; Platform_data_privacy_market_design; Governance_finance_actor; 中文解说：Zahra等。(2024)认为先前的研究对国际化的创业性质理解不足。为了解决这一问题，他们整合了管理学和国际商业的理论来开发一种公司层面的分类体系，该体系包括(1)公司的创业行为激进程度以及(2)公司对外国市场的承诺水平。我们通过提议推进这些努力，即为了理解是什么使一个国际化的企业具有创业精神，研究人员也将从创业研究的直接见解中受益。我们保留Zahra等(2024)的行为焦点在我们的论点中，但将注意力转移到引导企业追求国际机会的个人身上，无论该企业是新创企业还是跨国公司(MNE)。我们还主张，与类型学相比，过程导向的观点更适合区分企业，并且有助于理解和解释创业国际化行为和结果的动态性。；Published online March 27, 2026}
+}
+
+@article{XinYu2026Collectivistcultureandcorporat,
+  author = {Xin Yu and Shijun Guo and Zhou Zhang},
+  title = {{Collectivist culture and corporate social responsibility}},
+  journal = {Journal of International Business Studies},
+  year = {2026},
+  doi = {10.1057/s41267-026-00869-4},
+  url = {https://doi.org/10.1057/s41267-026-00869-4},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=Disclosure_reporting_information; Operations_marketing_decision_lever; 中文解说：基于稻米理论（该理论将水稻种植与集体主义文化联系起来），我们调查地区集体主义文化是否影响企业社会责任（CSR）。我们发现，在集体主义文化更为浓厚的地区，中国企业表现出更高的企业社会责任绩效和慈善捐赠。这种关系在多种识别策略中都很稳健，包括使用2008年四川地震的准自然实验以及对稻麦农业边界沿线企业的分析。机制分析表明，集体主义文化对CSR的正面影响在本地联系更紧密的企业或受到更大公众监督的企业中更为显著，这表明这种影响主要通过社会压力和利益相关者期望来运作。此外，在集体主义文化更强的地区，企业社会责任参与更有效地降低公司风险，表明当地文化对企业社会责任的社会保险价值起到了“放大器”的作用。我们的跨国证据进一步表明，基于水稻的集体主义以及传统的个人主义均正向预测企业社会责任的结果，这表明这些维度代表的是不同的连续体而非对立的两极。这一发现强调了CSR的混合性质，允许不同的文化路径汇聚。对于跨国企业，我们的研究强调了根据国家和次国家文化背景调整企业社会责任策略的重要性。；Published online May 24, 2026}
+}
+
+@article{AlvaroFerreiraSilva2026RevisitingtheUppsalamodelfroma,
+  author = {Alvaro Ferreira Silva and Emanuel Gomes and Ferran Vendrell-Herrero and David W. Lehman},
+  title = {{Revisiting the Uppsala model from a history-to-theory perspective: New lessons on network positioning from a global electric company}},
+  journal = {Journal of International Business Studies},
+  year = {2026},
+  doi = {10.1057/s41267-026-00863-w},
+  url = {https://doi.org/10.1057/s41267-026-00863-w},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Platform_data_privacy_market_design; 中文解说：一个公司不能独自国际化。多个企业的网络是关键的。因此，在近年来，乌普萨拉模型已经被重新制定以考虑网络在企业国际化过程中的作用。然而，尚不清楚的是，在变化的企业、行业和宏观经济条件下，企业的网络位置是如何演变的，既包括在单个外国市场进入过程中，也包括在连续的市场进入之间。本研究利用历史案例法来填补这一空白。具体而言，它考察了比利时电力公司Sofina的诞生、崛起及其在全球范围内的主导地位，从20世纪初到第二次世界大战开始之际，该公司进入多个外国市场。我们的分析强调了网络定位是一个在市场进入内部以及不同市场之间展开的动态过程。这些过程通过企业持续投入财务的、管理的和实物资源而得以促进，并且与不同的组织学习来源相联系。它们也受到全球事件以及公司层面和行业层面因素的影响。此分析得出的解释性模型表明企业可能需要比以往所承认的更加灵活，通过不断在网络中重新定位自己来成功扩大其全球足迹。；Published online May 10, 2026}
+}
+
+@article{FranoisBares2026Theimpactoftheglobalminimumtax,
+  author = {François Bares and Michael P. Devereux and İrem Güçeri and Vikram Patil},
+  title = {{The impact of the global minimum tax on incentives for business location, investment, and profit shifting}},
+  journal = {Journal of International Business Studies},
+  year = {2026},
+  doi = {10.1057/s41267-026-00860-z},
+  url = {https://doi.org/10.1057/s41267-026-00860-z},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Policy_regulation_institutional_shock; 中文解说：2021年，超过140个国家同意实施被认为是百年来最重要的国际商业税收改革：对大型跨国企业的利润引入全球最低税（GMT），税率为15\%。我们研究了改革对跨国公司（MNE）三个相互关联决策的影响：投资地点、在给定地点的投资规模以及利润转移到低税率国家的程度。我们将现有的关于税收对投资激励影响的模型扩展为允许利润转移和GMT。我们还开发并量化了税收引起的选址扭曲的经济成本。我们将该模型应用于34个经合组织（OECD）国家的税收。提高GMT税率减少了利润转移，因为利润转移的好处减少了。这增加了跨国企业的税负及其资本成本，减少了其总投资。对选址的影响更为微妙，因为有效税率在国家间的差异最初随着GMT税率的上升而增加，然后下降。以15\%的GMT税率计算，我们估计离散度有所增加，意味着对地点选择的扭曲更大。；Published online May 13, 2026}
+}
+
+@article{SamuelESkowronek2026GenderedNavigationofAdviceandS,
+  author = {Samuel E. Skowronek and Joyce C. He},
+  title = {Gendered Navigation of Advice and Suboptimal Behavior in Matching Algorithms: Evidence from the Residency Match},
+  journal = {Organization Science},
+  year = {2026},
+  doi = {10.1287/orsc.2024.19652},
+  url = {https://doi.org/10.1287/orsc.2024.19652},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; 中文解说：在住院医师匹配中，男性更可能主动寻求基线指导之外的额外建议，因此更理解算法并更容易避免次优行为；这说明即便算法本身无偏，使用方式也可能产生性别差异。；Published online March 13, 2026}
+}
+
+@article{FabrizioDellAcqua2026NavigatingtheJaggedTechnologic,
+  author = {Fabrizio Dell'Acqua and Edward McFowland and Ethan Mollick and Hila Lifshitz and Katherine C. Kellogg and Saran Rajendran and Lisa Krayer and Fran{\c{c}}ois Candelon and Karim R. Lakhani},
+  title = {Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of Artificial Intelligence on Knowledge Worker Productivity and Quality},
+  journal = {Organization Science},
+  year = {2026},
+  doi = {10.1287/orsc.2025.21838},
+  url = {https://doi.org/10.1287/orsc.2025.21838},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; 中文解说：AI 在多数知识任务上能同时提高完成量、速度和质量，但对超出其能力前沿的复杂任务反而可能降低正确率，体现出“参差不齐的技术前沿”这一特征。；Published online March 11, 2026}
+}
+
+@article{FarzamBoroomand2026OtherPeoplesChildrenHowDiversi,
+  author = {Farzam Boroomand and Aseem Kaul},
+  title = {Other People’s Children: How Diversity Without Inclusion Impacts Community Support for Public Schools},
+  journal = {Organization Science},
+  year = {2026},
+  doi = {10.1287/orsc.2024.19351},
+  url = {https://doi.org/10.1287/orsc.2024.19351},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=Disclosure_reporting_information; Governance_finance_actor; Operations_marketing_decision_lever; 中文解说：推进公共利益的组织常常需要当地社区的支持，但在种族更加多元化的社区中，这种支持可能更难获得。在这项研究中，我们认为种族多样性对支持服务于公共利益的组织产生的负面影响将在社区更加包容的情况下变得更弱，尤其是在这种包容性伴随不同群体成员之间共享价值观的情况下，并且这些组织本身在种族上具有代表性。我们通过研究一种特定类型的公共服务机构来检验并支持这些预测：美国的公立学校。具体而言，我们发现社区对公立学校的支助——无论是从当地人均教育支出的角度来看，还是从居民投票批准的债券金额的具体角度来看——都与学区内种族多样性呈负相关关系，但这种负向关联仅存在于包容性较低的社区中，在这些社区里不同群体成员更不可能居住在彼此附近或拥有社会联系。我们进一步发现社区包容的调节作用得到了共享价值观和组织代表性的补充，因此在包容性较低的社区中，多样性具有最负面的影响，在这些社区里不同种族成员的政治信仰存在差异且学校相对隔离；而在包容性强、拥有共享价值观和融合学校的社区中，多样性没有显著影响。我们的研究揭示了组织在应对重大挑战时能够从强大的社区支持中获益的条件。；Published online April 3, 2026}
+}
+
+@article{AmyZhaoDing2026PositioninginDigitalMarketsADe,
+  author = {Amy Zhao-Ding and Vibha Gaba},
+  title = {Positioning in Digital Markets: A Demand-Side View},
+  journal = {Organization Science},
+  year = {2026},
+  doi = {10.1287/orsc.2022.17112},
+  url = {https://doi.org/10.1287/orsc.2022.17112},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=Disclosure_reporting_information; Platform_data_privacy_market_design; Operations_marketing_decision_lever; 中文解说：本文提出企业在数字市场中的定位涉及提供核心产品功能和周边产品功能的组合，从而为客户增加价值。当新进入者面临需求不确定性并寻求符合客户需求和偏好的位置时，他们依赖外部市场反馈，特别是客户对其他产品的评价，作为其定位决策的输入。利用苹果应用商店中关于照片与视频移动应用程序的数据，我们理论化并展示了两个外部市场反馈维度——总体客户不满和客户评价异质性——传达了关于需求环境的不同信息。这些线索决定了新进入者是定位为结合多种功能的通才还是专注于核心功能的专业人才，以及它们与现有竞争产品区分的程度。我们的结果表明，更高的客户不满与更专注于核心功能以及周边功能更强的差异化相关联。另一方面，更高的客户评价异质性与核心功能的关注度降低以及周边功能的更大模仿有关。本研究通过识别外部市场反馈作为产品种类和定位的关键驱动因素，对数字市场中的企业战略新兴文献做出了贡献。它还通过展示新进入者如何利用广泛的市场信号来管理选择初始位置时的需求不确定性，提出了市场需求视角下的市场准入理论。；Published online March 27, 2026}
+}
+
+@article{GraceJHLim2026ThroughtheLensofClarityPerceiv,
+  author = {Grace J. H. Lim and Roy Y. J. Chua},
+  title = {Through the Lens of Clarity: Perceived Organizational Tightness Boosts Creativity for Men, but Not for Women},
+  journal = {Organization Science},
+  year = {2026},
+  doi = {10.1287/orsc.2023.17571},
+  url = {https://doi.org/10.1287/orsc.2023.17571},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=Disclosure_reporting_information; Platform_data_privacy_market_design; 中文解说：文化紧绷性文献中一个常见的观点是文化紧绷性往往会负面影响创造力。然而一些研究结果表明这种关系并非完全是负面的并且应该考虑一种更为细致的观点。利用社会信息加工(SIP)理论和社会角色理论，我们构建了关于组织文化紧致度感知如何可以增加某些员工的创造力，但不是对所有其他员工的理论。具体而言，我们提出感知组织严密性——即一个人认为一个组织具有强烈规范和偏离制裁的程度——增加了对创意评估标准的清晰度，并且性别调节了这种关系，使得该影响对于男性比女性更强。清晰的创造力评价标准随后增强创造自我效能感，进而提升员工创造力。在四项研究（一项两阶段在线研究，一项两阶段多来源实地研究以及两项在线实验）中，我们发现了支持我们的理论的证据。本研究扩展了我们对组织文化感知紧致度如何影响员工创造力的时间、方式和原因的理解。理论和实践意义进行了讨论。；Published online April 1, 2026}
+}
+
+@article{SaiYayavaram2026WhatIsthePriceofSpanningDomain,
+  author = {Sai Yayavaram and Yuan Shi},
+  title = {What Is the Price of Spanning Domain Boundaries? Distant Recombination and the Market Valuations of Firm Inventions},
+  journal = {Organization Science},
+  year = {2026},
+  doi = {10.1287/orsc.2023.17475},
+  url = {https://doi.org/10.1287/orsc.2023.17475},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Platform_data_privacy_market_design; Governance_finance_actor; 中文解说：投资者重视企业将来自不同领域边界的遥远知识重新组合的发明吗？分析了超过150万家企业专利，我们发现尽管其与超出本地领域后的长期技术影响密切相关，远距离的知识重组对专利的市场估值贡献小于本地知识重组，从而导致估值与影响之间的错位。这种估值劣势在重组发生在主要基于本地知识的领域中尤为明显，并且依赖于具有广泛适用性的领域的知识，并跨越了联系有限的领域。机制测试表明，基于远距离重组构建的发明所固有的评价和利用挑战可能解释了这些发现。因此，我们将知识重组中的领域区分确立为一个关键解释，即为什么创新的私人回报可能与其技术影响产生分歧，尽管通常假设两者之间存在一致。；Published online April 21, 2026}
+}
+
+@article{JunHoLee2026WhentheHeadlinesFadetheStoryGo,
+  author = {Jun Ho Lee and Zhiyan Wu and Michael Bednar},
+  title = {When the Headlines Fade, the Story Goes On: Investigating How Local Newspaper Decline Affects Firm {CSR} Engagement},
+  journal = {Organization Science},
+  year = {2026},
+  doi = {10.1287/orsc.2024.18968},
+  url = {https://doi.org/10.1287/orsc.2024.18968},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=Disclosure_reporting_information; 中文解说：地方报纸衰落会同时削弱对企业的外部监督与行为可见性，但企业是否缩减 CSR 取决于是否仍有全国媒体、分析师和评级机构等非本地信息中介维持问责和曝光渠道。；Published online March 20, 2026}
+}
+
+@article{JuliaLMelin2026WithaLittleHelpfromMyGirlFrien,
+  author = {Julia L. Melin and Tiantian Yang and Sofoklis Goulas},
+  title = {With a Little Help from My (Girl) Friends: Field Evidence on Gender Homophily and Women's Training Outcomes in Remote Environments},
+  journal = {Organization Science},
+  year = {2026},
+  doi = {10.1287/orsc.2025.20602},
+  url = {https://doi.org/10.1287/orsc.2025.20602},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; 中文解说：在远程培训场景中，全女性小组更容易形成基于身份的信任和互助，从而提升完成率、认证率和就业机会；混合性别小组中的支持性互动则更容易被抑制。；Published online March 11, 2026}
+}
+
+@article{ArnaldoCamuffo2026CEOSuccessionUnderAnticipatory,
+  author = {Arnaldo Camuffo and Miguel Espinosa and Alfonso Gambardella and Andrea Pignataro},
+  title = {{CEO} Succession Under Anticipatory Awareness Misalignment},
+  journal = {Organization Science},
+  year = {2026},
+  doi = {10.1287/orsc.2025.20384},
+  url = {https://doi.org/10.1287/orsc.2025.20384},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Disclosure_reporting_information; Platform_data_privacy_market_design; Governance_finance_actor; 中文解说：我们开发了一个在预期意识错配下的首席执行官(CEO)继任动态模型：董事会和CEO对公司战略潜力的私人信念之间的分歧。首席执行官选择不可观察的努力水平，可能会发送成本高昂的非合同信号，并面临基于绩效阈值的中途解雇。我们推导出最优首席执行官激励强度、努力程度和固定薪酬的封闭形式表达式，并展示了它们如何受到信念错配、首席执行官能力以及市场摩擦的影响。我们提出了一些命题来解释信念一致如何影响努力和薪酬，不一致类型是如何通过信号传递被区分的，以及不一致如何影响解雇门槛和董事会与首席执行官之间的匹配。我们表明，不一致降低了激励效率，增加了固定薪酬，并增加了提前解雇的概率。与董事会一致的首席执行官获得更高的可变薪酬；不一致类型的首席执行官必须通过信号来弥补或者接受较弱的激励。该模型生成了关于薪酬结构、留存率和继任结果的经验可检验预测。；Published online April 21, 2026}
+}
+
+@article{ClaudineGartenberg2026MoreVersusBetterArtificialInte,
+  author = {Claudine Gartenberg and Sharique Hasan and Alex Murray and Lamar Pierce},
+  title = {{More Versus Better: Artificial Intelligence, Incentives, and the Emerging Crisis in Peer Review}},
+  journal = {Organization Science},
+  year = {2026},
+  doi = {10.1287/orsc.2026.ed.v37.n3},
+  url = {https://doi.org/10.1287/orsc.2026.ed.v37.n3},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Disclosure_reporting_information; Platform_data_privacy_market_design; 中文解说：作为组织科学的人工智能特设工作组，我们提供了一份关于人工智能（AI）对一份主要学术期刊的投稿和审稿影响的早期报告。提交量自2022年末发布ChatGPT以来上升了42\%，而写作质量却下降了。人工智能生成的写作几乎占据了这些趋势的全部。生成的评论中的AI写作也增加了，并且其写作质量较低，话题多样性较少于人类生成的写作。据我们所知，我们是第一份报告AI在审稿过程中早期影响的期刊。与各个科学领域的编辑们的对话表明，我们所观察到的现象不仅限于我们的期刊或社会科学。在人工智能采用的这一早期阶段，我们无法对适当或理想的AI使用水平作出规范性评估。然而，我们可以得出结论，当前的人工智能工具状态，在现有发表或灭亡的激励机制（publish-or-perish）放大下，似乎正在推动系统趋向于更多的而非更好的研究。达到一种人工智能作为创新的关键引擎的平衡状态需要我们的机构及其创造的激励机制作出适应性调整。；Published online April 27, 2026}
+}
+
+@article{ArneThomas2026OutshiningYourRivalInterperson,
+  author = {Arne Thomas and Henning Piezunka and Linus Dahlander},
+  title = {{Outshining Your Rival: Interpersonal Rivalry and Its Effects on Organizational Contributions}},
+  journal = {Organization Science},
+  year = {2026},
+  doi = {10.1287/orsc.2024.18649},
+  url = {https://doi.org/10.1287/orsc.2024.18649},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Platform_data_privacy_market_design; 中文解说：我们理论认为，与来自其他组织的个人竞争对手竞争会产生不同的跨层级影响：员工增加他们可见的个人贡献，但他们的总贡献给组织减少了。力求超越竞争对手的员工专注于可见的个人贡献，这些贡献易于观察且容易归因。我们提出了三种机制，通过这些机制这种关注可以减少员工对组织的总贡献：挤出不太明显的贡献、过度冒险行为以及组织过度依赖。利用来自全国篮球协会（NBA）的数据，我们发现支持假设的分歧效应，并表明结果在多种模型规格、操作化以及替代解释下都是稳健的。我们的结果表明，员工会对竞争对手的可见贡献作出反应，并将其用作社会比较的标准。探索这些机制，我们发现支持过度冒险行为和组织过度依赖的证据，但对于较少可见贡献被排挤出的现象则有混合证据。我们的研究通过强调竞争的正面和负面效应在组织层级上的分布是不均匀的，即由于竞争导致的重点在于个人可见贡献，这反而损害了组织的利益，从而推进了对竞争跨层次视角的理解。；Published online May 20, 2026}
+}
+
+@article{AronLindberg2026TheMutualShapingofBoundariesan,
+  author = {Aron Lindberg and Natalia Levina},
+  title = {{The Mutual Shaping of Boundaries and Boundary Organizations}},
+  journal = {Organization Science},
+  year = {2026},
+  doi = {10.1287/orsc.2021.15858},
+  url = {https://doi.org/10.1287/orsc.2021.15858},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=Disclosure_reporting_information; Platform_data_privacy_market_design; Governance_finance_actor; 中文解说：随着企业越来越多地举办线上社区，他们需要在社区成员和企业的不同利益之间进行调解。一种方法是建立一个称为边界组织（BO）的正式治理结构。然而，如何设计这样的组织仍是一个谜题。如果一个BO有效，它可能会重塑企业社区关系，因此需要进行调整以应对这一变化。因此，BOs 必须不断适应他们跨越的边界，同时也在改变这些相同的边界。本研究旨在理解边界和BO在企业主办的在线社区中的相互塑造。为此，我们调查了一家运营名为“EVE Online”的多人游戏在线社区的公司所建立的商业生态系统的演变。我们进行了为期八年的纵向定性案例研究，追踪其实践及其伴随边界的变迁。我们展示了边界和BO通过(1)浮现边界张力,(2)BO重新谈判实践,(3)BO的跨越边界实践相互塑造的过程。根据我们的研究结果，我们发展了一个理论，展示了这种相互塑造是如何通过这些实践在不同维度上展开的，包括不满情绪被引导到何处表达、董事会中广泛代表的程度以及信息共享的性质。我们的研究通过理论化相互塑造的过程如何作为具有意外后果的不稳定的“连锁反应”展开，从而对边界工作研究做出了贡献。；Published online May 8, 2026}
+}
+
+@article{HeeyonKim2026WhenCertificationBackfiresNega,
+  author = {Heeyon Kim and Qian Wang and Martina Montauti},
+  title = {{When Certification Backfires: Negative Spillovers on Noncertified Offerings in Airbnb Plus}},
+  journal = {Organization Science},
+  year = {2026},
+  doi = {10.1287/orsc.2024.19383},
+  url = {https://doi.org/10.1287/orsc.2024.19383},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Disclosure_reporting_information; Platform_data_privacy_market_design; 中文解说：关于认证的研究主要强调了其积极影响，表明认证可以增强获得认证的主体的信任度和合法性，并且在某些情况下，会产生积极的溢出效应从而惠及未获认证的相关方。然而，认证项目经常被缩减规模或停止，表明它们的更广泛的影响可能比通常假设的要复杂得多。特别是，认证可以通过强化认证方与非认证方之间的区别而产生负面溢出效应；通过对比机制，与认证产品相邻会提高不确定性的重要性，并导致观众即使在基础质量不变的情况下也更不倾向于评价非认证方。我们使用Airbnb Plus推出的数据来检验这一论点，这是一个程序，在该程序中，Airbnb根据验证过的质量标准认证了一部分房源。采用差异估计法比较洛杉矶（该计划启动的地方）和圣迭戈（未启动的地方），我们发现洛杉矶非认证房源的收入出现了负向影响。这种负面溢出效应在存在其他质量信号可供选择时会减弱，在非认证列表与认证列表不太直接可比时会减弱，在列表更难以在平台外替代时也会减弱。我们的研究结果表明，在某些市场条件下，旨在增强信任和合法性的认证系统可能会无意中使非认证参与者处于不利地位。；Published online April 27, 2026}
+}
+
+@article{ToddSchifeling2026BeyondcoalWhencanoutsiderstake,
+  author = {Todd Schifeling and Thomas P. Lyon and Ion Bogdan Vasi},
+  title = {Beyond coal: When can outsider stakeholders drive transformative change?},
+  journal = {Strategic Management Journal},
+  year = {2026},
+  doi = {10.1002/smj.70087},
+  url = {https://doi.org/10.1002/smj.70087},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=Disclosure_reporting_information; Governance_finance_actor; Operations_marketing_decision_lever; 中文解说：研究摘要组织授予提供有价值资源的利益相关者内部治理地位，排除价值较低的外部人士。企业因此组建了一个价值最大化资源组合但当环境变化要求损害某些内部人的适应时面临挑战。我们将新的利益相关者和社会运动理论结合起来并加以扩展，假设各种利益相关者如何影响这种适应。外部人士可以根据组织治理以及内部相关利益方的构成促进适应性。营利性公司对外部影响的开放程度较低，但内部人士的范围更广使外部人士能够与某些群体结盟，从而克服那些抵制变革的其他人的反对。这些定位的性质决定了适应是涉及转型性剥离还是探索性投资。我们通过燃煤退出运动的背景来测试我们的理论。经理摘要)为了获得有价值的资源，组织会承诺为其提供这些资源的利益相关者。然而，当适应环境变化会削弱这些资源的价值时，这就会产生问题。管理者如何平衡他们的利益相关者承诺与其他要求适应性变革的利益相关者的关切之间的关系？我们发现组织治理以及利益相关者利益的配置可以创造适应的机会。研究美国电力公用事业行业的一个快速环境变化时期发现，当活动家与消费者倡导者结盟时，盈利性公用事业单位更有可能退役燃煤发电机；而当活动家与产消者(Prosumer)结盟时，这些公用事业单位更有可能投资太阳能发电设备。；Published online April 8, 2026}
+}
+
+@article{TristanLBotelho2026BiasinsymboliccomplianceoutGPT,
+  author = {Tristan L. Botelho and Qingyang (Iris) Wang},
+  title = {Bias in, symbolic compliance out? {GPT}'s reliance on gender and race in strategic evaluations},
+  journal = {Strategic Management Journal},
+  year = {2026},
+  doi = {10.1002/smj.70094},
+  url = {https://doi.org/10.1002/smj.70094},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Disclosure_reporting_information; Policy_regulation_institutional_shock; 中文解说：研究综述组织越来越多地使用大型语言模型(LLMs)来支持战略评估。我们考察这些系统是否以及如何依赖于性别和种族。我们要求GPT评估相同的创业提案，唯一不同的是创始人的姓名，塑造性别和种族认知。在26,000次评估中，GPT并没有系统地给少数族裔分配更低的分数，但避免将他们排名最后而不增加获胜的可能性。为了阐释这些模式，我们进行了“Second Opinion”实验，在该实验中GPT对投影片进行评估，同时模拟人类偏见的输入。GPT 更容易纠正明确的身份为基础的偏见，而不是被描述为中立商业批评的偏见，修正幅度有限。我们推测这些发现反映了象征性合规：大型语言模型（LLMs）抑制了明显的歧视，而不实质性地改变评价逻辑，从而允许不平等在人工智能支持的战略评估中持续存在。 管理总结 大型语言模型（LLMs），如OpenAI的ChatGPT，在战略评估（例如，招聘、竞标）中的使用日益增加。我们考察这些模型在其对初创公司路演评估中是否以及如何表现出性别和种族偏见，在此过程中，我们仅改变了创始人的姓名（塑造性别和种族认知）。在多次实验中，我们发现GPT评估者并没有系统地给少数族裔分配更低的分数，主要是通过降低他们被排名最后的可能性。然而，这种行为反映的是一种避免公开歧视的象征性努力，而不是一种更深层次的公平承诺。虽然大型语言模型可能不会以明显的形式复制历史和社会偏见，但它们纠正这些偏见的能力仍然有限。这些结果强调了在将大型语言模型集成到高风险的战略评估过程中之前实施偏见缓解措施的必要性。；Published online April 24, 2026}
+}
+
+@article{RajshreeAgarwal2026FlyinghighorcrashingdownPreent,
+  author = {Rajshree Agarwal and Benjamin Campbell and Seth Carnahan and Joonkyu Choi},
+  title = {Flying high or crashing down: Pre‐entry knowledge, post‐entry learning, and the distribution of startup performance},
+  journal = {Strategic Management Journal},
+  year = {2026},
+  doi = {10.1002/smj.70101},
+  url = {https://doi.org/10.1002/smj.70101},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Platform_data_privacy_market_design; 中文解说：研究摘要我们通过建立一个正式模型并利用来自美国的保密员工雇主关联微观数据来考察创业者进入前的经历对高科技初创企业绩效的影响。该模型认为相对于内部人士而言，缺乏行业特定经验会对外部人士在进入市场时关于最优商业模式的知识不确定性产生更大的影响，从而导致进入后必要的调整成本更高。因此，外部人士对底层技术理念的价值创造潜力具有更高的选择门槛。这些机制共同产生了如下命题：相对于内部人士，外部人士的平均生存几率较低，但增长较高，并且被收购的概率也更高。实证结果表明了对这些命题的强有力且稳健的支持。管理总结我们的论文展示了那些考虑在其就业行业之外寻求创业机会的个人在进入市场时配置商业模式所面临的不确定性高于具有特定行业经验的人。这导致实施由于入行后学习而产生的转型成本更高，并且他们终止运营的可能性更大。为了抵消这些更高的风险，个人只有在其技术想法具有更高的价值创造潜力时才会涉足其他行业。这表明外部初创企业更有可能退出(包括通过收购)，但如果它们存活下来，它们的增长将高于内部初创企业。我们提供了支持这些命题的经验证据。；Published online May 27, 2026}
+}
+
+@article{BoYang2026Informationseekinglobbyingands,
+  author = {Bo Yang},
+  title = {Information-seeking lobbying and strategic stockpiling under trade policy uncertainty},
+  journal = {Strategic Management Journal},
+  year = {2026},
+  doi = {10.1002/smj.70083},
+  url = {https://doi.org/10.1002/smj.70083},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Disclosure_reporting_information; Policy_regulation_institutional_shock; 中文解说：作者发现企业游说不仅可能影响政策结果，还能提前获取关税行动信息，从而在政策公开前对即将被征税的产品进行战略性囤积，并减少后续申请豁免的需要。；Published online March 25, 2026}
+}
+
+@article{TomokoYokoi2026Organizingacrosscognitiveasymm,
+  author = {Tomoko Yokoi and Daniella Laureiro-Martinez and Federico Magni and Stefano Brusoni},
+  title = {Organizing across cognitive asymmetry in human-{AI} collaboration: A study of perfume creation},
+  journal = {Strategic Management Journal},
+  year = {2026},
+  doi = {10.1002/smj.70089},
+  url = {https://doi.org/10.1002/smj.70089},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; 中文解说：研究摘要随着组织越来越多地采用生成式人工智能（GenAI），它们面临着一个战略挑战：不仅要决定人工智能应该执行哪些任务，还要确定如何组织人类与人工智能工作的整合以产生可行的解决方案。我们提出，人类的默会知识（即身体化的知识）与人工智能的编码化知识之间的认知不对称性造成了一个表征差距，从而复杂化了人与生成型人工智能的合作。通过一项关于专业香水创作的定性研究，我们识别出代表整合作为一种组织过程，通过这一过程人类和GenAI协调合作以弥合这一差距。这一过程通过三种实践展开：根据认知优势分配任务，将知识在隐性知识和显性知识之间转换，以及随着问题解决的演变引导通用人工智能的输出。本研究提出了认知不对称条件下人类与GenAI协作的新组织视角。管理总结组织越来越多地在知识密集型工作中部署GenAI，但许多组织难以将人类和AI的贡献转化为战略价值。本研究采用认知视角，表明人类和GenAI依赖不同的认知形式——并且当组织能够协调和结合它们时会产生价值。成功的跨人类－GenAI合作因此需要的不仅仅是采用强大的模型。这取决于组织实践，这些实践帮助员工在不同的表现格式之间进行转换，将GenAI的输出与实体专业知识联系起来，并在他们的解释演变过程中迭代地引导GenAI。投资于这些实践和技能使组织能够利用GenAI的生成能力，同时认识到人类的理解力、隐性知识和情境理解对于产生连贯且高质量的结果仍然是不可或缺的。；Published online April 16, 2026}
+}
+
+@article{Barber2026Persuasioninthepoliticalmarket,
+  author = {Barber, IV, Benjamin and Gianluigi Giustiziero and Simon Weschle},
+  title = {Persuasion in the political marketplace: How firms snitch on rivals to encourage regulatory enforcement},
+  journal = {Strategic Management Journal},
+  year = {2026},
+  doi = {10.1002/smj.70092},
+  url = {https://doi.org/10.1002/smj.70092},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Policy_regulation_institutional_shock; Platform_data_privacy_market_design; 中文解说：研究摘要我们研究了企业在政策执行阶段使用的一种重要但被广泛忽视的非市场策略：“告密”，即提供有关竞争对手潜在违规行为的情报，试图说服监管机构对他们进行罚款。基于政治市场理论，我们构建并检验了企业如何在监管执法中使用告密行为的理论模型。我们表明，在均衡状态下，企业会在竞争对手的违规行为可能对人群造成重大伤害时揭发对方。然后我们推导出几个边界条件，概述企业将在何时进行更多的或更少的告密。我们从美国执法行动的面板数据中找到了对我们理论的支持。环境保护署对超过8000个设施进行了12年的管理总结企业可以利用其公司政治活动(CPA)不仅帮助自己，也可以告发竞争对手使用正式模型，我们考察了CPA如何影响监管执行。我们发现企业最有可能揭发竞争对手的违规行为是在这些违规行为可能造成重大损害的时候，因为这时监管机构最为关注。我们的模型还概述了这种情况最有可能和最不可能发生的时间。我们然后使用来自美国(U.S.)的数据来检验我们的理论。环境保护署(EPA)中寻找支持我们的主张的依据美国环保署更可能对处理大量有毒化学品的设施处以罚款，但当该企业的竞争对手积极游说环保署时，这种影响要大得多。；Published online April 16, 2026}
+}
+
+@article{FengWan2026ScalinghighandwideHowfirmsleve,
+  author = {Feng Wan and Tianxi Yang and Xianwei Shi and Ke Rong and Shahzad Ansari},
+  title = {Scaling high and wide: How firms leverage {AI} and organizational design to overcome the scale-scope trade-off},
+  journal = {Strategic Management Journal},
+  year = {2026},
+  doi = {10.1002/smj.70090},
+  url = {https://doi.org/10.1002/smj.70090},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Platform_data_privacy_market_design; 中文解说：研究综述规模与范围之间的权衡长期以来一直是一个战略难题，尤其是在数字环境中，专业化使超大规模成为可能。通过对中国字节跳动公司的纵向案例研究，我们理论化了数字公司如何通过使用人工智能(AI)结合适应性组织设计来克服这一限制。通过自我学习和跨领域交流，人工智能不断进化和提高，随着学习的积累变得越来越有价值。然而，这取决于能否获得允许学习在不同领域间转移的结构相关数据。我们展示了AI如何逆转了基于资源观点的常规逻辑：不再是宝贵的资源使多元化成为可能，而是多元化增强了资源的价值。AI 从而将规模范围的权衡转化为战略优势的来源。管理总结AI 和数字平台日益重要的地位正在重塑企业追求和维持增长的方式。本研究考察了字节跳动如何利用AI和适应性组织设计不仅实现了快速扩张而且实现了跨行业和市场的多元化。通过跨领域交叉融合而非增加成本或协调复杂性，该公司的AI能力在每次部署中都得到了提升，从而实现了多个领域的更高效增长。对于管理者而言，研究结果强调了AI与组织结构的动态组合如何有助于克服规模与范围之间的传统权衡，在竞争日益激烈的环境中开辟新的可扩展的跨市场扩张途径。；Published online April 20, 2026}
+}
+
+@article{MajidMajzoubi2026Shapingexpectationslosingflexi,
+  author = {Majid Majzoubi and Alex Murray and William J. Mayew},
+  title = {Shaping expectations, losing flexibility: A study of {CEO} promises as strategic communication tools},
+  journal = {Strategic Management Journal},
+  year = {2026},
+  doi = {10.1002/smj.70068},
+  url = {https://doi.org/10.1002/smj.70068},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=Disclosure_reporting_information; Governance_finance_actor; 中文解说：CEO 承诺既能提升利益相关者预期，也会锁定公司未来行动空间；作者发现 CEO 在需要证明合法性时更常公开承诺，而在不确定性较高时则更倾向减少承诺或使用战略模糊性来保留灵活性。；Published online March 20, 2026}
+}
+
+@article{NandilBhatia2026ThrowingcurveballsAlanguagebas,
+  author = {Nandil Bhatia and Wei Cai and Sameer B. Srivastava},
+  title = {Throwing curveballs: A language-based model of curveball questions in quarterly earnings calls uncovers their consequences and antecedents},
+  journal = {Strategic Management Journal},
+  year = {2026},
+  doi = {10.1002/smj.70091},
+  url = {https://doi.org/10.1002/smj.70091},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=Disclosure_reporting_information; 中文解说：研究摘要在评价情境中，被评价者通常试图把自己呈现得更积极正面，而评价者则提出深入的问题来评估这些说法。这里我们建立了一个框架来识别曲线球问题：这些问题在主题上相关却令人困惑（即，难以预测），相对于过去的讨论而言。我们开发了一种基于语言的曲线球问题衡量标准，并将其应用于季度收益电话会议语料库。验证了这一问题级衡量标准之后，我们接下来证明了一个电话级的意外衡量标准可以预测绝对收益，绝对异常收益以及公司平均分析师评级的变化。最后，我们确定了最有可能提出意外问题的分析师类型，最有可能收到这些问题的公司类型以及这些情况通常出现的条件。管理总结)即使精心准备的演示也可能因棘手的问题而脱轨。什么样的问题具有扰乱性的挑战性以及如何衡量这样的问题？我们提出，这类问题，我们称之为curveballs的问题，在主题范围内，因此难以回避或转移，但基于先前的知识又难以预测。我们利用计算语言学的工具来开发一种曲线球问题的衡量标准，并将其应用于季度收益电话会议的语境中。我们表明这一度量可以预测重要的经济结果，并强调曲球问题倾向于出现的条件。我们的测量策略可以很容易地扩展到其他评估情境中，例如工作面试和风险投资演讲。；Published online April 20, 2026}
+}
+
+@article{XinyingQu2026Unlockingnovelknowledgerecombi,
+  author = {Xinying Qu and J. P. Eggers and M. V. Shyam Kumar},
+  title = {Unlocking novel knowledge recombinations: The effect of artificial intelligence on inventive activity},
+  journal = {Strategic Management Journal},
+  year = {2026},
+  doi = {10.1002/smj.70080},
+  url = {https://doi.org/10.1002/smj.70080},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Disclosure_reporting_information; 中文解说：AI 因其预测能力和跨领域传输解决方案的能力，像一个共享层那样把原本分离的知识元素连接起来，因此基于 AI 的发明更容易产生新颖的知识重组。；Published online March 12, 2026}
+}
+
+@article{JaegooLim2026UnmetexpectationsHowchiefexecu,
+  author = {Jaegoo Lim and E. Geoffrey Love and Michael K. Bednar},
+  title = {Unmet expectations: How chief executive officer dismissal affects corporate reputation},
+  journal = {Strategic Management Journal},
+  year = {2026},
+  doi = {10.1002/smj.70104},
+  url = {https://doi.org/10.1002/smj.70104},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=Disclosure_reporting_information; Governance_finance_actor; 中文解说：研究摘要董事会解雇首席执行官是一个高风险的治理决策，但其对公司的声誉的影响仍然鲜少被探索。我们发展了一种理论来解释通过感知过程裁员是如何损害公司声誉的，这些感知过程源于该做法本身的特点及其反应，不同于归因于裁员的（备受研究的）经济和战略后果。基于期望违背理论，我们认为裁员变得突出并引发负面反应是因为它们偏离了计划继任的首选规范，并且突出了公司层面的问题，这些因素促使声誉重新评估。研究结果支持这一预测：即使在控制了财务表现之后，解雇行为仍然显著损害公司声誉。这种损害会在被解雇的首席执行官赢得奖项、获得广泛媒体报道或领导高绩效公司时加剧。管理总结董事会做出的最具有决定性的决策之一就是解雇首席执行官，但我们对这一行动如何影响公司的声誉知之甚少。我们发现首席执行官被解雇会显著损害公司声誉，即使在考虑了公司的财务状况之后也是如此。这种损害似乎发生于两个原因：裁员偏离了计划领导层过渡的首选方法，并且它们引起了对公司内部问题的关注。名誉损害会在被解雇的首席执行官赢得行业奖项、获得广泛媒体报道或领导一家表现良好的公司时加剧。这些发现表明，董事会应考虑解雇首席执行官可能带来的声誉成本，同时也要考虑预期的战略利益。；Published online May 31, 2026}
+}
+
+@article{LiudmilaAlekseeva2026Artificialintelligenceadoption,
+  author = {Liudmila Alekseeva and José Azar and Mireia Giné and Sampsa Samila},
+  title = {{Artificial intelligence adoption and the demand for managerial expertise}},
+  journal = {Strategic Management Journal},
+  year = {2026},
+  doi = {10.1002/smj.70099},
+  url = {https://doi.org/10.1002/smj.70099},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Platform_data_privacy_market_design; Operations_marketing_decision_lever; 中文解说：研究摘要本文考察了企业采用人工智能(AI)与其对管理人员及管理技能需求之间的关系。使用来自Lightcast职位发布的技能为基础的人工智能采用度量标准，我们表明采用人工智能程度更高的企业发布更多的管理职位空缺，并且此类空缺在其总空缺中的比例也更高。这些关系在制造业中最为强烈，并且存在于研发强度较高的企业之间。采用更高级的人工智能也与管理技能要求的变化相关联，这些变化倾向于人际交往能力和成长导向型技能，包括利益相关者管理、创造力和销售管理，并远离诸如预算编制、计划、员工管理和客户服务等常规行政技能。总体而言，结果表明管理层角色重新配置为促进在人工智能（AI）支持的环境中实现扩展、协调和适应的能力。管理总结随着人工智能（AI）在企业中的普及，管理者和高管面临着一个实际问题，即管理角色可能会如何变化。利用2010年至2022年的美国职位发布数据，我们发现采用人工智能程度较高的企业对管理岗位的需求相对更大，尤其是在制造业以及更具创新性的企业中。我们还发现，更密集的人工智能采用与管理层期望发生变化相关。对常规行政技能的需求转向了增长相关技能，例如预算和规划等需求减少，而销售、创意以及利益相关者管理等方面的需求增加。总体而言，证据表明对涉及扩展、协调和组织适应的管理角色的重视日益增加。；Published online May 6, 2026}
+}
+
+@article{ZeyuZhao2026BusinessispersonalHowCEOperson,
+  author = {Zeyu Zhao and Xiwei Yi and Donald Lange},
+  title = {{Business is personal: How {CEO} personality influences agency costs}},
+  journal = {Strategic Management Journal},
+  year = {2026},
+  doi = {10.1002/smj.70088},
+  url = {https://doi.org/10.1002/smj.70088},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Disclosure_reporting_information; Governance_finance_actor; 中文解说：研究摘要我们考察首席执行官的人格特征是否会影响其从事对企业产生代理成本的行为的可能性。我们使用一个已建立的开源机器学习程序来测量基于首席执行官在收益电话会议上的讲话所体现的五大人格特质。我们理论化并发现首席执行官更高的宜人性和尽责性水平与更低的代理成本(在这里被操作化为非相关多元化和首席执行官薪酬与公司业绩脱钩)相关联，而更高的神经质水平则与更高的代理成本相关。通过揭示首席执行官的人格特征如何影响代理成本，我们的研究提供了关于代理问题来源的新视角，并扩大了首席执行官五大人格特质在公司治理中的应用范围。管理总结本研究探讨了首席执行官的人格如何塑造影响公司业绩的决策。使用一种先进的语言分析工具，我们根据他们在收益电话会议中所说的内容评估了首席执行官的人格特征。我们发现，更加随和且尽责的首席执行官较少做出损害公司利益而使自己获益的决定——例如扩展到无关业务领域或获得与其公司业绩不符的薪酬。具有较高神经质水平的首席执行官更有可能从事这些代价高昂的行为。这些发现表明，了解首席执行官的性格可以为其领导行为提供有价值的见解，并帮助董事会和投资者做出更好的治理和招聘决策。；Published online April 29, 2026}
+}
+
+@article{JerkerDenrell2026Fastlearningandsustainedexplor,
+  author = {Jerker Denrell and Michael Christensen and Thorbjørn Knudsen and Chengwei Liu},
+  title = {{Fast learning and sustained exploration: The role of timely performance feedback}},
+  journal = {Strategic Management Journal},
+  year = {2026},
+  doi = {10.1002/smj.70098},
+  url = {https://doi.org/10.1002/smj.70098},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Disclosure_reporting_information; Platform_data_privacy_market_design; Governance_finance_actor; 中文解说：研究摘要 组织应该如何管理学习动态？策略理论认为“越多越好”——快速无摩擦的分享能提升绩效——而组织学习理论则警告说“越少越好”，因为快速的学习会导致过早收敛。我们通过表明‘少即是多’的预测依赖于经典计算模型中的一个关键假设来解决这一矛盾：即关于代理人的表现的信息不是连续更新的。当绩效信息及时时，快速学习增强探索。该机制是目标多样性：快速学习使许多个体能够迅速达到性能前沿，增加模仿的目标数量。组织因此从一组多样且不断变化的目标中学习。这意味着组织不是通过限制信息或减缓学习过程来实现卓越表现，而是通过更快地使有关选择和绩效的数据可用。管理总结创新依赖于重组多样化的知识，然而促进这一点颇具挑战性。组织常常鼓励模仿有既定业绩记录或声誉的明星，但这样做可能导致次优结果。我们展示了一种更优的方法：提供最新的业绩数据，并突出新涌现的顶尖表现者，无论他们的历史如何。当反馈及时时，快速学习使“弱势群体”——从较低职位开始的员工——能够通过独特的知识组合迅速赶上前沿。突出这些新兴的成功案例创造了“目标多样性”，为组织提供了不断更新且多样化的模仿对象集合。这样的设计增强了多样知识的利用并改善了长期表现。；Published online April 27, 2026}
+}
+
+@article{FinneganMcKinley2026IsAIanAlgorithmbyAnyOtherNameB,
+  author = {Finnegan McKinley and Rebekah Brau and John Aloysius and Adriana Rossiter Hofer},
+  title = {Is AI an Algorithm by Any Other Name? Behavioral Reactions to AI- and Model-Based Demand Planning Algorithms},
+  journal = {Journal of Operations Management},
+  year = {2026},
+  doi = {10.1002/joom.70045},
+  url = {https://doi.org/10.1002/joom.70045},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Disclosure_reporting_information; Platform_data_privacy_market_design; Operations_marketing_decision_lever; 中文解说：本文考察披露算法类型(AI或模型)及其性能信号后，用户在需求预测任务中的调整行为差异。基于两个实验室实验和一个来自跨国零售商、约575,000个观测值的准自然现场实验，作者发现算法类型在实验室中没有独立于性能的显著直接影响，但在实际应用中用户会对AI算法做出显著更多调整。算法性能低或正在改善均会影响用户调整行为，且当预测来自AI算法时，用户对低性能的反应会被放大，说明人与AI协作中的行为反应比简单算法采纳更复杂。；Published online April 13, 2026}
+}
+
+@article{JessicaLDarby2026TowardFasterRecallsofDangerous,
+  author = {Jessica L. Darby and Kaitlin D. Wowak and David J. Ketchen and Brian L. Connelly},
+  title = {Toward Faster Recalls of Dangerous Medical Devices: Does Ownership by Large Institutional Investors Matter?},
+  journal = {Journal of Operations Management},
+  year = {2026},
+  doi = {10.1002/joom.70047},
+  url = {https://doi.org/10.1002/joom.70047},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=Disclosure_reporting_information; Policy_regulation_institutional_shock; Governance_finance_actor; Operations_marketing_decision_lever; 中文解说：召回延迟会使消费者长期暴露于风险中，并损害企业长期业绩和声誉。基于代理理论中的委托人-代理人关系，本文认为大型机构投资者扮演重要监督角色，其所有权会鼓励更快召回。作者进一步基于信息不对称这一代理理论核心维度，考察研发强度和设备类别是否调节这种影响。使用 2002 年至 2020 年间涉及 69 家公司的 2,932 个严重缺陷医疗器械召回案例匹配样本，研究发现大型机构投资者持股比例越高，召回越快；持股比例每增加 1 percent，召回所需时间减少 24 天。该关系会因研发强度提高和高风险设备存在而减弱。研究强调了运营管理现象如何受到大型机构投资者影响，并识别出公司层面和设备层面的调节机制。尽管管理者、政策制定者和监管机构可能担心大型机构投资者影响，本文发现了一个此前未被识别的好处：更快召回。；Published online May 10, 2026}
+}
+
+@article{StephenLCheung2026AMetaAnalysisofQuasiHyperbolic,
+  author = {Stephen L. Cheung and Agnieszka Tymula and Xueting Wang},
+  title = {A Meta-Analysis of Quasi-Hyperbolic Discounting},
+  journal = {Management Science},
+  year = {2026},
+  doi = {10.1287/mnsc.2023.04003},
+  url = {https://doi.org/10.1287/mnsc.2023.04003},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Disclosure_reporting_information; 中文解说：本文对准双曲(beta-delta)贴现模型两个参数的86项研究进行元分析。该模型是行为经济学中主导的自我控制失败模型，核心是决策者对即时奖励存在现时偏好beta，并叠加对未来的指数贴现delta。纠正选择性报告后，金钱奖励的beta元分析估计为0.938，95%置信区间为[0.905, 0.972]；非金钱奖励的beta估计为0.750，置信区间为[0.643, 0.857]，且没有选择性报告证据。实际努力的即刻偏好强于金钱，但弱于实际消费等其他奖励。；Published online April 8, 2026}
+}
+
+@article{YanqiuRuan2026ANonparametricApproachwithMarg,
+  author = {Yanqiu Ruan and Xiaobo Li and Karthyek Murthy and Karthik Natarajan},
+  title = {A Nonparametric Approach with Marginals for Modeling Consumer Choice},
+  journal = {Management Science},
+  year = {2026},
+  doi = {10.1287/mnsc.2023.02287},
+  url = {https://doi.org/10.1287/mnsc.2023.02287},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Disclosure_reporting_information; Platform_data_privacy_market_design; Operations_marketing_decision_lever; 中文解说：本文研究如何用边际分布模型 MDM 描述和预测消费者在不同选择集下的选择行为，并服务于定价和产品组合优化等处方型任务。作者给出选择数据与 MDM 假设一致的充分必要条件，精确刻画 MDM 可表示的选择概率集合；一致性验证可转化为多项式规模线性规划。由于随机效用模型 RUM 的类似验证任务计算上不可行，且 RUM 与 MDM 互不包含，MDM 在可处理性和表达能力之间提供折中。论文进一步用稳健优化对未见品类组合进行销售和收入预测；当数据不完全符合 MDM 时，最佳拟合问题可归结为混合整数凸优化。真实和合成数据结果显示，MDM 在表达能力和预测性能上具有竞争力，计算速度显著快于 RUM。；Published online May 21, 2026}
+}
+
+@article{MingcherngDeng2026AnInformationBasedTheoryofAudi,
+  author = {Mingcherng Deng and Jing Li and Nan Zhou},
+  title = {An Information-Based Theory of Auditor Switching},
+  journal = {Management Science},
+  year = {2026},
+  doi = {10.1287/mnsc.2024.05977},
+  url = {https://doi.org/10.1287/mnsc.2024.05977},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Disclosure_reporting_information; Operations_marketing_decision_lever; 中文解说：本文通过涉及现任审计师的竞标过程来建模审计师更换。现任审计师拥有有关客户公司审计成本的私人信息，这些成本由审计复杂性或审计风险驱动；新任审计师则没有相关信息。当一家公司的审计成本较高时，审计师更容易因错误证明该公司的有利报告而失败。模型表明，在均衡状态下，面临高审计成本的客户更可能因赢家诅咒而转向新审计师。更换审计师的客户会经历整体预期审计费用下降，并且比不更换审计师的客户更可能从新审计师那里获得有利的经审计报告。研究提出了一个新的基于信息的审计师更换视角，超越传统的意见购买解释，并提醒研究者在考察审计师更换时考虑信息不对称对审计师的影响。；Published online May 4, 2026.}
+}
+
+@article{HaoLi2026AnalyzingNetworkFormationUsing,
+  author = {Hao Li and Tianzhuang Xu and Jin Qi and Ying-Ju Chen},
+  title = {Analyzing Network Formation Using Big Data Analytics: A Study of Degree Distribution, Clustering Coefficient, Diameter, and Assortativity},
+  journal = {Management Science},
+  year = {2026},
+  doi = {10.1287/mnsc.2023.00475},
+  url = {https://doi.org/10.1287/mnsc.2023.00475},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Platform_data_privacy_market_design; 中文解说：本文提出一种超越个体代理连接规则的网络形成方法，强调代理通过无偏好的均匀边搜索产生多样化网络结构，从边而非节点视角理解网络形成。模型收敛于平稳均衡度分布，并推导关键网络统计量的封闭形式渐近表达式，再通过模拟和真实数据验证。研究揭示数量(mean degree)、质量(clustering coefficient)和公平性(in-degree skewness)之间的内在权衡：增加搜索次数提高连通数量但稀释聚类质量；提高次级连接概率增强聚类但集中入度、加剧马太效应，从而为网络设计和管理决策提供理论框架。；Published online April 17, 2026}
+}
+
+@article{IlkkaLeppnen2026AttentioninMotionUsingScrollTr,
+  author = {Ilkka Leppänen},
+  title = {Attention in Motion: Using Scroll Tracking to Measure the Dynamics of Preferential Choice},
+  journal = {Management Science},
+  year = {2026},
+  doi = {10.1287/mnsc.2024.06264},
+  url = {https://doi.org/10.1287/mnsc.2024.06264},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Disclosure_reporting_information; Platform_data_privacy_market_design; Operations_marketing_decision_lever; 中文解说：理解偏好在平常和自然情境下是如何形成的对于研究人员和实践者来说极具价值。在这里，我开发了滚动跟踪，一种过程追踪方法，该方法使用基于触摸滚动的响应式移动网页设计，非常适合用于研究决策背后的认知过程。该方法遵循决策者的滚动行为并在像素–毫秒坐标空间中记录响应曲线。为了展示响应曲线分析在决策研究中的价值，提出了不同的度量标准，这些度量标准源自响应曲线，并基于文献中提出的运动反应和注视停留时间度量。通过一个构架为消费者选择问题的实验研究来验证该方法，并使用响应曲线指标测试注意力证据积累模型所作的预测。决策者在应用程序中的互动方式可以用于预测主观估值以及潜在的个体差异测量和风险态度，一项补充性的风险选择研究显示了这一点。然后我比较了填充有滚动跟踪响应指标的不同漂移扩散模型的预测能力。滚动跟踪指标改善了所有模型。这些发现展示了自然主义过程追踪方法在响应式数字应用程序中的潜力。这些设计可以用于秘密研究决策过程，并适用于不同的实际场景。；Published online May 26, 2026}
+}
+
+@article{DiYuan2026BackfiringAIAIDeploymentinWork,
+  author = {Di Yuan and Manmohan Aseri and Narayan Ramasubbu},
+  title = {Backfiring AI? AI Deployment in Workplace},
+  journal = {Management Science},
+  year = {2026},
+  doi = {10.1287/mnsc.2023.03108},
+  url = {https://doi.org/10.1287/mnsc.2023.03108},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Policy_regulation_institutional_shock; 中文解说：企业快速部署人工智能以增强员工能力并提升业务表现。AI进入企业流程后，可以追踪高绩效员工的任务行为，并将最佳实践编码进推荐系统和培训项目。管理者期望AI促进知识转移并提升整体表现，但在竞争性工作场所中，AI可能改变员工之间的竞争态势：系统从高绩效员工学习并向他人开放这些知识，可能削弱高绩效员工积极性，从而适得其反。本文用博弈论模型研究竞争性工作场所部署AI时的员工激励问题。结果表明，当员工同时依赖有形硬技能和无形软技能竞争时，促进AI知识转移和基于任务成果薪酬的企业政策可能降低企业绩效。AI部署收益取决于劳动力异质性、对实体技能的依赖、员工技能差距和AI有效性。研究指出，保证或提高受影响员工工资等简单方案可能无效，企业需要谨慎选择AI效能水平。；Published online May 4, 2026.}
+}
+
+@article{AliKakhbod2026BeforetheStormFirmPoliciesandV,
+  author = {Ali Kakhbod and Dmitry Livdan and Max Reppen and Tarik Umar},
+  title = {Before the Storm: Firm Policies and Varying Recession Risk},
+  journal = {Management Science},
+  year = {2026},
+  doi = {10.1287/mnsc.2024.08861},
+  url = {https://doi.org/10.1287/mnsc.2024.08861},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Policy_regulation_institutional_shock; Governance_finance_actor; 中文解说：经济衰退风险在风暴来临前波动很大，但不同规模企业如何相应调整政策仍知之甚少。本文将随时间变化的衰退风险嵌入流动性管理和投资模型，允许企业为预防性政策择机。估计结果表明，小型企业相比大型企业在发行、派息和投资策略上对衰退风险变化反应较弱。这是因为小型企业在低衰退风险期间会主动建立相对当前现金流波动更大的现金储备，预期激进投资将逐渐耗尽流动性、增加现金流波动，并在衰退发生时提高清算风险。相比之下，大型企业依赖稳健现金流在低衰退风险期间补充流动性，并将其他预防措施推迟到衰退风险加剧之前。这些结果对估计经济衰退和宏观审慎政策影响具有重要意义。；Published online May 4, 2026.}
+}
+
+@article{MinghongYuan2026CanInformationSharingReduceDia,
+  author = {Minghong Yuan and Indranil Bardhan and Wen Wen},
+  title = {Can Information Sharing Reduce Diagnostic Disparate Impact? Evidence from a Health Information Exchange},
+  journal = {Management Science},
+  year = {2026},
+  doi = {10.1287/mnsc.2024.05617},
+  url = {https://doi.org/10.1287/mnsc.2024.05617},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=Disclosure_reporting_information; Platform_data_privacy_market_design; Operations_marketing_decision_lever; 中文解说：文献记录了医生诊断中存在质量差异的证据，这可能导致医疗服务提供、患者护理体验以及健康结果方面的差异。本文考察医生诊断差异是否可归因于患者种族造成的不同影响，以及IT支持的医疗信息共享能否减轻这种影响。基于2015年至2022年的患者层面急诊室就诊数据，研究发现，在考虑特定种族心脏病风险后，西班牙裔患者被诊断出心脏病的可能性比非西班牙裔白人患者低约三个百分点。健康信息共享可减少对西班牙裔患者诊断歧视影响水平的18\%，并将严重差异影响的可能性降低7个百分点。稳健性检验包括工具变量估计、虚假检验以及不同影响的替代衡量。机制分析表明，医疗服务提供者之间共享健康信息可以减少诊断不确定性，尤其对西班牙裔患者和低技能医生更有帮助。；Published online May 8, 2026.}
+}
+
+@article{AdriendAvernas2026CanStablecoinsBeStable,
+  author = {Adrien d’Avernas and Vincent Maurin and Quentin Vandeweyer},
+  title = {Can Stablecoins Be Stable?},
+  journal = {Management Science},
+  year = {2026},
+  doi = {10.1287/mnsc.2024.06992},
+  url = {https://doi.org/10.1287/mnsc.2024.06992},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Disclosure_reporting_information; Policy_regulation_institutional_shock; Operations_marketing_decision_lever; 中文解说：本文提供了一种稳定币的通用模型，稳定币是锚定传统货币的加密货币。我们描述了生成铸币税费用的稳定币协议的最佳设计。我们使用这一框架来评估各种协议设计维持挂钩的能力。我们的模型解释了算法支持稳定币的合理性但强调了其相对于抵押品支持而言更大的脆弱性。不可变的智能合约提高了稳定性，因为发行方存在承诺问题。即使在完全抵押的情况下，当需求下降时回购稳定币的承诺也是不可信的。否则，该协议可以通过去中心化发行来恢复承诺，这突显了DeFi协议的新益处。；Published online May 26, 2026}
+}
+
+@article{JingyuanLi2026ClassicalLotteryinActionQuanti,
+  author = {Jingyuan Li and Ilia Tsetlin and Fan Wang},
+  title = {Classical Lottery in Action: Quantifying Risk and Evaluating Uncertainty},
+  journal = {Management Science},
+  year = {2026},
+  doi = {10.1287/mnsc.2023.04202},
+  url = {https://doi.org/10.1287/mnsc.2023.04202},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Policy_regulation_institutional_shock; 中文解说：客观已知概率的稀缺性削弱了风险与模糊性的二分法，并挑战相关理论的实践意义。本文回到古典彩票，例如硬币、骰子及类似装置，这些装置基于等可能结果启发早期概率理论，并被广泛视为客观概率的有力候选。作者将风险下预期效用公理改编为古典彩票的平均效用，强调二者的概念亲缘关系。任何一般未知事件都被视为一系列可能的古典彩票频率集合，与模糊性文献一致，并提出若干规范原则，将其聚合为一个无差异匹配频率。这些原则确定了一个具有平滑模糊模型精神的模型：代理人为主观概率分配频率，并通过非线性混合进行聚合；非线性反映代理人对古典彩票频率和主观概率的不同态度，凹混合可捕捉模糊规避。作者用社会政策评估等例子说明理论适用性，在该情境下无知之幕可被视为一种古典彩票。；Published online May 15, 2026}
+}
+
+@article{DanielGreene2026CommentonRegulatingGenderDiver,
+  author = {Daniel Greene and JiHoon Hwang and Vincent J. Intintoli and Kathleen M. Kahle},
+  title = {Comment on "Regulating Gender Diversity: Evidence from California Senate Bill 826"},
+  journal = {Management Science},
+  year = {2026},
+  doi = {10.1287/mnsc.2023.01986},
+  url = {https://doi.org/10.1287/mnsc.2023.01986},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Policy_regulation_institutional_shock; Platform_data_privacy_market_design; Governance_finance_actor; 中文解说：本文评论并复核关于加州 SB 826 董事会性别多样性强制规定的市场反应研究。作者认为既有结论差异主要来自两个来源：对立法程序日期的混淆，以及不同异常收益方法的使用。立法早期日期的市场反应大多不显著，有时会因收益模型不同而相互冲突，这也符合这些日期未引起投资者高度关注的证据。相较之下，法案正式签署成为法律当天的回报多数为负且显著；所有模型均显示，签署日回报与企业为达标所需新增女性董事数量之间存在显著负相关。；Published online May 21, 2026}
+}
+
+@article{LinWilliamCong2026CryptoValueFactorPricingandMar,
+  author = {Lin William Cong and G. Andrew Karolyi and Ke Tang and Weiyi Zhao},
+  title = {Crypto Value, Factor Pricing, and Market Segmentation},
+  journal = {Management Science},
+  year = {2026},
+  doi = {10.1287/mnsc.2024.05875},
+  url = {https://doi.org/10.1287/mnsc.2024.05875},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Policy_regulation_institutional_shock; Platform_data_privacy_market_design; Operations_marketing_decision_lever; 中文解说：在迄今为止最大的加密资产数据集中，我们发现了基于活跃地址与市值比的重要价值效应。相应的新型价值因子，连同适应我们样本的加密货币市场、规模和动量因子，形成一个四因子模型，比现有的基准更好地解释了横截面收益波动。我们表明，加密价值溢价可能是由补偿链上活动风险驱动的。我们还提供了第一份基于其经济功能的主要加密货币的全面分类。运用国际资产定价的方法论，我们记录了代币类别间的显著市场分割，具有非单调动态变化，并对加密投资策略和监管有影响。；Published online June 5, 2026}
+}
+
+@article{LiyingWang2026DecipheringGreeniumTheRoleofIn,
+  author = {Liying Wang and Juan (Julie) Wu},
+  title = {Deciphering Greenium: The Role of Investor Demand},
+  journal = {Management Science},
+  year = {2026},
+  doi = {10.1287/mnsc.2024.05106},
+  url = {https://doi.org/10.1287/mnsc.2024.05106},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Platform_data_privacy_market_design; Governance_finance_actor; Operations_marketing_decision_lever; 中文解说：使用安全级别簿记数据，我们考察了绿色债券发行（GBOs）相对于其传统同类产品的定价动态和需求。我们表明，绿ium来源于专注于ESG的投资者对GBOs几乎独家的需求。GBO通常收到更大的订单簿，这使得承销商能够比对于可比较的传统发行更大幅度地压缩发行利差。即使在相同的投资需求水平下，承销商对GBOs的利差收紧更多，表明专注于ESG的投资人表现出更低的价格敏感度。这些结果在我们使用他们在二级市场持有的类似债券来代理对ESG重点投资需求的一级市场需求时仍然稳健。进一步的分析排除了临时的价格压力或流动性偏好解释。我们的研究提供了直接证据来支持投资者偏好模型。；Published online May 27, 2026}
+}
+
+@article{FrederikSimon2026DeepParametricPortfolioPolicie,
+  author = {Frederik Simon and Sebastian Weibels and Tom Zimmermann},
+  title = {Deep Parametric Portfolio Policies},
+  journal = {Management Science},
+  year = {2026},
+  doi = {10.1287/mnsc.2025.00721},
+  url = {https://doi.org/10.1287/mnsc.2025.00721},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Policy_regulation_institutional_shock; Platform_data_privacy_market_design; Governance_finance_actor; Operations_marketing_decision_lever; 中文解说：我们使用深度神经网络来优化投资者效用，考虑任意复杂性的参数化投资组合策略。风险厌恶起到了一种经济的正则化机制的作用，更高的风险厌恶限制了模型的复杂性。实证上，深度参数化投资组合策略相比线性策略每月产生高43至102个基点的确切等价收益。着眼于预期收益之外，非线性投资组合政策更好地捕捉了投资者偏好与公司特征之间的复杂关系，但使用复杂模型的好处随着投资者偏好的不同而变化。结果适用于不同的效用函数，并且对交易成本和卖空限制具有稳健性。总体而言，经济正则化像统计正则化一样极大地限制了模型的复杂性，但它是内生地从投资者偏好中产生的。；Published online June 3, 2026}
+}
+
+@article{DanielZhuoyuLong2026DistributionallyRobustGroupTes,
+  author = {Daniel Zhuoyu Long and Jin Qi and Yu Sun and Aiqi Zhang},
+  title = {Distributionally Robust Group Testing with Correlation Information},
+  journal = {Management Science},
+  year = {2026},
+  doi = {10.1287/mnsc.2023.04308},
+  url = {https://doi.org/10.1287/mnsc.2023.04308},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Platform_data_privacy_market_design; Operations_marketing_decision_lever; 中文解说：本文为传染病大规模暴发期间的群体检测提出分布鲁棒优化改进，目标是在给定患病率和个体间皮尔逊相关系数时，最小化检测量和误分类的加权总和。文章研究单集群和多集群两类相关结构：单集群下，更高相关性有利于更大检测组，而更高流行率通常要求个体检测；多集群下，混合集群测试在低流行率和低相关时尤其有效。文章给出两类结构的多项式时间算法，并用真实 {COVID-19} 数据案例说明，相比独立性汇集方案最多每人节省 0.1 次测试，相比实际启发式方案最多每人节省 0.5 次测试。；Published online April 22, 2026}
+}
+
+@article{XiaoyiLyu2026DoCarbonEmissionsAffectStockRe,
+  author = {Xiaoyi Lyu and Chenyu Shan and Dragon Yongjun Tang},
+  title = {Do Carbon Emissions Affect Stock Returns? Causal Evidence from a Supreme Court Ruling},
+  journal = {Management Science},
+  year = {2026},
+  doi = {10.1287/mnsc.2024.06732},
+  url = {https://doi.org/10.1287/mnsc.2024.06732},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=Disclosure_reporting_information; Policy_regulation_institutional_shock; Governance_finance_actor; 中文解说：在美国最高法院 2022 年 West Virginia v. EPA 裁决限制 EPA 监管权后，高碳暴露企业相对低碳企业获得了更高的股价反应，说明气候转型风险会通过现金流和贴现率渠道影响估值；州级气候承诺和绿色机构投资者会削弱这一效应。；Published online April 3, 2026}
+}
+
+@article{BoCowgill2026DoesAICheapenTalkTheoryandEvid,
+  author = {Bo Cowgill and Pablo Hernández-Lagos and Nataliya Langburd Wright},
+  title = {Does AI Cheapen Talk? Theory and Evidence from Global Entrepreneurship and Hiring},
+  journal = {Management Science},
+  year = {2026},
+  doi = {10.1287/mnsc.2024.07027},
+  url = {https://doi.org/10.1287/mnsc.2024.07027},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Disclosure_reporting_information; Governance_finance_actor; 中文解说：基于求职申请或创业演讲等信号筛选人力资本对组织至关重要。信号往往是具有信息量的，因为它们需要不同的知识和努力来产生。生成式人工智能（GAI）通过降低产生令人印象深刻的信号的成本而使筛选复杂化。我们建立了一个模型来描述GAI的信息效应，表明申请者获得GAI的途径可以增加——也可以减少——评估者的筛选错误。该结果取决于GAI如何影响专家信号与非专家信号相比。利用招聘和初创企业投资的实验，我们估计发送者对GAI（ChatGPT）的访问降低了雇主和初创投资者筛选的准确性4％－9％。与我们的模型一致，在某些情况下，发送者来自非英语国家时，他们对GAI的访问也提高了筛选准确性。这些结果表明GAI可以深刻地塑造筛查准确性。；Published online April 27, 2026.}
+}
+
+@article{LeeBranstetter2026DoesOffshoringProductionReduce,
+  author = {Lee Branstetter and Jong-Rong Chen and Britta Glennon and Nikolas Zolas},
+  title = {Does Offshoring Production Reduce Innovation? Firm-Level Evidence from Taiwan},
+  journal = {Management Science},
+  year = {2026},
+  doi = {10.1287/mnsc.2024.04944},
+  url = {https://doi.org/10.1287/mnsc.2024.04944},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Policy_regulation_institutional_shock; 中文解说：台湾企业在政策冲击后更容易把生产外包到中国，总体创新随之下降，并在受冲击产品相关技术上从产品创新转向工艺创新；但未直接受冲击的品类上出现了研发重配和产品创新增加。；Published online March 31, 2026}
+}
+
+@article{FabriciusSomogyi2026DollarDominanceinFXTrading,
+  author = {Fabricius Somogyi},
+  title = {Dollar Dominance in FX Trading},
+  journal = {Management Science},
+  year = {2026},
+  doi = {10.1287/mnsc.2024.07656},
+  url = {https://doi.org/10.1287/mnsc.2024.07656},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; 中文解说：美元在外汇交易中的主导地位部分源于其作为中介货币来规避价格冲击；作者识别出约 13% 的美元对交易量来自两种非美元货币间的间接交换，并提出了与之对应的三个模型条件。；Published online April 7, 2026}
+}
+
+@article{NikhilGarg2026DroppingStandardizedTestingfor,
+  author = {Nikhil Garg and Hannah Li and Faidra Monachou},
+  title = {Dropping Standardized Testing for Admissions Trades Off Information and Access},
+  journal = {Management Science},
+  year = {2026},
+  doi = {10.1287/mnsc.2023.02573},
+  url = {https://doi.org/10.1287/mnsc.2023.02573},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Disclosure_reporting_information; Policy_regulation_institutional_shock; 中文解说：我们研究了信息和访问在受容量限制的选择问题中（带有公平关切）的作用。我们建立了一个统计歧视框架，在该框架中，每个申请人具有多个特征并且可能是策略性的。该模型形式化了特征的信息作用（潜在积极的）与其排他性性质（消极的）之间的权衡，当不同社会群体成员对该特征的访问不平等时。我们的框架在关于入学中取消标准化考试的政策辩论中找到了自然的应用。我们的主要结论是，决定放弃一个功能（such as test scores）不能在没有其他功能提供的信息联合上下文以及该要求如何影响申请者构成的情况下做出。删除一个特征可能会加剧不平等，因为这会减少可用于每个申请人的信息量，尤其是那些来自非传统背景的人。然而，在存在进入障碍的情况下，信息环境与进入障碍对申请者数量的影响之间变得非常复杂。此外，我们考虑一种扩展情况，其中有两个学校并且测试是有成本的，在这种情况下，学生战略性地决定是否参加测试。我们的理论结果表明学生的考试行为可以是非单调的。我们刻画了两校政策均衡，并表明每所学校决定取消考试的最优决策关键取决于另一所学校的考试政策。最后，通过校准的模拟，我们展示了实际存在的实例，在这些实例中，决定消除标准化测试会改善或恶化所有指标。；Published online June 2, 2026}
+}
+
+@article{XueDongHe2026DynamicPortfolioSelectionandAs,
+  author = {Xue Dong He and Yu Sun},
+  title = {Dynamic Portfolio Selection and Asset Pricing Under {Neo-Additive} Probability Weighting},
+  journal = {Management Science},
+  year = {2026},
+  doi = {10.1287/mnsc.2023.03551},
+  url = {https://doi.org/10.1287/mnsc.2023.03551},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=Disclosure_reporting_information; Platform_data_privacy_market_design; Operations_marketing_decision_lever; 中文解说：我们研究了一个动态投资组合选择问题，在这个问题中，一个代理通过交易股票和无风险资产，旨在最大化其在投资期限结束时财富的秩依赖效用。由于时间不一致性，我们考虑了三种类型的代理人，即承诺型、精明型和天真型代理人，他们之间在是否意识到时间不一致性和是否有自制力方面有所不同。假设一个新加性概率权重函数，我们解决了这些代理人的策略。我们发现预先承诺的代理采取了亏损退出策略，导致最终财富呈正偏态分布，并且精明的代理比预先承诺的和天真无邪的代理更不愿意参与股票市场。我们也研究了均衡资产定价问题，并发现当存在一个承诺型代表性主体时，股票收益表现出反转效应，初始股价低于天真型代表性主体或精明型代表性主体的情况。；Published online June 4, 2026}
+}
+
+@article{ShanHuang2026EstimatingEffectsofLongTermTre,
+  author = {Shan Huang and Chen Wang and Yuan Yuan and Jinglong Zhao and Brocco (Jingjing) Zhang},
+  title = {Estimating Effects of Long-Term Treatments},
+  journal = {Management Science},
+  year = {2026},
+  doi = {10.1287/mnsc.2023.02575},
+  url = {https://doi.org/10.1287/mnsc.2023.02575},
+  note = {T15 digest priority=P1_direct_AI_or_disclosure; categories=AI_real_adoption_or_use; Platform_data_privacy_market_design; 中文解说：通过A/B测试估计长期治疗效果具有挑战，因为产品功能更新、界面设计和推荐算法等处理通常会在上线后长期存在，而实践中往往只能依赖短期实验结果。作者提出纵向替代框架，将长期影响分解为基于用户属性、短期指标和处理分配的函数，并给出识别假设、估计策略、推断技术和验证方法。来自两个真实实验、每个实验超过一百万微信用户的数据表明，该方法优于现有解决方案。；Published online April 9, 2026}
+}
+

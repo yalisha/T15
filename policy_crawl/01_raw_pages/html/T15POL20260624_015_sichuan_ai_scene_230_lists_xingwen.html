@@ -1,0 +1,1234 @@
+<!DOCTYPE html>
+<head>
+	<title>兴文县人民政府</title>
+	<meta content="text/html; charset=utf-8" http-equiv="Content-Type">
+	<meta name="Baiduspider" content="noarchive" />
+	<meta name="ROBOTS" content="noarchive">
+	<!--站点类-->
+<meta name="SiteName" content="兴文县人民政府">
+<meta name="SiteDomain" content="www.scxw.gov.cn/">
+<meta name="SiteIDCode" content=" 5115280034">
+
+
+<!--栏目类-->
+<meta name="ColumnName" content="投资动态">
+<meta name="ColumnDescription" content="公开投资动态信息">
+<meta name="ColumnKeywords" content="投资动态">
+<meta name="ColumnType" content="工作动态">
+	<!--文章类-->
+<meta name="ArticleTitle" content="入川 · 项目 | 让人工智能更“能”，四川发布230项清单">
+<meta name="PubDate" content="2026-03-31 16:14">
+<meta name="ContentSource" content="投资四川">
+<meta name="Keywords" content="场景;需求清单;应用场景;机器人;内江市;服务平台;智能眼镜;产业应用;乐山市;人工智能">
+<meta name="Author" content="">
+<meta name="Description" content="">
+<meta name="Image" content="">
+<meta name="Url" content="https://www.scxw.gov.cn/tzcj/tzdt/202603/t20260331_2216866.html">
+	<link rel="stylesheet" type="text/css" href="/images/style.css">
+<script type="text/javascript" src="/images/jquery-1.10.2.min.js"></script>
+<script type="text/javascript" src="/images/common.js"></script>
+
+<style type="text/css">
+	.news_conent_two_title {
+		clear: both;
+		TEXT-ALIGN: center;
+		PADDING-BOTTOM: 10px;
+		LINE-HEIGHT: 40px;
+		WIDTH: 100%;
+		FONT-SIZE: 30px;
+		FONT-WEIGHT: bold
+	}
+
+	.news_conent_two_js {
+		BORDER-BOTTOM: #b80000 6px solid;
+		TEXT-ALIGN: center;
+		LINE-HEIGHT: 28px;
+		HEIGHT: 28px;
+		COLOR: #555555;
+		FONT-SIZE: 12px
+	}
+
+	.news_conent_two_text {
+		PADDING-BOTTOM: 25px;
+		LINE-HEIGHT: 200%;
+		FONT-SIZE: 14px;
+		OVERFLOW: hidden;
+		PADDING-TOP: 25px
+	}
+
+	a:link {
+		text-decoration: none;
+	}
+
+	a:visited {
+		text-decoration: none;
+	}
+
+	a:hover {
+		color: red;
+		text-decoration: none;
+	}
+
+	a:active {
+		text-decoration: none;
+	}
+
+
+	/* 分享 */
+	.bdsharebuttonbox222 {
+		float: right;
+	}
+
+	.share-icon {
+		background-image: url(https://www.yibin.gov.cn/images/fx.png);
+		width: 24px;
+		height: 24px;
+		display: block;
+		float: left;
+		background-position: center;
+		background-repeat: no-repeat;
+	}
+
+	.share-box {
+		float: left;
+		margin-left: 10px;
+	}
+
+	.share-box a.gwds_weixin {
+		background-image: url(https://www.yibin.gov.cn/images/wx2020.png);
+		float: left;
+		width: 24px;
+		height: 24px;
+		background-repeat: no-repeat;
+		text-decoration: none;
+		cursor: pointer;
+	}
+
+	.share-box a.gwds_tsina {
+		background-image: url(https://www.yibin.gov.cn/images/wb.png);
+		float: left;
+		width: 24px;
+		height: 24px;
+		background-repeat: no-repeat;
+		margin-left: 10px;
+		text-decoration: none;
+		cursor: pointer;
+	}
+</style>
+
+<script>
+	// 分享事件
+	function shareEvent(){
+		var share = $('#share');
+		// var shareBox = $('#share-box', share);
+		var share_more = $('.gwds_more', share);
+		var sharePopup = $('#share-popup');
+		var close = $('b', sharePopup);
+		var title = encodeURIComponent(document.title);
+		var url = encodeURIComponent(window.location.href); //正式分享地址代码
+		var shareA = $('.share-btn');
+		var list = {
+			'gwds_weixin': 'http://www.yibin.gov.cn/qt_297/fenxiang/ewm.html?url=' + url, //改成二维码页面最终地址
+			'gwds_tsina': 'http://service.weibo.com/share/share.php?url=' + url + "&title=" + title
+		}
+		var UnityFunction = {
+			init: function() {
+				this.more();
+				this.bindShare();
+			},
+			more: function() {
+				var _this = this;
+				share_more.on('mouseenter', function() {
+					sharePopup.show();
+					_this.setPosition();
+				}).on('mouseleave', function() {
+					outTimer = setTimeout(function() {
+						sharePopup.hide();
+					}, 200);
+				});
+				sharePopup.on('mouseenter', function() {
+					clearTimeout(outTimer)
+					sharePopup.show();
+				}).on('mouseleave', function() {
+					sharePopup.hide();
+				});
+				close.on('click', function() {
+					sharePopup.hide();
+				})
+			},
+			setPosition: function() {
+				var position = share.offset();
+				var winWidth = $(window).width();
+				var winHeight = $(window).height();
+		
+				var left = winWidth - position.left < 350 ? 'left' : 'right';
+				var top = winHeight - position.top < 150 ? 'top' : 'bottom';
+				sharePopup.css({
+					left: (position.left + 141) + 'px',
+					top: (position.top + 28) + 'px'
+				})
+				sharePopup.removeClass().addClass(left + ' share-popup ' + top);
+		
+			},
+			bindShare: function() {
+				shareA.on('click', function() {
+					var key = $(this).data('w');
+					window.open(list[key]);
+					return false
+				})
+			}
+		
+		}
+		UnityFunction.init()
+	}
+	
+	// 字体
+	function doZoom(size) {
+		document.getElementById('news_conent_two_text').style.fontSize = size + 'px';
+	}
+
+$(function() {
+		
+		// 分享
+		shareEvent()
+})
+	
+</script>
+</head>
+
+<body>
+	<!--检索-->
+<script src="/images/jquery.cookie.js" type="text/javascript" charset="utf-8"></script>
+	<script>
+		function SubsiteSearch() {
+			var SearchKey = $("#textfield").val();
+			SearchKey = $.trim(SearchKey);
+			var reg = /[`~!@#$%^&*_+<>{}\/'[\]]/im;
+			if (reg.test(SearchKey)) {
+				layer.msg('您输入的信息包含非法字符!');
+				return false;
+			}
+			if (SearchKey == "" || SearchKey == null) {
+				layer.msg("请输入检索条件!");
+				return false;
+			} else {
+				SearchKey = SearchKey.replace("-", "\-");
+				SearchKey = SearchKey.replace("(", "\(");
+				SearchKey = SearchKey.replace(")", "\)");
+			}
+			SearchKey = encodeURIComponent(SearchKey);
+			// window.open("/site/xwxrmzf/search.html?searchWord=" + SearchKey + "&siteId=209&orderBy=time&timeOrder=desc");
+			window.open("http://www.scxw.gov.cn/irs-c-web/search.html?tenantId=6767&searchWord="+SearchKey+"&code=18808a48fad");
+		}
+	</script>
+	<style type="text/css">
+		top {
+			margin-left: 0px;
+			font-size: 14px;
+			color: #ff0000;
+			margin-top: 0px;
+			margin-right: 0px;
+			margin-bottom: 0px;
+		}
+
+		.qw_jiansuo {
+			margin: 0px;
+			padding: 0px;
+			height: 23px;
+			width: auto;
+			font-size: 12px;
+		}
+
+		.qw_jiansuo .inputbox {
+			BACKGROUND-IMAGE: url("/images/ss_pic.gif");
+			BORDER-BOTTOM: #ccc 1px solid;
+			BORDER-LEFT: #ccc 1px solid;
+			PADDING-LEFT: 22px;
+			BACKGROUND-REPEAT: no-repeat;
+			BACKGROUND-POSITION: 1px 1px;
+			FLOAT: left;
+			HEIGHT: 19px;
+			BORDER-TOP: #ccc 1px solid;
+			BORDER-RIGHT: #ccc 1px solid;
+width: auto !important;
+		}
+
+		.qw_jiansuo .btn {
+			BORDER-BOTTOM: 0px;
+			BORDER-LEFT: 0px;
+			PADDING-LEFT: 8px;
+			WIDTH: 53px;
+			BACKGROUND-REPEAT: no-repeat;
+			HEIGHT: 22px;
+			MARGIN-LEFT: 8px;
+			VERTICAL-ALIGN: middle;
+			BORDER-TOP: 0px;
+			BORDER-RIGHT: 0px;
+			background-image: url("/images/btn_search.gif");
+			background-repeat: no-repeat;
+		}
+
+		.qw_jiansuo .btn1 {
+			color: red;
+			border: 1px solid #CCCCCC;
+			WIDTH: 60px;
+			background-color: #ffffff;
+			HEIGHT: 22px;
+			VERTICAL-ALIGN: middle;
+			BORDER-TOP: 0px;
+			BORDER-RIGHT: 0px;
+		}
+
+		.timestyle {
+			width: 80px !important;
+		}
+	</style>
+	<!-- -------------------公共头部--------------------------------- -->
+	<div class="top1 playone">
+
+		<div class="right" class="bottom" class="con">
+			<a class="ico" title="无障碍系统" href="" id="toolbarSwitch"><img src="/images/top_ico2.png" /></a>
+			<a class="txt" href="javascript:;" onclick="SetHome(this,window.location)">设为首页</a>
+			<span>|</span>
+			<a class="txt" href="javascript:;" onclick="AddFavorite(document.title,window.location)">加入收藏</a>
+			<a class="txt">网站支持IPV6</a>
+			<div style="display: inline-block;" id="topdlxx">
+                                 <a href="" target="_self" class="txt" id="userControl">统一用户登录</a>
+                        </div>
+		</div>
+
+		<label>
+			<script type="text/javascript">
+				var NowTime = new Date();
+				var Year = NowTime.getFullYear();
+				var Month = NowTime.getMonth() + 1;
+				var TDate = NowTime.getDate();
+				var TDay = NowTime.getDay();
+
+				function initArray() {
+					this.length = initArray.arguments.length
+					for (var i = 0; i < this.length; i++) this[i + 1] = initArray.arguments[i]
+				}
+				var d = new initArray("星期日", "星期一", "星期二", "星期三", "星期四", "星期五", "星期六");
+				document.write('<span>' + Year + "年" + Month + "月" + TDate + "日" + " " + d[NowTime.getDay() + 1] + '</span>');
+
+				function SetHome(obj, url) {
+					try {
+						obj.style.behavior = 'url(#default#homepage)';
+						obj.setHomePage(url);
+					} catch (e) {
+						if (window.netscape) {
+							try {
+								netscape.security.PrivilegeManager.enablePrivilege("UniversalXPConnect");
+							} catch (e) {
+								alert(
+									"抱歉，此操作被浏览器拒绝！\n\n请在浏览器地址栏输入“about:config”并回车然后将[signed.applets.codebase_principal_support]设置为'true'"
+								);
+							}
+						} else {
+							alert("抱歉，您所使用的浏览器无法完成此操作。\n\n您需要手动将【" + url + "】设置为首页。");
+						}
+					}
+				}
+
+				function AddFavorite(title, url) {
+					try {
+						window.external.addFavorite(url, title);
+					} catch (e) {
+						try {
+							window.sidebar.addPanel(title, url, "");
+						} catch (e) {
+							alert("抱歉，您所使用的浏览器无法完成此操作。\n\n加入收藏失败，请进入新网站后使用Ctrl+D进行添加");
+						}
+					}
+				}
+			</script>
+		</label>
+<script type="text/javascript">
+    (function(window,localStorage,undefined){
+        var LS = {
+            set : function(key, value){
+                //在iPhone/iPad上有时设置setItem()时会出现诡异的QUOTA_EXCEEDED_ERR错误
+                //这时一般在setItem之前，先removeItem()就ok了
+                if( this.get(key) !== null )
+                    this.remove(key);
+                localStorage.setItem(key, value);
+            },
+            //查询不存在的key时，有的浏览器返回undefined，这里统一返回null
+            get : function(key){
+                var v = localStorage.getItem(key);
+                return v === undefined ? null : v;
+            },
+            remove : function(key){ localStorage.removeItem(key); },
+            clear : function(){ localStorage.clear(); },
+            each : function(fn){
+                var n = localStorage.length, i = 0, fn = fn || function(){}, key;
+                for(; i<n; i++){
+                    key = localStorage.key(i);
+                    if( fn.call(this, key, this.get(key)) === false )
+                        break;
+                                //如果内容被删除，则总长度和索引都同步减少
+                    if( localStorage.length < n ){
+                        n --;
+                        i --;
+                    }
+                }
+            }
+        },
+        j = window.jQuery, c = window.Core;
+                //扩展到相应的对象上
+        window.LS = window.LS || LS;
+                //扩展到其他主要对象上
+        if(j) j.LS = j.LS || LS;
+        if(c) c.LS = c.LS || LS;
+    })(window,window.localStorage);
+
+    //获取地址栏中的key和value
+    function GetRequestUrl() {
+        var url = window.location.search;
+        var theRequest = new Object();   
+        if (url.indexOf("?") != -1) {   
+            var str = url.substr(1);   
+            strs = str.split("&");   
+            for(var i = 0; i < strs.length; i ++) {   
+                theRequest[strs[i].split("=")[0]]=unescape(strs[i].split("=")[1]);   
+            }   
+        } 
+        return theRequest;   
+    }
+    //GetRequestUrl变量名不要修改，其他地方有依赖使用
+    var GetRequestUrl = new GetRequestUrl();
+    var codeFormUrl = GetRequestUrl.token;//地址栏code
+    var code = localStorage.getItem("SSOSign");//从localStorage中获取code
+
+    if(codeFormUrl){
+        if(code == null){
+            code = codeFormUrl;
+        }else{
+            if(code.indexOf(codeFormUrl) > -1){
+                code = code;
+            }else{
+                code = codeFormUrl;
+            }
+        }
+    }
+    userlogin();
+    function userlogin(){
+        $.ajax({
+            type: "get",
+            dataType: "json",
+            url: "/fsp-yibin-v2024/fsp/login/getUserInfo?token="  + code,
+            contentType:"application/json",
+            // beforeSend: function (XMLHttpRequest) {
+            // XMLHttpRequest.setRequestHeader("SAMLResponse", SSOSign);
+            // },
+            success: function (result) {
+                if(result.code==200){
+                    //localStorage.SSOSign=code;
+                    localStorage.setItem('SSOSign', code);
+                    localStorage.setItem('loginOut', result.summary_info.SSOSign);
+                    var authlevel = result.datas.authlevel;
+                    if(result.datas.type == "user" || result.datas.type == "manager"){
+                        $("#topdlxx").html('<a href="javascript:;" class="txt" onclick="logout()">退出</a>');
+                    }else{
+                        $("#topdlxx").html(result.datas.username);
+                    }
+                }else{
+                    $("#userControl").attr("href","https://open.sczwfw.gov.cn/open-platform-oauth/oauth/authorize?client_id=0003&scope=user_info&code=1&response_type=code&redirect_uri=https://open.sczwfw.gov.cn/open-platform-exchange/exchange/getResource?resourceCode=ZYZC2019112500000198%26applyCode=YYSQ2020041500000850%26sysCode=0003%26response_type=code%26client_id=00PA%26scope=oauth_info%26redirect_uri=http://www.yibin.gov.cn/fsp-yibin-v2024/fsp/login/userInfo?target="+window.location.href);
+                }
+            },
+            error : function(result) {
+            }
+        });
+    }
+    function logout(){
+        var loginOutId = localStorage.getItem("loginOut");//获取退出id
+        document.cookie = "SSOSign="+loginOutId+";path=/;";
+        $.ajax({
+            type: "get",//方法类型
+            dataType: "json",//预期服务器返回的数据类型
+            url: "/fsp-yibin-v2024/fsp/login/loginOut",//url
+            contentType:"application/json",
+            beforeSend: function (XMLHttpRequest) {
+                XMLHttpRequest.setRequestHeader("SSOSign", loginOutId);
+                XMLHttpRequest.setRequestHeader("target", encodeURIComponent(window.location.href));
+                XMLHttpRequest.setRequestHeader("token", code);
+            },
+            success: function (result) {
+                if(result.code==200){
+                    $("#topdlxx").html('<a href="javascript:;" target="_self" class="txt" id="userControl" onclick="userlogin()">统一用户登录</a>');
+                    localStorage.removeItem("SSOSign");
+                    localStorage.removeItem("loginOut");
+                    window.location.href=result.summary_info.loginOutUrl;
+                    //alert(result.msg);
+                }
+            },
+            error : function(result) {
+                alert("退出失败，请稍后再试");
+            }
+        });
+    }
+</script>
+		<iframe height="36"
+			src="https://tianqi.2345.com/plugin/widget/index.htm?s=3&z=3&t=1&v=0&d=3&bd=0&k=&f=&q=1&e=1&a=0&c=60927&w=180&h=38&align=left"
+			tppabs="https://tianqi.2345.com/plugin/widget/index.htm?s=3&amp;z=3&amp;t=1&amp;v=0&amp;d=3&amp;bd=0&amp;k=&amp;f=&amp;q=1&amp;e=1&amp;a=0&amp;c=60927&amp;w=180&amp;h=38&amp;align=left"
+			frameborder="0" width="180" allowtransparency="" scrolling="no"></iframe>
+	</div>
+<!--  -->
+<img class="logo playone" alt="兴文县人民政府" src="/images/logo.png" />
+
+	<!------------导航------------- -->
+
+	<ul id="nav" class="nav playtwo">
+		<li id="menu0">
+			<a href="/">首页</a>
+		</li>
+		<li id="menu1">
+			<a href="https://www.scxw.gov.cn/zjxw/">走进兴文</a>
+		</li>
+		<li id="menu2">
+			<a href="https://www.scxw.gov.cn/jgzn/">机构职能</a>
+		</li>
+		<li id="menu3">
+			<a href="https://www.scxw.gov.cn/zwgk/">信息发布</a>
+		</li>
+		<li id="menu4">
+			<a href="https://www.scxw.gov.cn/bsfw/" target="_blank">办事服务</a>
+		</li>
+		<li id="menu5">
+			<a href="https://www.scxw.gov.cn/zmhd/">政民互动</a>
+		</li>
+		<li id="menu6">
+			<a href="https://www.scxw.gov.cn/tzcj/">投资促进</a>
+		</li>
+		<li id="menu7">
+			<a href="https://www.scxw.gov.cn/whly/">文化旅游</a>
+		</li>
+
+		</li>
+	</ul>
+	<!------------导航end-------------- -->
+	<style type="text/css">
+		.nav li a {
+			display: block;
+			text-align: center;
+			height: 38px;
+			line-height: 38px;
+			color: #fff;
+			text-decoration: none;
+		}
+
+		.cur {
+			background: #F99F00;
+		}
+
+		/* 适老化 */
+		.msg .search {
+			width: auto;
+			max-width: 358px;
+		}
+
+		.search .oldbtn-box {
+			float: right;
+			margin-left: 8px;
+		}
+
+		.search .oldbtn-box .old-btn {
+			background: #ff9600;
+			font-size: 12px;
+			font-weight: bold;
+			padding: 0 10px;
+			height: 22px;
+			border-radius: 10px;
+			max-width: 165px;
+			color: #fff;
+			border: none;
+			cursor: pointer;
+			width: auto;
+			line-height: 22px;
+
+		}
+
+		.gdBox {
+			LINE-HEIGHT: 23px;
+			WIDTH: 572px;
+			HEIGHT: 23px;
+		}
+	</style>
+	<!--script type="text/javascript">
+	    var urlstr = location.href;
+	    var urlstatus=false;  
+	    $("#nav a").each(function () {  
+	        if ((urlstr + '/').indexOf($(this).attr('href')) > -1&&$(this).attr('href')!='') {  
+	          $(this).addClass('cur'); urlstatus = true;  
+	        } else {  
+	          $(this).removeClass('cur');  
+	        }  
+	      });
+	
+	
+	</script-->
+
+	<div class="msg playthree">
+		<!----------------搜索-------------------->
+		<div class="search">
+			<div class="qw_jiansuo">
+				<!--form method="get" action="/index-search.html"-->
+				<input id="textfield" name="keyword" class="inputbox" placeholder="请输入搜索内容" />
+				<input class="btn" onclick="SubsiteSearch();" value="" type="submit" />
+				<!--input class="btn1" onclick="SubsiteSearch();" value="高级搜索" type="button" /-->
+				<!--/form-->
+
+				<!-- 长者按钮 -->
+				<div class="oldbtn-box">
+					<button class="old-btn to-old" style="display: inline-block;">长者模式</button>
+					<button class="old-btn out-old" style="display: none;">退出长者模式</button>
+				</div>
+			</div>
+
+			<!----------------搜索end-------------------->
+
+		</div>
+		<label class="sy_gdzx">滚动资讯</label>
+		<div class="txt gdBox">
+			<marquee scrollamount="3" direction="left" style="width:100%" onmouseover='this.stop()'
+				onmouseout='this.start()'>
+				
+					<a class="leftmarqueetitle" title="@国务院 我来说"
+						href="https://liuyan.www.gov.cn/2025wwzfgzbgtjy/bmdf.html?q=sc" target="_blank">
+						@国务院 我来说
+					</a><span class="leftmarqueetime" align="right" valign="middle" nowrap width="4%">
+						2024-12-20
+					</span>&nbsp;&nbsp;&nbsp;&nbsp;
+				
+					<a class="leftmarqueetitle" title="重要政策举措及实施效果"
+						href="https://www.gov.cn/zhengce/zczhjd/" target="_blank">
+						重要政策举措及实施效果
+					</a><span class="leftmarqueetime" align="right" valign="middle" nowrap width="4%">
+						2024-10-28
+					</span>&nbsp;&nbsp;&nbsp;&nbsp;
+				
+					<a class="leftmarqueetitle" title="周明军开展走访服务企业工作"
+						href="https://www.scxw.gov.cn/zwgk/gzdt/xwzx/202606/t20260623_2236925.html" target="_blank">
+						周明军开展走访服务企...
+					</a><span class="leftmarqueetime" align="right" valign="middle" nowrap width="4%">
+						2026-06-23
+					</span>&nbsp;&nbsp;&nbsp;&nbsp;
+				
+					<a class="leftmarqueetitle" title="兴文县2026年中小企业数字化转型试点工作推进会召开"
+						href="https://www.scxw.gov.cn/zwgk/gzdt/xwzx/202606/t20260623_2236922.html" target="_blank">
+						兴文县2026年中小企业...
+					</a><span class="leftmarqueetime" align="right" valign="middle" nowrap width="4%">
+						2026-06-23
+					</span>&nbsp;&nbsp;&nbsp;&nbsp;
+				
+			</marquee>
+		</div>
+
+	</div>
+	<script type="text/javascript">
+		setNavBg();
+	</script>
+
+	<div class="clear"></div>
+	<!--------------------------公共头部---------------------------------->
+
+	<style type="text/css">
+		.leftmarqueespan {
+			FONT-SIZE: 9pt;
+			LINE-HEIGHT: 150%;
+			padding-left: 20px;
+		}
+
+		.leftmarqueeclass {
+			LINE-HEIGHT: 150%;
+			COLOR: #cf1e06;
+			FONT-SIZE: 9pt;
+			TEXT-DECORATION: none;
+		}
+
+		a.leftmarqueetitle {
+			FONT-SIZE: 9pt;
+			LINE-HEIGHT: 150%;
+			TEXT-DECORATION: none;
+			color: #222222;
+		}
+
+		a.leftmarqueetitle:link {
+			color: #222222;
+		}
+
+		a.leftmarqueetitle:hover {
+			color: #cc0000;
+		}
+
+		.leftmarqueeclick {
+			LINE-HEIGHT: 150%;
+			COLOR: #cf1e06;
+			FONT-SIZE: 9pt;
+			TEXT-DECORATION: none;
+		}
+
+		.leftmarqueetime {
+			FONT-SIZE: 9pt;
+			COLOR: #222222;
+			LINE-HEIGHT: 150%;
+		}
+
+		.leftlinheight {
+			margin-left: 25px;
+			float: left;
+			line-height: 26px;
+			font-size: 12px;
+		}
+
+		.in {
+			height: auto;
+			width: 100%;
+		}
+
+		.wen_b {
+			text-align: center;
+			width: 100%;
+			TEXT-ALIGN: center;
+			LINE-HEIGHT: 45px;
+			WIDTH: 100%;
+			FONT-FAMILY: '微软雅黑';
+			HEIGHT: 45px;
+			FONT-SIZE: 28px;
+			FONT-WEIGHT: bold;
+			#b80000;
+		}
+
+		.wen_b a {
+			color: #b80000;
+			margin-top: 10px;
+			TEXT-ALIGN: center;
+			LINE-HEIGHT: 45px;
+			WIDTH: 100%;
+			FONT-FAMILY: '微软雅黑';
+			HEIGHT: 45px;
+			FONT-SIZE: 28px;
+			FONT-WEIGHT: bold;
+			TEXT-DECORATION: none;
+		}
+
+		.wen_n {
+			font-family: '新宋体';
+			font-size: 12px;
+			line-height: 24px;
+			text-align: left;
+			;
+		}
+
+		.wen_n a {
+			color: #b80000;
+			FONT-SIZE: 9pt;
+			TEXT-DECORATION: none;
+			LINE-HEIGHT: 150%;
+			TEXT-DECORATION: none;
+			TEXT-DECORATION: none;
+		}
+
+		.wen_b a:hover {
+			color: #f66f00
+		}
+
+		.wen_n a:hover {
+			color: #f66f00
+		}
+
+		.intwo {
+			height: 28px;
+			width: 100%;
+		}
+
+		.intwo a {
+			color: #b80000;
+			TEXT-ALIGN: center;
+			LINE-HEIGHT: 24px;
+			MARGIN: 0px 10px;
+			HEIGHT: 24px;
+			FONT-SIZE: 13px;
+			TEXT-DECORATION: none;
+		}
+
+		.intwo a:hover {
+			color: #FF0000
+		}
+
+		.clickstyle {
+			LINE-HEIGHT: 150%;
+			COLOR: #cf1e06;
+			FONT-SIZE: 9pt;
+			TEXT-DECORATION: none;
+			margin-left: 6px;
+		}
+
+		.leaderfont {
+			WIDTH: 0px;
+			DISPLAY: none
+		}
+
+		.titlestyle {
+			WIDTH: 0px;
+			DISPLAY: none
+		}
+
+		.columnstyle {
+			LINE-HEIGHT: 150%;
+			COLOR: #cf1e06;
+			FONT-SIZE: 9pt;
+			TEXT-DECORATION: none;
+		}
+
+		.timestyle {
+			WIDTH: 0px;
+		}
+
+		.winstyle {
+			text-align: left;
+		}
+
+		A.xtitle {
+			BORDER-BOTTOM: #efeeee 1px solid;
+			LINE-HEIGHT: 30px;
+			PADDING-LEFT: 10px;
+			WIDTH: auto;
+			DISPLAY: inline-block;
+			BACKGROUND: url("/images/plist_ico2.png") no-repeat left 50%;
+			FONT-SIZE: 13px;
+			TEXT-DECORATION: none;
+			color: #555555;
+		}
+
+		A.xtitle:link {
+			color: #555555;
+		}
+
+		A.xtitle:hover {
+			color: #ff0000;
+		}
+
+		.butong_net_right {
+			WIDTH: 972px;
+			FLOAT: left;
+			FONT-SIZE: 9pt;
+			OVERFLOW: hidden
+		}
+
+		.butong_net_right img {
+			border: 0px;
+		}
+
+		.titlecss {
+			FONT-SIZE: 9pt;
+			LINE-HEIGHT: 150%;
+			TEXT-DECORATION: none
+		}
+
+		.jianju {
+			padding-left: 6px;
+		}
+
+		.search {
+			WIDTH: 100%;
+			FONT-SIZE: 12px;
+			PADDING-TOP: 3px
+		}
+
+		.pd {
+			PADDING-TOP: 5px
+		}
+
+		.mg {
+			margin-left: 5px;
+		}
+
+		.fl {
+			float: left;
+		}
+
+		.querytext {
+			WIDTH: 140px;
+			PADDING-TOP: 2px
+		}
+
+		.querybtn {
+			WIDTH: 70px;
+			PADDING-TOP: 3px
+		}
+
+		.ldxxtable {
+			font-size: 12px;
+			width: 100%;
+			height: 23px;
+		}
+
+		.ldxxtable {
+			BACKGROUND-COLOR: #ededed;
+			WIDTH: 324px;
+			HEIGHT: 24px;
+			FONT-SIZE: 12px
+		}
+
+		.ldxxlist {
+			font-size: 12px;
+			width: 320px;
+			margin-top: 3px;
+		}
+
+		.ldxxlist a {
+			text-decoration: none;
+			COLOR: #222222;
+			FONT-SIZE: 9pt;
+			PADDING-TOP: 3px
+		}
+
+		.ldxxlist td {
+			border-bottom: 1px dotted #b6b6b6;
+			height: 24px;
+		}
+
+		.ms {
+			background-color: #E0F1FF;
+		}
+
+		.mo {
+			background-color: #ffffff;
+		}
+
+		.in {
+			PADDING-BOTTOM: 0px;
+			LINE-HEIGHT: 28px;
+			MARGIN: 0px;
+			PADDING-LEFT: 0px;
+			WIDTH: 960px;
+			PADDING-RIGHT: 0px;
+			FONT-SIZE: 13px;
+			PADDING-TOP: 0px;
+		}
+
+		.line {
+			background-image: url;
+			PADDING-LEFT: 10px;
+			WIDTH: 173px;
+			BACKGROUND-POSITION: 5px 50%;
+			FLOAT: left;
+		}
+
+		.qian {
+			;
+			float: left;
+		}
+
+		.line a {
+			color: #555555;
+			text-decoration: none;
+		}
+
+		.line a:hover {
+			color: #ff0000;
+		}
+
+		.btclass {
+			BORDER-BOTTOM: medium none;
+			BORDER-LEFT: medium none;
+			MARGIN-TOP: 10px;
+			WIDTH: 60px;
+			DISPLAY: inline-block;
+			BACKGROUND: #b80000;
+			HEIGHT: 30px;
+			COLOR: #ffffff;
+			FONT-SIZE: 14px;
+			BORDER-TOP: medium none;
+			FONT-WEIGHT: bold;
+			BORDER-RIGHT: medium none;
+			PADDING-TOP: 2px;
+		}
+
+		ul li {
+			list-style: none;
+		}
+
+		.news_img ul {
+			position: absolute;
+			height: 326px;
+			overflow: hidden;
+		}
+
+		.news_img ul li {
+			position: relative;
+			width: 557px;
+			height: 326px;
+			float: left;
+			background: black;
+		}
+
+		#nav-btn {
+			position: absolute;
+			right: 10px;
+			bottom: 30px;
+		}
+
+		#nav-btn>div {
+			width: 12px;
+			height: 12px;
+			border-radius: 6px;
+			background: beige;
+			float: left;
+			margin-left: 6px;
+			cursor: pointer;
+
+		}
+
+		#nav-btn>div:hover {
+			background: yellow;
+		}
+
+		#nav-btn>.active {
+			background: red !important;
+		}
+
+		ul li a img {
+			width: 100%;
+			height: 326px;
+		}
+
+		.nav-title {
+			display: inline-block;
+			position: absolute;
+			left: 0;
+			bottom: 0;
+			z-index: 99;
+			color: #fefff5;
+			font-weight: bold;
+			width: 557px;
+			height: 24px;
+			text-align: center;
+			line-height: 24px;
+			background-color: rgba(0, 0, 0, 0.2);
+		}
+
+		#adlists {
+			width: 100%;
+			height: 100%;
+			position: relative;
+		}
+
+		#adlists>li {
+			overflow: hidden;
+			width: 100%;
+			height: 100%;
+			position: absolute;
+			top: 0;
+			left: 0;
+			opacity: 0;
+			filter: alpha(opacity:0);
+		}
+
+		#adlists>li h3 {
+			padding: 0;
+			margin: 0;
+			text-align: center;
+			color: #ffffff;
+			font-size: 24px;
+			letter-spacing: 10px;
+		}
+
+		.yinying {
+			text-shadow: 5px 2px 6px #000;
+		}
+
+		.font_list {
+			text-align: center;
+			margin-top: 15px;
+			line-height: 90px;
+		}
+
+		.font_list>span {
+			padding: 0 10px;
+			color: #ffffff;
+			font-size: 24px;
+			text-shadow: 5px 2px 6px #000;
+		}
+
+		.font_36 {
+			font-size: 36px !important;
+		}
+
+		.font_34 {
+			font-size: 34px !important;
+		}
+
+		.font_30 {
+			font-size: 30px !important;
+		}
+
+		.font_28 {
+			font-size: 28px !important;
+		}
+
+		.font_26 {
+			font-size: 26px !important;
+		}
+
+		.font_24 {
+			font-size: 24px !important;
+		}
+
+		.font_20 {
+			font-size: 20px !important;
+		}
+	</style>
+
+	<div class="detail_pageContent">
+		<div class="news_conent">
+			<div style="TEXT-ALIGN: center; MARGIN: auto">
+				<div class="news_conent_two_title">
+					入川 · 项目 | 让人工智能更“能”，四川发布230项清单
+				</div>
+			</div>
+			<div class="news_conent_two_js">
+				<span>来源：
+					投资四川
+				</span>&nbsp;
+				<!--<span>作者：</span> &nbsp;-->
+				<span>日期：
+					2026-03-31
+				</span>&nbsp;
+				<div style="display: inline;"><span>字体：【</span>
+					<a href="javascript:doZoom(16)">大</a>
+					<a href="javascript:doZoom(14)">中</a>
+					<a href="javascript:doZoom(12)">小</a>】
+				</div>
+			</div>
+			<div id="news_conent_two_text" class="news_conent_two_text">
+
+				<center>
+					<div class="content1" id="video_play" style="display: none;">
+						<div class="video_box">
+							<div id="video_box_left"><video
+									src=""
+									id="video_show" width="860" height="490" controls="controls"></video></div>
+						</div>
+					</div>
+				</center>
+				<script>
+					var vURL =
+						"";
+					if (vURL.trim().length > 0) {
+						$("#video_play").css("display", "block");
+					}
+				</script>
+
+				<div class="trs_editor_view TRS_UEDITOR trs_paper_default trs_web"><section style="justify-content: flex-start;display: flex;flex-flow: row;margin: 0px;box-sizing: border-box"><section style="display: inline-block;width: 100%;vertical-align: top;align-self: flex-start;flex: 0 0 auto;background-color: rgb(239, 248, 255);box-sizing: border-box"><section style="justify-content: flex-start;display: flex;flex-flow: row;box-sizing: border-box"><section style="display: inline-block;vertical-align: top;align-self: stretch;width: auto;flex: 100 100 0%;height: auto;padding: 5px;box-sizing: border-box"><section style="text-align: justify;font-size: 15px;font-family: PingFangSC-light;letter-spacing: 1.5px;box-sizing: border-box"><p style="text-wrap: wrap;margin: 0px;padding: 0px;box-sizing: border-box">3月27日，四川省人工智能产业应用场景发布对接大会在内江市举办，现场发布<strong style="box-sizing: border-box"><span style="color: rgb(91, 164, 230);box-sizing: border-box">60项应用场景需求清单和170项技术（产品）供给清单</span></strong>，共计230项。</p></section></section></section></section></section><p style="text-wrap: wrap;margin: 0px;padding: 0px;box-sizing: border-box"><br/></p><section style="text-align: center;justify-content: center;display: flex;flex-flow: row;margin: 0px;box-sizing: border-box"><section style="display: inline-block;width: auto;vertical-align: top;align-self: stretch;flex: 0 0 auto;background-color: rgb(239, 248, 255);margin: 0px;min-width: 5%;max-width: 100%;height: auto;box-sizing: border-box"><section style="margin: 0px;box-sizing: border-box"><section style="height: 1px;background-color: rgb(91, 164, 230);box-sizing: border-box"></section></section><section style="transform: perspective(0px);-webkit-transform: perspective(0px);-moz-transform: perspective(0px);-o-transform: perspective(0px);transform-style: flat;box-sizing: border-box"><section style="text-align: left;justify-content: flex-start;display: flex;flex-flow: row;transform: rotateX(180deg);-webkit-transform: rotateX(180deg);-moz-transform: rotateX(180deg);-o-transform: rotateX(180deg);box-sizing: border-box"><section style="display: inline-block;vertical-align: top;width: 50%;align-self: flex-start;flex: 0 0 auto;line-height: 0;box-sizing: border-box"><section style="box-sizing: border-box"><section style="display: inline-block;vertical-align: top;overflow: hidden;height: 0px;width: 0px;border-style: solid;border-width: 5px;border-color: rgba(255, 255, 255, 0) rgba(255, 255, 255, 0) rgb(91, 164, 230) rgb(91, 164, 230);padding: 0px;box-sizing: border-box"><section style="text-align: justify;box-sizing: border-box"><p style="text-wrap: wrap;margin: 0px;padding: 0px;box-sizing: border-box"><br/></p></section></section></section></section><section style="display: inline-block;vertical-align: top;width: 50%;align-self: flex-start;flex: 0 0 auto;line-height: 0;box-sizing: border-box"><section style="transform: perspective(0px);-webkit-transform: perspective(0px);-moz-transform: perspective(0px);-o-transform: perspective(0px);transform-style: flat;box-sizing: border-box"><section style="transform: rotateY(180deg);-webkit-transform: rotateY(180deg);-moz-transform: rotateY(180deg);-o-transform: rotateY(180deg);box-sizing: border-box"><section style="display: inline-block;vertical-align: top;overflow: hidden;height: 0px;width: 0px;border-style: solid;border-width: 5px;border-color: rgba(255, 255, 255, 0) rgba(255, 255, 255, 0) rgb(91, 164, 230) rgb(91, 164, 230);padding: 0px;box-sizing: border-box"><section style="text-align: justify;box-sizing: border-box"><p style="text-wrap: wrap;margin: 0px;padding: 0px;box-sizing: border-box"><br/></p></section></section></section></section></section></section></section><section style="text-align: left;justify-content: flex-start;display: flex;flex-flow: row;margin: -10px 0px;box-sizing: border-box"><section style="display: inline-block;width: 100%;vertical-align: top;align-self: flex-start;flex: 0 0 auto;padding: 13px;box-sizing: border-box"><section style="justify-content: flex-start;display: flex;flex-flow: row;box-sizing: border-box"><section style="display: inline-block;vertical-align: top;width: auto;flex: 100 100 0%;height: auto;padding: 0px;box-sizing: border-box"><section style="text-align: justify;font-size: 15px;font-family: PingFangSC-light;letter-spacing: 1.5px;box-sizing: border-box"><p style="margin: 0px 0px 25px;text-wrap: wrap;padding: 0px;box-sizing: border-box">其中，<strong style="box-sizing: border-box"><span style="color: rgb(91, 164, 230);box-sizing: border-box">60项应用场景需求清单覆盖了全省14个地市、15个“人工智能+”领域。</span></strong>医疗领域需求最多、达到12项，包括内江市的人工智能基层辅助诊疗场景、南充市的智慧中医体质辨识场景等；制造领域有9项，包括自贡市的中小制造企业柔性自动化产线改造场景，乐山市的<span class="">工业云服务平台</span>场景等；政务服务领域有6项，包括成都市新都区的市政公共服务数字信息化建设场景、绵阳市的全域数据智能治理场景等。此外，还有其他领域的33项需求，如巴中的山区资源无人机巡检及监测场景、雅安的AI客服场景、眉山的文化数智赋能工程场景等。</p><p style="margin: 0px 0px 25px;text-wrap: wrap;padding: 0px;box-sizing: border-box"><strong style="box-sizing: border-box"><span style="color: rgb(91, 164, 230);box-sizing: border-box">这些场景将释放大量的投资与合作空间。</span></strong>比如，内江市的人工智能基层辅助诊疗场景，将为基层医生提供辅助诊断服务能力；乐山市的工业云服务平台场景，将解决企业整体、系统、可持续的数字化转型问题。</p><p style="margin: 0px 0px 25px;text-wrap: wrap;padding: 0px;box-sizing: border-box"><strong style="box-sizing: border-box"><span style="color: rgb(91, 164, 230);box-sizing: border-box">170项技术（产品）供给清单中，AI应用产品占比最高，共有74个</span></strong>，包括AI生图领域出海标杆<span class="">海艺SeaArt</span>、具备同声传译功能的消费级AR智能眼镜等。其次是智能终端产品，有59个，包括市占率全国第一的社区配送机器人、完成全球首例经口手术的机器人、航天员神经调控闭环脑机接口（致远科创公司）等。</p><p style="text-wrap: wrap;margin: 0px;padding: 0px;box-sizing: border-box">这也表明，<strong style="box-sizing: border-box"><span style="color: rgb(91, 164, 230);box-sizing: border-box">人工智能技术正加速赋能千行百业</span></strong>。比如，AR智能眼镜可以用于重点车辆核查、文旅导览、对话翻译、会议纪要整理、AI名片发放等场景；社区配送机器人则可以为商场、写字楼提供末端配送等服务。</p></section></section></section></section></section><section style="text-align: left;justify-content: flex-start;display: flex;flex-flow: row;box-sizing: border-box"><section style="display: inline-block;vertical-align: top;width: 50%;align-self: flex-start;flex: 0 0 auto;line-height: 0;box-sizing: border-box"><section style="box-sizing: border-box"><section style="display: inline-block;vertical-align: top;overflow: hidden;height: 0px;width: 0px;border-style: solid;border-width: 5px;border-color: rgba(255, 255, 255, 0) rgba(255, 255, 255, 0) rgb(91, 164, 230) rgb(91, 164, 230);padding: 0px;box-sizing: border-box"><section style="text-align: justify;box-sizing: border-box"><p style="text-wrap: wrap;margin: 0px;padding: 0px;box-sizing: border-box"><br/></p></section></section></section></section><section style="display: inline-block;vertical-align: top;width: 50%;align-self: flex-start;flex: 0 0 auto;line-height: 0;box-sizing: border-box"><section style="transform: perspective(0px);-webkit-transform: perspective(0px);-moz-transform: perspective(0px);-o-transform: perspective(0px);transform-style: flat;box-sizing: border-box"><section style="transform: rotateY(180deg);-webkit-transform: rotateY(180deg);-moz-transform: rotateY(180deg);-o-transform: rotateY(180deg);box-sizing: border-box"><section style="display: inline-block;vertical-align: top;overflow: hidden;height: 0px;width: 0px;border-style: solid;border-width: 5px;border-color: rgba(255, 255, 255, 0) rgba(255, 255, 255, 0) rgb(91, 164, 230) rgb(91, 164, 230);padding: 0px;box-sizing: border-box"><section style="text-align: justify;box-sizing: border-box"><p style="text-wrap: wrap;margin: 0px;padding: 0px;box-sizing: border-box"><br/></p></section></section></section></section></section></section><section style="margin: 0px;box-sizing: border-box"><section style="height: 1px;background-color: rgb(91, 164, 230);box-sizing: border-box"></section></section></section></section><p style="text-wrap: wrap;margin: 0px;padding: 0px;box-sizing: border-box"><br/></p><section style="font-size: 15px;font-family: PingFangSC-light;letter-spacing: 1.5px;padding: 0px 10px;box-sizing: border-box"><p style="text-wrap: wrap;margin: 0px;padding: 0px;box-sizing: border-box">值得一提的是，自2025年7月启动首场大会以来，四川省人工智能产业应用场景发布对接系列活动已经举办了4场，共发布<strong style="box-sizing: border-box"><span style="color: rgb(91, 164, 230);box-sizing: border-box">309项应用场景需求清单和846项技术（产品）供给清单</span></strong>，加速人工智能规模化应用，以人工智能高水平应用促进产业高质量发展。</p></section><p><br/></p></div>
+
+
+				<div class="fjxz" style="line-height: 28px; font-size: 14px; margin-top: 20px;" id="fjxz">
+					<script type="text/javascript">
+						var hasFJ = '';
+						if (hasFJ != '') {
+							var FJarr = hasFJ.split("<BR/>")
+							document.write('<p style="margin-bottom: 5px;">附件下载：</p>');
+							for (var i = 1; i <= FJarr.length; i++) {
+								document.write(i + "." + FJarr[i - 1] + "<br/>");
+							}
+						}
+					</script>
+				</div>
+
+
+			</div>
+			<div style="TEXT-ALIGN: center; MARGIN-TOP: 20px; WIDTH: 100%" id="bottommenu">
+				<a href="javascript:window.close()">【关闭窗口】</a>&nbsp;
+				<a href="#">【返回顶部】</a>&nbsp;
+				<a href="javascript:window.print();">【打印文章】</a>
+
+				<!--新增分享-->
+				<div class="bdsharebuttonbox222">
+					<div class="removedis dyyc">
+						<div class="share" id="share">
+							<div class="share-icon"></div>
+							<div class="share-box" id="share-box">
+								<a class="share-btn gwds_weixin" data-w="gwds_weixin" title="分享到微信">&nbsp;</a>
+								<a class="share-btn gwds_tsina" data-w="gwds_tsina" title="分享到微博">&nbsp;</a>
+							</div>
+						</div>
+					</div>
+				</div>
+				
+				<!--新增分享-->
+			</div>
+			
+		</div>
+	</div>
+	<div class="clear"></div>
+	<!-- -----------footer----------- -->
+	<div class="clear"></div>
+<style type="text/css">
+	.bottom {height: 180px;}
+	.bottom .con .link {padding: 18px 0 0;}
+	
+</style>
+<div class="bottom playfour xw-footer">
+	<div class="con">
+		<div class="link">
+			<a href="http://www.scxw.gov.cn/xwxqt/gywm/" target="_blank">关于我们</a>|
+			<a
+				onclick="this.style.behavior='url(#default#homepage)';this.setHomePage('http://www.scxw.gov.cn');">设为首页</a>|
+			<a href="javascript:window.external.addFavorite('http://www.scxw.gov.cn','%E5%85%B4%E6%96%87%E5%8E%BF%E4%BA%BA%E6%B0%91%E6%94%BF%E5%BA%9C');"
+				target="_top">加入收藏</a>|
+			<a href="http://www.scxw.gov.cn/xwxqt/flsm/" target="_blank">法律声明</a>|
+			<a href="http://www.scxw.gov.cn/xwxqt/wzdt/" target="_blank">网站地图</a>
+		
+			<p class="text">
+				<span>主办：四川省兴文县人民政府办公室</span>&nbsp;&nbsp;&nbsp;
+				<span>承办：兴文县人民政府办公室</span>
+			</p>
+			<p class="text">
+				<span>地址：兴文县古宋镇香山西路105号</span>
+				&nbsp;&nbsp;&nbsp;&nbsp;
+				<span>邮编：644400</span>
+			</p>
+			<p class="text">
+				<a href="https://beian.miit.gov.cn/#/Integrated/index" target="_blank">
+					ICP备案编号：蜀ICP备14012165号-1
+					&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				</a>
+				<a href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=51152802000010" target="_blank">
+					<img src="/images/btm_gabaico.png" style="vertical-align: middle;" />
+					<span>川公网安备 51152802000010号</span>
+				</a>
+			</p>
+			<p><span>网站标识码:5115280034</span></p>
+			<p><span>联系电话：0831-8822211</span></p>
+			<p class="text dzjg">
+				<a href="http://bszs.conac.cn/sitename?method=show&amp;id=09FFED2CCE66666EE053022819AC207C"
+					target="_blank"> <img src="/images/bszsr.png" alt="党政机关" />
+				</a>
+			</p>
+			<a class="wlac" href="http://gaj.yibin.gov.cn/" target="_blank">
+				<img src="/images/btm_wlac.png" alt="网络安全报警网站" />
+			</a>
+			<!--          <img class="ewm" src="/images/btm_ewm.png" />-->
+			<!--  
+ <div id="_span_jiucuo" style="Z-INDEX: 100;  POSITION: absolute;  WIDTH: 110px; BACKGROUND: #fff; HEIGHT: 55px;  TOP: 92px;left: 10px">
+</div>
+-->
+			<script id="_jiucuo_" sitecode="5115280034" src="https://pucha.kaipuyun.cn/exposure/jiucuo.js"></script>
+
+		</div>
+	</div>
+	<span id="_ideConac"></span>
+	<span id="_ideConac"></span>
+	<span id="_ideConac"></span>
+	<span id="_ideConac"></span>
+	<span id="_ideConac"></span>
+
+</div>
+<script id="_trs_ta_js" src="//ta.trs.cn/c/js/ta.js?mpid=2800" async="async" defer="defer"></script>
+<script src="https://auth.mangren.com/boots/scxw.gov.cn/esdToolsInit.js" charset="UTF-8"></script>
+<script src="/images/2022_slh_low.js" type="text/javascript" charset="utf-8"></script>
+</body>
+</html>

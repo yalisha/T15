@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:link="http://purl.org/rss/1.0/modules/link/"
+  xmlns:z="http://www.zotero.org/namespaces/export#"
+>
+  <rdf:Description rdf:about="urn:t15:paper:cai_ai_cofounder_2025">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>AI as “Co-founder”: GenAI for Entrepreneurship</dc:title>
+    <dc:creator>Cai et al.</dc:creator>
+    <dc:date>2025</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>03 AI技术与创业进入</dc:subject>
+    <z:abstractNote>ChatGPT 发布后，GenAI 是否促进中国新企业进入，并改变企业规模和团队结构？ GenAI 促进小企业进入，增量企业注册资本更小、股东数更少、创始团队更小，效应在潜在 AI 应用行业、融资需求弱和首次创业者中更强。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/02_genai_solo_entry/Cai_etal_AI_as_Cofounder_GenAI_Entrepreneurship_arXiv.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:cai_ai_cofounder_2025"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:cai_ai_cofounder_2025">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - AI as “Co-founder”: GenAI for Entrepreneurship</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/02_genai_solo_entry/Cai_etal_AI_as_Cofounder_GenAI_Entrepreneurship_arXiv.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:generative_ai_solo_entrepreneurship">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>Generative AI Fuels Solo Entrepreneurship, but Teams Still Lead at the Top</dc:title>
+    <dc:creator>Kim et al.</dc:creator>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>03 AI技术与创业进入</dc:subject>
+    <z:abstractNote>生成式 AI 是否促进个人创业？个人创业项目的质量表现如何？ GenAI 降低 solo entry 门槛，个人创业增加；但高质量项目仍常由团队主导。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/02_genai_solo_entry/Generative_AI_Fuels_Solo_Entrepreneurship.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:generative_ai_solo_entrepreneurship"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:generative_ai_solo_entrepreneurship">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - Generative AI Fuels Solo Entrepreneurship, but Teams Still Lead at the Top</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/02_genai_solo_entry/Generative_AI_Fuels_Solo_Entrepreneurship.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:ai_as_cofounder_duplicate">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>AI as Co-founder: GenAI for Entrepreneurship</dc:title>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>03 AI技术与创业进入</dc:subject>
+    <z:abstractNote>同样围绕 GenAI 是否作为创业共同创始人发挥作用。 本地文件名显示与 Cai et al. 主题高度重合，可能是同一文献的不同版本或重复保存。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/02_genai_solo_entry/AI_as_Cofounder_GenAI_for_Entrepreneurship.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:ai_as_cofounder_duplicate"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:ai_as_cofounder_duplicate">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - AI as Co-founder: GenAI for Entrepreneurship</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/02_genai_solo_entry/AI_as_Cofounder_GenAI_for_Entrepreneurship.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:azoulay_krieger_nagaraj_2024">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>Old Moats, New Models</dc:title>
+    <dc:creator>Azoulay</dc:creator>
+    <dc:creator>Krieger</dc:creator>
+    <dc:creator>Nagaraj</dc:creator>
+    <dc:date>2024</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>03 AI技术与创业进入</dc:subject>
+    <z:abstractNote>新模型或 AI 技术如何改变创业机会和既有企业护城河？ 该文从创业生态和技术机会角度讨论新 AI 模型对进入壁垒、竞争优势和创业机会的影响。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/02_genai_solo_entry/Azoulay_Krieger_Nagaraj_Old_Moats_New_Models_NBER_2024.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:azoulay_krieger_nagaraj_2024"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:azoulay_krieger_nagaraj_2024">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - Old Moats, New Models</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/02_genai_solo_entry/Azoulay_Krieger_Nagaraj_Old_Moats_New_Models_NBER_2024.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:gallacher_ai_exposure">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>Firm Entry and AI Exposure in US Industries</dc:title>
+    <dc:creator>Gallacher</dc:creator>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>03 AI技术与创业进入</dc:subject>
+    <z:abstractNote>行业 AI 暴露是否影响美国行业层面的 firm entry？ 该文从行业 AI 暴露角度研究 AI 对企业进入的影响，是技术暴露 × 创业进入的直接近邻。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/02_genai_solo_entry/Gallacher_Firm_Entry_AI_Exposure_US_Industries.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:gallacher_ai_exposure"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:gallacher_ai_exposure">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - Firm Entry and AI Exposure in US Industries</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/02_genai_solo_entry/Gallacher_Firm_Entry_AI_Exposure_US_Industries.pdf"/>
+  </rdf:Description>
+</rdf:RDF>

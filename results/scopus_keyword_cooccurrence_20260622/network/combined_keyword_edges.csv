@@ -1,0 +1,901 @@
+keyword_1,keyword_2,weight,community_1,community_2
+telemedicine,digital health,190,2,2
+artificial intelligence,large language models,165,1,1
+sars-cov-2,covid-19,150,4,4
+machine learning,artificial intelligence,139,1,1
+telehealth,telemedicine,130,2,2
+generative artificial intelligence,artificial intelligence,116,1,1
+large language models,language,104,1,1
+digital health,artificial intelligence,99,2,1
+mental health,depression,98,2,2
+anxiety,depression,94,2,2
+mobile health,mhealth,92,2,2
+pandemics,covid-19,90,4,4
+deep learning,machine learning,89,1,1
+telemedicine,mhealth,86,2,2
+electronic health records,electronic health record,85,1,1
+pandemics,sars-cov-2,85,4,4
+mobile applications,mhealth,84,2,2
+telemedicine,covid-19,84,2,4
+chatgpt,artificial intelligence,83,1,1
+health care,artificial intelligence,83,1,1
+artificial intelligence,language,81,1,1
+mobile applications,telemedicine,79,2,2
+mhealth,digital health,77,2,2
+digital technology,digital health,76,2,2
+artificial intelligence,china,75,1,3
+chatgpt,large language models,74,1,1
+mobile applications,digital health,74,2,2
+telehealth,digital health,74,2,2
+pandemic,covid-19,73,4,4
+deep learning,artificial intelligence,71,1,1
+medline,embase,70,5,5
+internet,digital health,68,4,2
+learning systems,machine learning,68,1,1
+telemedicine,sars-cov-2,68,2,4
+digital health,qualitative research,67,2,4
+delivery of health care,health care delivery,65,1,1
+mobile applications,mobile health,64,2,2
+mobile health,telemedicine,64,2,2
+depression,anxiety disorder,63,2,2
+mental health,digital health,63,2,2
+digital health technology,digital health,62,2,2
+ehealth,telemedicine,61,2,2
+mobile applications,mobile application,61,2,2
+pandemic,sars-cov-2,60,4,4
+innovation,china,59,3,3
+social media,covid-19,59,4,4
+cochrane library,embase,58,5,5
+anxiety,mental health,57,2,2
+artificial intelligence,natural language processing,57,1,1
+health literacy,digital health,57,4,2
+longitudinal study,longitudinal studies,57,3,3
+social media,internet,57,4,4
+large language models,natural language processing,55,1,1
+artificial intelligence,qualitative research,53,1,4
+digital health,covid-19,53,2,4
+internet,china,53,4,3
+mobile health,digital health,53,2,2
+physical activity,exercise,52,2,2
+clinical practice,artificial intelligence,51,1,1
+internet,depression,51,4,2
+telemedicine,depression,51,2,2
+telemedicine,qualitative research,51,2,4
+telemedicine,quality of life,51,2,2
+diagnostic accuracy,artificial intelligence,50,1,1
+ehealth,digital health,50,2,2
+sustainable development,sustainability,50,3,3
+artificial intelligence,algorithm,49,1,1
+digital health,medical information,49,2,4
+digital technology,telemedicine,49,2,2
+innovation,artificial intelligence,49,3,1
+pandemic,pandemics,49,4,4
+generative artificial intelligence,large language models,48,1,1
+mental health,artificial intelligence,48,2,1
+chatgpt,language,47,1,1
+depression,digital health,46,2,2
+health care delivery,digital health,46,1,2
+sustainable development,artificial intelligence,46,3,1
+telemedicine,china,46,2,3
+telemedicine,health care delivery,46,2,1
+clinical decision support system,artificial intelligence,45,1,1
+interpersonal communication,communication,45,4,4
+mobile applications,smartphone,45,2,2
+scoping review,digital health,45,5,2
+delivery of health care,artificial intelligence,44,1,1
+internet,artificial intelligence,44,4,1
+medline,cochrane library,44,5,5
+quality of life,depression,44,2,2
+telemedicine,digital health technology,44,2,2
+telemedicine,health care access,44,2,2
+chatgpt,generative artificial intelligence,43,1,1
+ehealth,telehealth,43,2,2
+randomized controlled trials as topic,randomized controlled trial topic,43,2,2
+technology adoption,artificial intelligence,43,3,1
+telehealth,mhealth,43,2,2
+telemedicine,artificial intelligence,43,2,1
+artificial intelligence,electronic health record,42,1,1
+health care access,digital health,42,2,2
+mobile phone,telemedicine,42,2,2
+cinahl,embase,41,5,5
+randomized controlled trial,internet,41,2,4
+social media,artificial intelligence,41,4,1
+behavior change,digital health,40,2,2
+medical information,artificial intelligence,40,4,1
+mobile phone,mobile applications,40,2,2
+social media,medical information,40,4,4
+social media,mental health,40,4,2
+technological development,innovation,40,3,3
+internet,mental health,39,4,2
+mobile phone,digital health,39,2,2
+scoping review,telemedicine,39,5,2
+semi structured interview,qualitative research,39,4,4
+trust,artificial intelligence,39,1,1
+cognitive behavioral therapy,depression,38,2,2
+decision support systems,artificial intelligence,38,1,1
+depression,china,38,2,3
+digital health,china,38,2,3
+digital transformation,artificial intelligence,38,3,1
+learning systems,deep learning,38,1,1
+machine learning,algorithm,38,1,1
+mobile applications,randomized controlled trial,38,2,2
+randomized controlled trial,depression,38,2,2
+telemedicine,health literacy,38,2,4
+telemedicine,internet,38,2,4
+telemedicine,pandemics,38,2,4
+aged 80 and over,older adults,37,3,3
+chronic disease,digital health,37,4,2
+content analysis,qualitative research,37,4,4
+covid-19,epidemiology,37,4,4
+mental health,anxiety disorder,37,2,2
+quality of life,digital health,37,2,2
+social media,sars-cov-2,37,4,4
+sustainability,innovation,37,3,3
+sustainable development,innovation,37,3,3
+telehealth,covid-19,37,2,4
+telemedicine,exercise,37,2,2
+telemedicine,health care system,37,2,1
+united states,digital health,37,4,2
+united states,telemedicine,37,4,2
+delivery of health care,digital health,36,1,2
+mhealth,smartphone,36,2,2
+mobile phone,mhealth,36,2,2
+social media,psychology,36,4,4
+telemedicine,chronic disease,36,2,4
+telemedicine,mental health,36,2,2
+health literacy,medical information,35,4,4
+innovation,technology adoption,35,3,3
+machine learning,risk assessment,35,1,1
+social media,content analysis,35,4,4
+automation,artificial intelligence,34,1,1
+data privacy,artificial intelligence,34,1,1
+digital health,embase,34,2,5
+physician,artificial intelligence,34,1,1
+randomized controlled trial,digital health,34,2,2
+randomized controlled trial,telemedicine,34,2,2
+risk assessment,artificial intelligence,34,1,1
+sars-cov-2,epidemiology,34,4,4
+social media,digital health,34,4,2
+clinical practice guideline,artificial intelligence,33,1,1
+cochrane library,cinahl,33,5,5
+digital health,exercise,33,2,2
+digital health,mobile application,33,2,2
+health care,delivery of health care,33,1,1
+health care delivery,artificial intelligence,33,1,1
+medline,digital health,33,5,2
+mobile applications,mental health,33,2,2
+social media,china,33,4,3
+telemedicine,embase,33,2,5
+united states,artificial intelligence,33,4,1
+anxiety,digital health,32,2,2
+artificial intelligence,covid-19,32,1,4
+diagnostic accuracy,deep learning,32,1,1
+digital technology,digital health technology,32,2,2
+evidence based practice,artificial intelligence,32,1,1
+health care,digital health,32,1,2
+machine learning,prediction,32,1,1
+social media,natural language processing,32,4,1
+supply chain,supply chain management,32,3,3
+telemedicine,randomized controlled trials as topic,32,2,2
+cognitive behavioral therapy,mental health,31,2,2
+digital health,electronic health record,31,2,1
+digital health,health care system,31,2,1
+digital health,health promotion,31,2,2
+internet,qualitative research,31,4,4
+machine learning,natural language processing,31,1,1
+medline,artificial intelligence,31,5,1
+psychology,internet,31,4,4
+randomized controlled trial,mhealth,31,2,2
+social media,large language models,31,4,1
+social media,machine learning,31,4,1
+social media,sentiment analysis,31,4,4
+sustainable development,sustainable development goals,31,3,3
+anxiety,anxiety disorder,30,2,2
+artificial intelligence,embase,30,1,5
+artificial intelligence,health care system,30,1,1
+clinical decision making,artificial intelligence,30,1,1
+diagnostic accuracy,machine learning,30,1,1
+internet,covid-19,30,4,4
+internet,health literacy,30,4,4
+medline,telemedicine,30,5,2
+mhealth,mobile application,30,2,2
+mobile phone,mobile health,30,2,2
+natural language processing,language,30,1,1
+randomized controlled trial,anxiety,30,2,2
+sars-cov-2,digital health,30,4,2
+scoping review,artificial intelligence,30,5,1
+smartphone,digital health,30,2,2
+social media,qualitative research,30,4,4
+united states,covid-19,30,4,4
+anxiety,internet,29,2,4
+artificial intelligence,content analysis,29,1,4
+conceptual framework,digital health,29,2,2
+depression,artificial intelligence,29,2,1
+health behavior,digital health,29,2,2
+internet,medical information,29,4,4
+interpersonal communication,digital health,29,4,2
+mobile applications,depression,29,2,2
+mobile phone,smartphone,29,2,2
+psychology,artificial intelligence,29,4,1
+randomized controlled trials as topic,digital health,29,2,2
+self care,digital health,29,2,2
+telehealth,sars-cov-2,29,2,4
+anxiety,quality of life,28,2,2
+cochrane library,randomized controlled trials as topic,28,5,2
+data mining,artificial intelligence,28,1,1
+digital transformation,innovation,28,3,3
+electronic health records,artificial intelligence,28,1,1
+financing constraints,green innovation,28,3,3
+investments,artificial intelligence,28,3,1
+mobile applications,quality of life,28,2,2
+preferred reporting items for systematic reviews and meta-analyses,scoping review,28,5,5
+social media,pandemics,28,4,4
+sustainable development,economic and social effects,28,3,3
+telemedicine,behavior change,28,2,2
+telemedicine,mobile application,28,2,2
+thematic analysis,qualitative research,28,4,4
+aged 80 and over,telemedicine,27,3,2
+caregiver,digital health,27,2,2
+china,qualitative research,27,3,4
+cochrane library,artificial intelligence,27,5,1
+covid-19,qualitative research,27,4,4
+digital health,content analysis,27,2,4
+digital technology,artificial intelligence,27,2,1
+financing constraints,digital transformation,27,3,3
+health survey,digital health,27,4,2
+learning systems,artificial intelligence,27,1,1
+psychology,depression,27,4,2
+psychology,mental health,27,4,2
+self-management,self care,27,2,2
+united states,social media,27,4,4
+anxiety,telemedicine,26,2,2
+behavior change,health behavior,26,2,2
+cognitive behavioral therapy,digital health,26,2,2
+information processing,qualitative research,26,4,4
+internet,cognitive behavioral therapy,26,4,2
+mental health,china,26,2,3
+mental health,covid-19,26,2,4
+patents and inventions,innovation,26,3,3
+quality of life,randomized controlled trials as topic,26,2,2
+randomized controlled trials as topic,embase,26,2,5
+self-management,telemedicine,26,2,2
+social media,emotion,26,4,4
+social media,public health,26,4,4
+sustainable development,china,26,3,3
+telemedicine,caregiver,26,2,2
+telemedicine,cinahl,26,2,5
+telemedicine,primary health care,26,2,2
+anxiety,cognitive behavioral therapy,25,2,2
+benchmarking,artificial intelligence,25,1,1
+cochrane library,digital health,25,5,2
+delivery of health care,health care system,25,1,1
+digital health,large language models,25,2,1
+digital health,randomized controlled trial topic,25,2,2
+health care,health care delivery,25,1,1
+health care delivery,health care system,25,1,1
+internet,social support,25,4,4
+interpersonal communication,artificial intelligence,25,4,1
+interpersonal communication,medical information,25,4,4
+interpersonal communication,qualitative research,25,4,4
+learning systems,decision support systems,25,1,1
+machine learning,large language models,25,1,1
+manufacturing,innovation,25,3,3
+medline,cinahl,25,5,5
+medline,randomized controlled trials as topic,25,5,2
+mobile health,smartphone,25,2,2
+pandemics,epidemiology,25,4,4
+physical activity,digital health,25,2,2
+randomized controlled trial,china,25,2,3
+social media,depression,25,4,2
+sustainability,artificial intelligence,25,3,1
+sustainable development,investments,25,3,3
+telemedicine,consultation,25,2,2
+telemedicine,delivery of health care,25,2,1
+telemedicine,pandemic,25,2,4
+telemedicine,randomized controlled trial topic,25,2,2
+united states,sars-cov-2,25,4,4
+anxiety,artificial intelligence,24,2,1
+conceptual framework,artificial intelligence,24,2,1
+electronic health records,machine learning,24,1,1
+machine learning,electronic health record,24,1,1
+medline,preferred reporting items for systematic reviews and meta-analyses,24,5,5
+mobile health,mobile application,24,2,2
+mobile health,telehealth,24,2,2
+observational study,retrospective study,24,3,1
+pandemic,epidemiology,24,4,4
+performance,artificial intelligence,24,1,1
+primary health care,digital health,24,2,2
+psychology,digital health,24,4,2
+randomized controlled trial,quality of life,24,2,2
+social media,interpersonal communication,24,4,4
+social media,pandemic,24,4,4
+telemedicine,health care,24,2,1
+anxiety,psychology,23,2,4
+artificial intelligence,communication,23,1,4
+clinical practice,large language models,23,1,1
+depression,randomized controlled trials as topic,23,2,2
+digital health,thematic analysis,23,2,4
+digital health technology,qualitative research,23,2,4
+electronic health records,digital health,23,1,2
+innovation,engineering research,23,3,3
+investments,economics,23,3,3
+medical information,large language models,23,4,1
+mhealth,exercise,23,2,2
+randomized controlled trial,mental health,23,2,2
+self-management,digital health,23,2,2
+social media,communication,23,4,4
+sustainability,sustainable development goals,23,3,3
+telemedicine,health behavior,23,2,2
+telemedicine,physical activity,23,2,2
+telemedicine,smartphone,23,2,2
+united states,telehealth,23,4,2
+anxiety disorder,digital health,22,2,2
+artificial intelligence,prediction,22,1,1
+behavior change,exercise,22,2,2
+behavior change,health promotion,22,2,2
+data extraction,artificial intelligence,22,5,1
+diabetes mellitus,digital health,22,2,2
+diabetes mellitus,telemedicine,22,2,2
+digital health,germany,22,2,2
+digital health,privacy,22,2,1
+digital transformation,green innovation,22,3,3
+evidence based practice,digital health,22,1,2
+health care,machine learning,22,1,1
+health literacy,artificial intelligence,22,4,1
+machine learning,china,22,1,3
+machine learning,digital health,22,1,2
+medline,scoping review,22,5,5
+patient care,artificial intelligence,22,1,1
+perception,artificial intelligence,22,1,1
+preferred reporting items for systematic reviews and meta-analyses,digital health,22,5,2
+psychology,telemedicine,22,4,2
+qualitative analysis,digital health,22,4,2
+qualitative analysis,qualitative research,22,4,4
+quality of life,exercise,22,2,2
+randomized controlled trial,exercise,22,2,2
+randomized controlled trial,mobile health,22,2,2
+sales,e-commerce,22,6,6
+scoping review,cinahl,22,5,5
+sustainable development,economics,22,3,3
+technology adoption,china,22,3,3
+telehealth,artificial intelligence,22,2,1
+telehealth,qualitative research,22,2,4
+telemedicine,age,22,2,2
+telemedicine,clinical practice,22,2,1
+telemedicine,older adults,22,2,3
+telemedicine,patient satisfaction,22,2,2
+aged 80 and over,china,21,3,3
+artificial intelligence,retrospective study,21,1,1
+behavior change,physical activity,21,2,2
+carbon emissions,china,21,3,3
+competition,innovation,21,3,3
+digital health,cinahl,21,2,5
+digital health,consultation,21,2,2
+electronic health records,large language models,21,1,1
+health care,electronic health record,21,1,1
+health care,large language models,21,1,1
+health literacy,china,21,4,3
+health survey,internet,21,4,4
+knowledge,artificial intelligence,21,3,1
+mhealth,depression,21,2,2
+mhealth,mental health,21,2,2
+psychology,qualitative research,21,4,4
+qualitative analysis,artificial intelligence,21,4,1
+randomized controlled trial,artificial intelligence,21,2,1
+social media,language,21,4,1
+social media,thematic analysis,21,4,4
+sustainable development,supply chain,21,3,3
+telemedicine,cochrane library,21,2,5
+telemedicine,health promotion,21,2,2
+telemedicine,interpersonal communication,21,2,4
+telemedicine,prisma,21,2,5
+telemedicine,self care,21,2,2
+anxiety,china,20,2,3
+anxiety,randomized controlled trials as topic,20,2,2
+clinical practice,digital health,20,1,2
+clinical practice,machine learning,20,1,1
+cognition,artificial intelligence,20,3,1
+cognition,china,20,3,3
+digital technology,depression,20,2,2
+ehealth,internet,20,2,4
+ehealth,mhealth,20,2,2
+health care access,qualitative research,20,2,4
+internet,sars-cov-2,20,4,4
+internet,trust,20,4,1
+mental health,emotion,20,2,4
+mobile applications,exercise,20,2,2
+preferred reporting items for systematic reviews and meta-analyses,embase,20,5,5
+privacy,artificial intelligence,20,1,1
+quality of life,china,20,2,3
+randomized controlled trial,cognitive behavioral therapy,20,2,2
+randomized controlled trial,psychology,20,2,4
+scoping review,embase,20,5,5
+scoping review,telehealth,20,5,2
+social support,digital health,20,4,2
+telehealth,internet,20,2,4
+telemedicine,cognitive behavioral therapy,20,2,2
+united states,electronic health record,20,4,1
+united states,internet,20,4,4
+united states,machine learning,20,4,1
+age,digital health,19,2,2
+aged 80 and over,digital health,19,3,2
+artificial intelligence,emotion,19,1,4
+behavior change,mhealth,19,2,2
+chatgpt,natural language processing,19,1,1
+chronic disease,artificial intelligence,19,4,1
+clinical practice guideline,digital health,19,1,2
+consultation,artificial intelligence,19,2,1
+deep learning,embase,19,1,5
+deep learning,large language models,19,1,1
+depression,covid-19,19,2,4
+digital technology,qualitative research,19,2,4
+digitization,digital transformation,19,3,3
+efficiency,artificial intelligence,19,1,1
+green innovation,china,19,3,3
+health behavior,health promotion,19,2,2
+health education,artificial intelligence,19,3,1
+information processing,artificial intelligence,19,4,1
+information processing,digital health,19,4,2
+internet,content analysis,19,4,4
+internet,interpersonal communication,19,4,4
+large language models,electronic health record,19,1,1
+longitudinal studies,china,19,3,3
+machine learning,covid-19,19,1,4
+mental health,sars-cov-2,19,2,4
+mhealth,qualitative research,19,2,4
+mobile health,depression,19,2,2
+mobile phone,mental health,19,2,2
+mobile phone,randomized controlled trial,19,2,2
+patient satisfaction,digital health,19,2,2
+preferred reporting items for systematic reviews and meta-analyses,artificial intelligence,19,5,1
+primary health care,qualitative research,19,2,4
+quality of life,mental health,19,2,2
+quality of life,randomized controlled trial topic,19,2,2
+scoping review,health care delivery,19,5,1
+social media,anxiety,19,4,2
+social media,observational study,19,4,3
+technological development,artificial intelligence,19,3,1
+telehealth,health care access,19,2,2
+telehealth,health care delivery,19,2,1
+telemedicine,anxiety disorder,19,2,2
+telemedicine,observational study,19,2,3
+telemedicine,outcome assessment,19,2,2
+aged 80 and over,cognition,18,3,3
+aged 80 and over,internet,18,3,4
+aged 80 and over,qualitative research,18,3,4
+artificial intelligence,united kingdom,18,1,1
+benchmarking,large language models,18,1,1
+clinical practice guideline,large language models,18,1,1
+cognition,digital health,18,3,2
+cognitive behavioral therapy,anxiety disorder,18,2,2
+covid-19,china,18,4,3
+covid-19,public health,18,4,4
+depression,machine learning,18,2,1
+digital health,public health,18,2,4
+digital technologies,innovation,18,3,3
+digital technology,digital technologies,18,2,3
+digital transformation,china,18,3,3
+economics,artificial intelligence,18,3,1
+exercise,health promotion,18,2,2
+generative artificial intelligence,digital health,18,1,2
+health care system,qualitative research,18,1,4
+health survey,covid-19,18,4,4
+health survey,telemedicine,18,4,2
+internet,cognition,18,4,3
+internet,large language models,18,4,1
+internet,longitudinal studies,18,4,3
+interpersonal communication,covid-19,18,4,4
+investments,commerce,18,3,3
+investments,competition,18,3,3
+machine learning,retrospective study,18,1,1
+medical information,communication,18,4,4
+mhealth,artificial intelligence,18,2,1
+mobile applications,behavior change,18,2,2
+mobile applications,telehealth,18,2,2
+observational study,artificial intelligence,18,3,1
+pandemics,digital health,18,4,2
+physical activity,health promotion,18,2,2
+preferred reporting items for systematic reviews and meta-analyses,telemedicine,18,5,2
+prisma,digital health,18,5,2
+quality control,artificial intelligence,18,1,1
+quality of life,mhealth,18,2,2
+quality of life,self care,18,2,2
+randomized controlled trials as topic,exercise,18,2,2
+risk assessment,china,18,1,3
+social media,health promotion,18,4,2
+supply chain management,innovation,18,3,3
+supply chain management,supply chain resilience,18,3,3
+sustainable development,digital transformation,18,3,3
+telemedicine,data extraction,18,2,5
+telemedicine,medical information,18,2,4
+telemedicine,patient care,18,2,1
+telemedicine,retrospective study,18,2,1
+artificial intelligence,thematic analysis,17,1,4
+caregiver,qualitative research,17,2,4
+clinical practice,covid-19,17,1,4
+cognition,qualitative research,17,3,4
+covid-19,communication,17,4,4
+depression,emotion,17,2,4
+digital technology,mental health,17,2,2
+digital technology,scoping review,17,2,5
+digital technology,telehealth,17,2,2
+digitization,technology adoption,17,3,3
+economic and social effects,artificial intelligence,17,3,1
+forecasting,machine learning,17,1,1
+health education,medical information,17,3,4
+internet,anxiety disorder,17,4,2
+internet,information processing,17,4,4
+investments,innovation,17,3,3
+large language models,china,17,1,3
+longitudinal studies,depression,17,3,2
+machine learning,embase,17,1,5
+manufacturing,china,17,3,3
+medical information,china,17,4,3
+medical information,covid-19,17,4,4
+medline,deep learning,17,5,1
+mental health,qualitative research,17,2,4
+mental health,smartphone,17,2,2
+mhealth,physical activity,17,2,2
+mobile applications,self care,17,2,2
+mobile applications,self-management,17,2,2
+mobile health,artificial intelligence,17,2,1
+mobile phone,depression,17,2,2
+mobile phone,quality of life,17,2,2
+pandemic,digital health,17,4,2
+physician,digital health,17,1,2
+sars-cov-2,artificial intelligence,17,4,1
+scoping review,electronic health record,17,5,1
+scoping review,prisma,17,5,5
+semi structured interview,digital health,17,4,2
+smartphone,mobile application,17,2,2
+telehealth,mental health,17,2,2
+united states,health survey,17,4,4
+united states,mhealth,17,4,2
+united states,public health,17,4,4
+artificial intelligence,cinahl,16,1,5
+artificial intelligence,sustainable development goals,16,1,3
+behavior change,artificial intelligence,16,2,1
+chatgpt,health care,16,1,1
+chronic disease,covid-19,16,4,4
+clinical decision making,large language models,16,1,1
+clinical practice,qualitative research,16,1,4
+cochrane library,machine learning,16,5,1
+commerce,artificial intelligence,16,3,1
+content analysis,china,16,4,3
+depression,exercise,16,2,2
+depression,randomized controlled trial topic,16,2,2
+diabetes mellitus,chronic disease,16,2,4
+digital health,language,16,2,1
+digital health,retrospective study,16,2,1
+digital health technology,artificial intelligence,16,2,1
+digital technology,quality of life,16,2,2
+digital transformation,digital health,16,3,2
+digitization,china,16,3,3
+electronic health records,natural language processing,16,1,1
+electronic health records,retrospective study,16,1,1
+embase,randomized controlled trial topic,16,5,2
+financing constraints,esg performance,16,3,3
+forecasting,artificial intelligence,16,1,1
+green innovation,innovation,16,3,3
+health care delivery,electronic health record,16,1,1
+health care delivery,qualitative research,16,1,4
+health education,digital health,16,3,2
+innovation,technological innovation,16,3,3
+internet,chronic disease,16,4,4
+internet,communication,16,4,4
+internet,exercise,16,4,2
+knowledge,innovation,16,3,3
+large language models,covid-19,16,1,4
+longitudinal study,observational study,16,3,3
+medline,machine learning,16,5,1
+medline,randomized controlled trial topic,16,5,2
+mhealth,health promotion,16,2,2
+mobile applications,anxiety,16,2,2
+mobile applications,artificial intelligence,16,2,1
+mobile applications,qualitative research,16,2,4
+mobile health,exercise,16,2,2
+mobile phone,exercise,16,2,2
+mobile phone,telehealth,16,2,2
+motivation,artificial intelligence,16,2,1
+older adults,digital health,16,3,2
+patient care,digital health,16,1,2
+physician,qualitative research,16,1,4
+prisma,artificial intelligence,16,5,1
+prospective studies,artificial intelligence,16,1,1
+psychology,china,16,4,3
+psychology,thematic analysis,16,4,4
+quality of life,artificial intelligence,16,2,1
+quality of life,cognitive behavioral therapy,16,2,2
+quality of life,embase,16,2,5
+randomized controlled trial,mobile application,16,2,2
+randomized controlled trial,smartphone,16,2,2
+self-management,mhealth,16,2,2
+social media,data mining,16,4,1
+social support,mental health,16,4,2
+supply chain,artificial intelligence,16,3,1
+supply chain,supply chain resilience,16,3,3
+telehealth,caregiver,16,2,2
+telemedicine,content analysis,16,2,4
+telemedicine,epidemiology,16,2,4
+telemedicine,germany,16,2,2
+telemedicine,qualitative analysis,16,2,4
+united states,mental health,16,4,2
+united states,pandemics,16,4,4
+aged 80 and over,artificial intelligence,15,3,1
+anxiety disorder,artificial intelligence,15,2,1
+behavior change,evidence based practice,15,2,1
+chatgpt,internet,15,1,4
+clinical decision making,digital health,15,1,2
+cochrane library,deep learning,15,5,1
+cognition,mental health,15,3,2
+cognitive behavioral therapy,randomized controlled trials as topic,15,2,2
+data mining,large language models,15,1,1
+depression,smartphone,15,2,2
+diagnostic accuracy,large language models,15,1,1
+digital health,algorithm,15,2,1
+digital health,motivation,15,2,2
+digital health,observational study,15,2,3
+digital technologies,digitization,15,3,3
+digital technology,china,15,2,3
+digital technology,health care delivery,15,2,1
+digital technology,internet,15,2,4
+ehealth,mental health,15,2,2
+ehealth,scoping review,15,2,5
+electronic health records,health care delivery,15,1,1
+evidence based practice,qualitative research,15,1,4
+generative artificial intelligence,qualitative research,15,1,4
+green innovation,artificial intelligence,15,3,1
+health care,language,15,1,1
+health care access,health care delivery,15,2,1
+health survey,health literacy,15,4,4
+internet,health care system,15,4,1
+internet,thematic analysis,15,4,4
+investments,china,15,3,3
+longitudinal study,internet,15,3,4
+mental health,machine learning,15,2,1
+mhealth,randomized controlled trial topic,15,2,2
+mobile health,mental health,15,2,2
+natural language processing,covid-19,15,1,4
+natural language processing,electronic health record,15,1,1
+older adults,china,15,3,3
+perception,qualitative research,15,1,4
+physical activity,randomized controlled trial topic,15,2,2
+physical activity,randomized controlled trials as topic,15,2,2
+randomized controlled trial,virtual reality,15,2,2
+randomized controlled trials as topic,cinahl,15,2,5
+sars-cov-2,public health,15,4,4
+scoping review,mental health,15,5,2
+social media,health literacy,15,4,4
+supply chain,innovation,15,3,3
+supply chain management,technology adoption,15,3,3
+sustainable development,green innovation,15,3,3
+sustainable development,supply chain management,15,3,3
+sustainable development,technology adoption,15,3,3
+telemedicine,conceptual framework,15,2,2
+telemedicine,thematic analysis,15,2,4
+aged 80 and over,depression,14,3,2
+aged 80 and over,health literacy,14,3,4
+anxiety disorder,china,14,2,3
+behavior change,conceptual framework,14,2,2
+behavior change,motivation,14,2,2
+behavior change,qualitative research,14,2,4
+chatgpt,medical information,14,1,4
+clinical decision making,machine learning,14,1,1
+clinical decision support system,machine learning,14,1,1
+clinical practice guideline,scoping review,14,1,5
+cognitive behavioral therapy,artificial intelligence,14,2,1
+data mining,decision support systems,14,1,1
+data privacy,qualitative research,14,1,4
+deep learning,natural language processing,14,1,1
+digital health,emotion,14,2,4
+digital transformation,supply chain,14,3,3
+digital transformation,sustainability,14,3,3
+digital transformation,technology adoption,14,3,3
+dynamic capabilities,digital transformation,14,3,3
+ehealth,quality of life,14,2,2
+europe,digital health,14,2,2
+evidence based practice,large language models,14,1,1
+generative artificial intelligence,language,14,1,1
+green innovation,esg performance,14,3,3
+green innovation,sustainability,14,3,3
+health behavior,exercise,14,2,2
+health care,qualitative research,14,1,4
+health care access,artificial intelligence,14,2,1
+health education,china,14,3,3
+internet,consultation,14,4,2
+internet,emotion,14,4,4
+internet,quality of life,14,4,2
+interpersonal communication,health literacy,14,4,4
+large language models,qualitative research,14,1,4
+longitudinal studies,mental health,14,3,2
+longitudinal studies,observational study,14,3,3
+longitudinal study,depression,14,3,2
+machine learning,decision support systems,14,1,1
+medical information,public health,14,4,4
+medical information,qualitative research,14,4,4
+medline,mhealth,14,5,2
+mental health,health promotion,14,2,2
+mental health,pandemics,14,2,4
+mental health,randomized controlled trials as topic,14,2,2
+mhealth,health behavior,14,2,2
+mobile health,behavior change,14,2,2
+mobile health,randomized controlled trial topic,14,2,2
+mobile phone,behavior change,14,2,2
+mobile phone,internet,14,2,4
+mobile phone,qualitative research,14,2,4
+mobile phone,united states,14,2,4
+psychology,covid-19,14,4,4
+quality of life,physical activity,14,2,2
+randomized controlled trial,behavior change,14,2,2
+randomized controlled trial,randomized controlled trial topic,14,2,2
+risk assessment,risk management,14,1,1
+sars-cov-2,depression,14,4,2
+sars-cov-2,machine learning,14,4,1
+sars-cov-2,qualitative research,14,4,4
+scoping review,data extraction,14,5,5
+scoping review,health care,14,5,1
+self-management,quality of life,14,2,2
+social media,behavior change,14,4,2
+social media,deep learning,14,4,1
+social media,epidemiology,14,4,4
+social media,social support,14,4,4
+supply chain management,artificial intelligence,14,3,1
+sustainable development,commerce,14,3,3
+sustainable development,performance,14,3,1
+technological development,china,14,3,3
+telehealth,cognitive behavioral therapy,14,2,2
+telehealth,thematic analysis,14,2,4
+telemedicine,motivation,14,2,2
+telemedicine,semi structured interview,14,2,4
+uncertainty,artificial intelligence,14,1,1
+united states,electronic health records,14,4,1
+united states,health care system,14,4,1
+aged 80 and over,machine learning,13,3,1
+aged 80 and over,mental health,13,3,2
+anxiety,randomized controlled trial topic,13,2,2
+anxiety,virtual reality,13,2,2
+artificial intelligence,public health,13,1,4
+behavior change,mental health,13,2,2
+clinical decision making,clinical practice,13,1,1
+clinical practice guideline,telemedicine,13,1,2
+cochrane library,randomized controlled trial topic,13,5,2
+cognitive behavioral therapy,randomized controlled trial topic,13,2,2
+data mining,machine learning,13,1,1
+data privacy,digital health,13,1,2
+data privacy,health care,13,1,1
+data privacy,privacy,13,1,1
+deep learning,china,13,1,3
+deep learning,decision support systems,13,1,1
+deep learning,risk assessment,13,1,1
+delivery of health care,qualitative research,13,1,4
+depression,health promotion,13,2,2
+depression,outcome assessment,13,2,2
+diabetes mellitus,artificial intelligence,13,2,1
+diagnostic accuracy,embase,13,1,5
+digital health,communication,13,2,4
+digital health,prospective studies,13,2,1
+digital health technology,embase,13,2,5
+digital technology,aged 80 and over,13,2,3
+digital technology,clinical practice,13,2,1
+digital technology,cognition,13,2,3
+digital technology,covid-19,13,2,4
+digital technology,smartphone,13,2,2
+economic and social effects,innovation,13,3,3
+ehealth,medline,13,2,5
+electronic health record,retrospective study,13,1,1
+exercise,china,13,2,3
+exercise,randomized controlled trial topic,13,2,2
+health behavior,china,13,2,3
+health care,clinical practice,13,1,1
+health care,covid-19,13,1,4
+health care,generative artificial intelligence,13,1,1
+health care,health care system,13,1,1
+health care delivery,clinical practice,13,1,1
+health care delivery,covid-19,13,1,4
+health survey,sars-cov-2,13,4,4
+internet,caregiver,13,4,2
+internet,epidemiology,13,4,4
+internet,health care access,13,4,2
+internet,health promotion,13,4,2
+internet,pandemics,13,4,4
+internet,privacy,13,4,1
+interpersonal communication,mental health,13,4,2
+interpersonal communication,sars-cov-2,13,4,4
+knowledge,qualitative research,13,3,4
+machine learning,generative artificial intelligence,13,1,1
+machine learning,language,13,1,1
+manufacturing,technology adoption,13,3,3
+medline,digital technology,13,5,2
+mental health,mobile application,13,2,2
+mobile applications,digital technology,13,2,2
+mobile applications,internet,13,2,4
+mobile health,qualitative research,13,2,4
+mobile phone,mobile application,13,2,2
+outcome assessment,artificial intelligence,13,2,1
+outcome assessment,digital health,13,2,2
+patient care,health care delivery,13,1,1
+primary health care,artificial intelligence,13,2,1
+prisma,embase,13,5,5
+psychology,generative artificial intelligence,13,4,1
+randomized controlled trial,outcome assessment,13,2,2
+randomized controlled trial,self care,13,2,2
+randomized controlled trial,telehealth,13,2,2
+randomized controlled trials as topic,virtual reality,13,2,2
+sales,artificial intelligence,13,6,1
+scoping review,cochrane library,13,5,5
+scoping review,internet,13,5,4
+semi structured interview,artificial intelligence,13,4,1
+semi structured interview,content analysis,13,4,4
+sentiment analysis,machine learning,13,4,1
+smartphone,exercise,13,2,2
+social media,health behavior,13,4,2
+social media,qualitative analysis,13,4,4
+social media,telemedicine,13,4,2
+sustainability,china,13,3,3
+technological development,digital transformation,13,3,3
+technological development,technology adoption,13,3,3
+telehealth,depression,13,2,2
+telehealth,health care,13,2,1
+telehealth,pandemics,13,2,4
+telehealth,randomized controlled trials as topic,13,2,2
+telemedicine,physician,13,2,1
+united states,health care access,13,4,2
+united states,large language models,13,4,1
+united states,mobile applications,13,4,2
+united states,observational study,13,4,3
+age,china,12,2,3
+aged 80 and over,longitudinal studies,12,3,3
+aged 80 and over,quality of life,12,3,2
+anxiety,cognition,12,2,3
+anxiety,patient satisfaction,12,2,2
+artificial intelligence,risk management,12,1,1
+artificial intelligence,virtual reality,12,1,2
+behavior change,randomized controlled trial topic,12,2,2
+benchmarking,machine learning,12,1,1
+caregiver,content analysis,12,2,4
+chronic disease,health literacy,12,4,4
+chronic disease,qualitative research,12,4,4
+clinical decision support system,qualitative research,12,1,4
+clinical practice,health care system,12,1,1
+cognition,depression,12,3,2
+competition,artificial intelligence,12,3,1
+consultation,china,12,2,3
+covid-19,content analysis,12,4,4
+covid-19,emotion,12,4,4
+covid-19,language,12,4,1
+data mining,natural language processing,12,1,1
+data privacy,telemedicine,12,1,2
+depression,embase,12,2,5
+depression,generative artificial intelligence,12,2,1
+depression,observational study,12,2,3
+digital health,united kingdom,12,2,1
+digital technology,chronic disease,12,2,4
+digital technology,delivery of health care,12,2,1
+ehealth,depression,12,2,2
+electronic health records,clinical practice,12,1,1
+emotion,china,12,4,3
+generative artificial intelligence,china,12,1,3
+health care access,covid-19,12,2,4
+health care system,covid-19,12,1,4
+health survey,artificial intelligence,12,4,1
+health survey,china,12,4,3
+innovation,commerce,12,3,3
+large language models,algorithm,12,1,1
+large language models,communication,12,1,4
+large language models,content analysis,12,1,4
+longitudinal study,china,12,3,3
+mental health,content analysis,12,2,4
+mhealth,age,12,2,2
+mobile applications,china,12,2,3
+mobile applications,cognitive behavioral therapy,12,2,2
+mobile applications,content analysis,12,2,4
+patents and inventions,artificial intelligence,12,3,1
+preferred reporting items for systematic reviews and meta-analyses,clinical practice guideline,12,5,1
+primary health care,covid-19,12,2,4
+qualitative analysis,content analysis,12,4,4
+sars-cov-2,china,12,4,3
+sars-cov-2,communication,12,4,4
+sentiment analysis,artificial intelligence,12,4,1
+sentiment analysis,covid-19,12,4,4
+social media,chatgpt,12,4,1
+telehealth,clinical practice,12,2,1

@@ -1,0 +1,33 @@
+{
+  "source": "/Users/mac/computerscience/23实证选题探索/T15/data_fill/data_orgin/tianyancha_count_records_2026-06-30_958.csv",
+  "main": "/Users/mac/computerscience/23实证选题探索/T15/data_fill/OPC暴露强度DID_空取数模板.csv",
+  "method": "深圳-租赁业 = 深圳-(租赁业，咨询与调查) - 深圳-咨询与调查, same year_month and same target column",
+  "stats": {
+    "filled_all_llc_new": 61,
+    "filled_opc_new": 63,
+    "skip_missing_consult": 1,
+    "already_same_opc_new": 1
+  },
+  "derived_rows": 125,
+  "report_csv": "/Users/mac/computerscience/23实证选题探索/T15/data_fill/data_orgin/derived_租赁业_from_租赁业咨询与调查_minus_咨询与调查_20260630.csv",
+  "skipped": [
+    {
+      "year_month": "2022-06",
+      "column": "all_llc_new",
+      "reason": "missing_consult",
+      "combo_total": 839
+    }
+  ],
+  "missing_after": {
+    "opc_new": [
+      "2022-07"
+    ],
+    "all_llc_new": [
+      "2022-06",
+      "2023-12",
+      "2025-01",
+      "2026-03"
+    ]
+  },
+  "main_rows": 8710
+}

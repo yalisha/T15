@@ -1,0 +1,26 @@
+[
+  {
+    "state": "ok",
+    "message": "",
+    "special": "",
+    "vipMessage": "",
+    "isLogin": 0,
+    "errorCode": 0,
+    "data": {
+      "realTotal": 0,
+      "totalPage": 0,
+      "totalStr": "0",
+      "resultCount": 0,
+      "sessionId": null,
+      "sessionType": null,
+      "hasRight": 1,
+      "modelJson": null,
+      "requiredRight": null,
+      "items": [],
+      "newlyCompanyInfo": null,
+      "filters": [],
+      "rightsInfo": null,
+      "emptyResultInfo": null
+    }
+  }
+]

@@ -1,0 +1,155 @@
+keyword,frequency,weighted_degree,degree,community
+artificial intelligence,1100,3653,118,1
+digital health,540,3184,99,2
+china,531,1039,48,3
+machine learning,454,941,35,1
+telemedicine,449,2695,80,2
+digital transformation,408,255,13,3
+innovation,377,521,20,3
+social media,370,1006,38,4
+internet,338,1170,50,4
+financing constraints,313,71,3,3
+large language models,278,863,28,1
+covid-19,277,1073,36,4
+green innovation,264,143,8,3
+sustainable development,257,377,15,3
+qualitative research,239,963,44,4
+mental health,237,977,39,2
+deep learning,222,367,13,1
+depression,219,1030,37,2
+mobile applications,192,788,25,2
+united states,192,449,22,4
+randomized controlled trial,186,556,24,2
+health care,184,398,18,1
+mhealth,179,795,25,2
+digital technology,177,468,23,2
+generative artificial intelligence,177,317,11,1
+esg performance,175,30,2,3
+telehealth,174,714,27,2
+sustainability,171,176,7,3
+technology adoption,162,187,9,3
+quality of life,151,503,23,2
+sars-cov-2,150,681,20,4
+electronic health record,149,303,11,1
+psychology,149,319,14,4
+anxiety,141,523,19,2
+scoping review,136,394,19,5
+language,135,353,10,1
+mobile health,132,506,16,2
+medical information,131,370,15,4
+mobile phone,127,389,17,2
+natural language processing,126,296,11,1
+content analysis,123,264,14,4
+electronic health records,123,254,10,1
+cognition,122,163,10,3
+exercise,122,384,18,2
+learning systems,122,158,4,1
+health literacy,121,273,11,4
+health care delivery,119,394,16,1
+investments,119,144,7,3
+performance,119,38,2,1
+chatgpt,115,323,9,1
+clinical practice,113,257,14,1
+interpersonal communication,112,271,12,4
+ehealth,106,263,10,2
+behavior change,104,350,19,2
+conceptual framework,103,82,4,2
+aged 80 and over,102,264,15,3
+embase,102,451,17,5
+medline,102,393,15,5
+risk assessment,102,114,5,1
+virtual reality,102,53,4,2
+supply chain,101,114,6,3
+algorithm,99,114,4,1
+health care system,99,232,11,1
+technological development,98,99,5,3
+digital health technology,97,190,6,2
+observational study,96,150,9,3
+information processing,94,81,4,4
+knowledge,94,50,3,3
+carbon emissions,93,21,1,3
+pandemics,93,389,11,4
+technological innovation,93,16,1,3
+delivery of health care,92,253,8,1
+trust,92,59,2,1
+economics,91,63,3,3
+randomized controlled trials as topic,91,355,16,2
+commerce,90,60,4,3
+chronic disease,89,176,9,4
+caregiver,88,111,6,2
+physical activity,87,200,9,2
+smartphone,87,279,12,2
+competition,86,51,3,3
+data mining,86,98,6,1
+evidence based practice,86,98,5,1
+retrospective study,85,126,7,1
+dynamic capabilities,84,14,1,3
+economic and social effects,84,58,3,3
+public health,84,121,7,4
+thematic analysis,84,149,8,4
+cochrane library,83,293,11,5
+cognitive behavioral therapy,83,288,14,2
+health promotion,83,203,11,2
+qualitative analysis,83,106,6,4
+sales,83,35,2,6
+diagnostic accuracy,82,140,5,1
+health care access,82,192,9,2
+anxiety disorder,81,235,9,2
+physician,80,80,4,1
+randomized controlled trial topic,80,282,16,2
+communication,79,179,9,4
+decision support systems,79,104,5,1
+digital technologies,79,51,3,3
+motivation,79,59,4,2
+emotion,78,134,8,4
+health survey,78,153,9,4
+longitudinal studies,78,151,7,3
+clinical practice guideline,77,109,6,1
+pandemic,77,272,7,4
+older adults,76,90,4,3
+privacy,76,68,4,1
+clinical decision making,75,88,5,1
+data privacy,74,99,6,1
+health behavior,74,151,8,2
+longitudinal study,74,114,5,3
+social support,74,75,4,4
+e-commerce,73,22,1,6
+risk management,73,26,2,1
+age,72,65,4,2
+germany,72,38,2,2
+diabetes mellitus,71,73,4,2
+epidemiology,71,163,7,4
+clinical decision support system,69,71,3,1
+manufacturing,69,55,3,3
+uncertainty,69,14,1,1
+mobile application,68,235,9,2
+quality control,68,18,1,1
+cinahl,67,199,8,5
+self care,67,125,6,2
+consultation,66,91,5,2
+patient care,66,69,4,1
+patient satisfaction,66,53,3,2
+prospective studies,66,29,2,1
+perception,65,37,2,1
+sustainable development goals,65,70,3,3
+united kingdom,65,30,2,1
+engineering research,64,23,1,3
+forecasting,64,33,2,1
+primary health care,64,94,5,2
+prisma,64,85,5,5
+supply chain management,64,112,6,3
+automation,63,34,1,1
+digitization,63,67,4,3
+prediction,62,54,2,1
+data extraction,61,54,3,5
+efficiency,61,19,1,1
+outcome assessment,61,71,5,2
+preferred reporting items for systematic reviews and meta-analyses,61,143,7,5
+sentiment analysis,61,68,4,4
+benchmarking,60,55,3,1
+europe,60,14,1,2
+health education,60,66,4,3
+patents and inventions,60,38,2,3
+self-management,60,123,6,2
+supply chain resilience,60,34,2,3
+semi structured interview,59,96,5,4

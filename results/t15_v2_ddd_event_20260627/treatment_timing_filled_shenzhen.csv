@@ -1,0 +1,7 @@
+﻿city,district,csv_role,assigned_status,post_start_month,evidence,confidence,source_url,note,complete_months,first_month,last_month
+深圳,南山区,treated,treated,2025-03,2024-06只是人工智能场景应用“揭榜挂帅”项目建议征集和25个征集方向；正式2025年人工智能场景应用示范“揭榜挂帅”项目榜单首批于2025-03-26发布，10项榜单需求。,medium_high,https://www.szns.gov.cn/xxgk/qzfxxgkml/tzgg/content/post_12089320.html,揭榜挂帅多批；②列可搬Day1已有数据,29,2024-01,2026-05
+深圳,宝安区,control,control,,2025-11-30前海-宝安“宝景创享”发布机会/能力清单，超500项，但为混合场景且非纯AI区级清单；主回归按control。,medium,https://fgw.sz.gov.cn/ztzl/qtztzl/szscjmyjjfzzhfwpt/xwdt/cyfz/content/post_12549920.html,"宝景创享混合口径,区级正式AI清单弱",29,2024-01,2026-05
+深圳,福田区,control,control,,2025-02-26发布的是梅林街道首批24个“AI+城市治理”场景，属于街道/平台试点，不是全区正式AI清单；主回归按control，敏感性需留意2025后污染。,medium,https://www.szft.gov.cn/ftxx/xwdt/tpxw/content/post_12049147.html,"仅街道级,无区县正式清单;软件活跃",29,2024-01,2026-05
+深圳,罗湖区,control,control,,2024年计划执行报告提及发布49类“AI+”大模型应用场景，但目前缺首次正式发布页、完整清单和精确月份；主回归暂按control，另跑no_luohu敏感性。,low,https://www.szlh.gov.cn/zwfw/yshj/cyghhbj/content/post_12063509.html,"仅工作总结提及,无首批正式清单",29,2024-01,2026-05
+深圳,龙华区,treated,treated,2026-01,龙华区2026年第一批应用场景项目清单于2026-01-29发布，需求清单90项、能力清单60项；但口径是混合应用场景，不是纯AI，且样本只剩2026-01至2026-05短post。,medium_low,https://www.szlhq.gov.cn/lhtztgqyfwzx/gkmlpt/content/12/12623/post_12623917.html,2026应用场景清单,29,2024-01,2026-05
+深圳,龙岗区,treated,treated,2024-07,区政府2024-07-03落款行动方案附件发布首批龙岗区“城市+AI”应用场景推进清单，40个场景；网页发布时间2024-07-11，月度处理按落款/清单月2024-07。,high,https://www.lg.gov.cn/xxgk/zwgk/tzgg/content/post_11419824.html,城市+AI两批,29,2024-01,2026-05

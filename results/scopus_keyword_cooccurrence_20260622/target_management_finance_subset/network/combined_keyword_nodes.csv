@@ -1,0 +1,161 @@
+keyword,frequency,weighted_degree,degree,community
+artificial intelligence,499,1110,99,2
+digital transformation,369,540,69,1
+innovation,362,1049,81,4
+financing constraints,312,277,33,1
+china,302,720,78,1
+green innovation,258,334,35,1
+sustainable development,233,768,68,3
+corporate governance,175,79,14,1
+esg performance,172,76,9,1
+esg,164,89,16,1
+sustainability,160,412,39,3
+machine learning,151,149,18,2
+technology adoption,144,349,38,5
+digital finance,142,34,6,1
+digital economy,132,49,9,1
+information asymmetry,121,44,6,1
+green finance,113,54,10,1
+investments,112,360,41,3
+social media,111,64,7,2
+fintech,104,64,12,1
+climate change,102,62,10,1
+performance,101,128,19,3
+corporate social responsibility,99,94,19,1
+supply chain,99,224,22,5
+technological development,98,230,25,4
+total factor productivity,94,48,7,1
+climate risk,92,29,5,1
+carbon emissions,90,86,13,1
+technological innovation,90,93,13,4
+corporate innovation,86,30,5,1
+commerce,82,183,26,3
+competition,80,210,32,4
+dynamic capabilities,80,140,21,5
+sales,75,100,12,5
+economic and social effects,74,184,23,3
+environmental regulation,74,28,6,1
+generative artificial intelligence,73,76,8,2
+digital inclusive finance,70,10,2,1
+emerging markets,69,39,8,3
+deep learning,68,65,9,2
+difference-in-differences,68,17,3,1
+digital technologies,68,174,23,5
+blockchain,67,111,18,5
+investment efficiency,66,16,2,1
+knowledge management,66,112,14,4
+manufacturing,66,183,22,5
+economics,65,136,17,3
+engineering research,63,161,25,4
+human capital,63,29,5,1
+large language models,63,58,7,2
+sustainable development goals,62,136,16,3
+uncertainty,62,29,4,2
+supply chain management,61,227,23,5
+economic growth,60,26,5,3
+learning systems,60,138,15,2
+patents and inventions,60,136,16,4
+supply chain resilience,60,87,11,5
+risk management,59,27,3,2
+digitization,58,205,27,5
+e-commerce,58,73,11,5
+covid-19,57,8,2,3
+cryptocurrency,57,16,3,5
+risk-taking,57,15,2,1
+digitalization,56,47,8,5
+green development,56,155,15,1
+investor sentiment,55,5,1,7
+information transparency,54,11,2,1
+corporate financialization,53,7,1,1
+green economy,53,161,15,1
+financial stability,52,9,2,1
+supply chain finance,52,13,2,1
+decision support systems,50,96,11,2
+firm performance,50,13,3,1
+public policy,50,127,17,3
+earnings management,49,5,1,1
+corporates,48,125,20,1
+employment,48,57,10,2
+firm value,48,14,3,1
+panel data,48,91,14,1
+small and medium-sized enterprises,48,48,8,4
+stock price crash risk,48,4,1,1
+circular economy,47,121,16,3
+greenwashing,47,11,2,1
+internal control,47,5,1,1
+knowledge transfer,47,54,5,4
+metaverse,47,34,5,5
+green bonds,46,10,2,6
+information and communication technology,46,111,16,5
+data mining,45,64,9,2
+financial development,45,16,4,1
+ecosystems,44,102,17,3
+health care,44,53,8,2
+social networking online,44,63,7,2
+technological forecasting,44,88,12,4
+information management,43,60,12,3
+textual analysis,43,5,1,2
+decision theory,42,61,9,2
+green total factor productivity,42,10,2,1
+systemic risk,42,5,1,1
+asset pricing,41,12,2,2
+financial performance,41,4,1,1
+knowledge,41,57,6,4
+media attention,41,18,3,1
+efficiency,40,61,12,5
+environmental performance,40,22,5,6
+financial markets,40,28,4,3
+spillover effect,40,17,3,4
+digital platforms,39,40,9,3
+heterogeneity,39,27,5,1
+moderating effect,39,4,1,2
+agency costs,38,24,4,1
+governance,38,18,3,3
+risk assessment,38,46,6,2
+decentralized finance,37,59,10,4
+entrepreneurship,37,22,3,4
+financial inclusion,37,14,2,1
+forecasting,37,27,5,2
+investment,37,52,8,4
+signaling theory,37,4,1,2
+trade credit,37,9,2,1
+trust,37,15,2,2
+finance,35,33,6,4
+government subsidies,35,16,3,1
+information systems,35,36,6,2
+mixed method,35,25,4,4
+sustainable finance,35,11,2,6
+united states,35,35,5,4
+'current,34,33,6,4
+condition,34,18,4,2
+market competition,34,4,1,1
+small and medium-sized enterprise,34,79,11,4
+transparency,34,17,3,2
+case-studies,33,29,6,2
+consumer behavior,33,21,3,5
+consumption behavior,33,58,9,5
+corporate risk-taking,33,4,1,1
+green technological innovation,33,15,3,1
+stakeholder,33,42,5,3
+topic modeling,33,15,2,2
+business models,32,37,8,3
+corporate strategy,32,88,15,1
+entrepreneur,32,43,6,4
+fsqca,32,18,2,4
+virtual reality,32,20,3,5
+digital government,31,15,3,1
+economic analysis,31,46,8,3
+energy efficiency,31,28,6,1
+environmental information disclosure,31,12,2,1
+human resource management,31,28,6,3
+india,31,5,1,5
+industrial technology,31,52,7,5
+investor attention,31,5,1,7
+manufacturing firms,31,30,4,5
+regression analysis,31,26,4,2
+automation,30,27,4,2
+crowdfunding,30,31,5,3
+environmental economics,30,104,15,1
+fuzzy set qualitative comparative analysis,30,41,7,4
+organizational resilience,30,13,3,5
+profitability,30,19,3,3

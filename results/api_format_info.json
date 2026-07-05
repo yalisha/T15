@@ -1,0 +1,18 @@
+{
+  "data_keys": [
+    "realTotal",
+    "totalPage",
+    "totalStr",
+    "resultCount",
+    "sessionId",
+    "sessionType",
+    "hasRight",
+    "modelJson",
+    "requiredRight",
+    "items",
+    "newlyCompanyInfo",
+    "filters",
+    "rightsInfo",
+    "emptyResultInfo"
+  ]
+}

@@ -1,0 +1,3579 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d3" for="edge" attr.name="weight" attr.type="long" />
+  <key id="d2" for="node" attr.name="weighted_degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="community" attr.type="long" />
+  <key id="d0" for="node" attr.name="frequency" attr.type="long" />
+  <graph edgedefault="undirected">
+    <node id="topic modeling">
+      <data key="d0">19</data>
+      <data key="d1">2</data>
+      <data key="d2">3</data>
+    </node>
+    <node id="textual analysis">
+      <data key="d0">43</data>
+      <data key="d1">2</data>
+      <data key="d2">24</data>
+    </node>
+    <node id="information disclosure quality">
+      <data key="d0">22</data>
+      <data key="d1">5</data>
+      <data key="d2">8</data>
+    </node>
+    <node id="risk spillover">
+      <data key="d0">19</data>
+      <data key="d1">3</data>
+      <data key="d2">4</data>
+    </node>
+    <node id="media attention">
+      <data key="d0">41</data>
+      <data key="d1">1</data>
+      <data key="d2">31</data>
+    </node>
+    <node id="digitalization">
+      <data key="d0">52</data>
+      <data key="d1">4</data>
+      <data key="d2">35</data>
+    </node>
+    <node id="connectedness">
+      <data key="d0">23</data>
+      <data key="d1">2</data>
+      <data key="d2">3</data>
+    </node>
+    <node id="internal control">
+      <data key="d0">47</data>
+      <data key="d1">5</data>
+      <data key="d2">46</data>
+    </node>
+    <node id="threshold effect">
+      <data key="d0">22</data>
+      <data key="d1">6</data>
+      <data key="d2">3</data>
+    </node>
+    <node id="financing constraint">
+      <data key="d0">34</data>
+      <data key="d1">1</data>
+      <data key="d2">23</data>
+    </node>
+    <node id="green investment">
+      <data key="d0">21</data>
+      <data key="d1">3</data>
+      <data key="d2">12</data>
+    </node>
+    <node id="government subsidies">
+      <data key="d0">33</data>
+      <data key="d1">1</data>
+      <data key="d2">22</data>
+    </node>
+    <node id="performance">
+      <data key="d0">24</data>
+      <data key="d1">5</data>
+      <data key="d2">4</data>
+    </node>
+    <node id="audit quality">
+      <data key="d0">26</data>
+      <data key="d1">5</data>
+      <data key="d2">10</data>
+    </node>
+    <node id="regional heterogeneity">
+      <data key="d0">22</data>
+      <data key="d1">3</data>
+      <data key="d2">17</data>
+    </node>
+    <node id="default risk">
+      <data key="d0">21</data>
+      <data key="d1">2</data>
+      <data key="d2">11</data>
+    </node>
+    <node id="volatility">
+      <data key="d0">24</data>
+      <data key="d1">2</data>
+      <data key="d2">13</data>
+    </node>
+    <node id="esg disclosure">
+      <data key="d0">24</data>
+      <data key="d1">5</data>
+      <data key="d2">6</data>
+    </node>
+    <node id="machine learning">
+      <data key="d0">121</data>
+      <data key="d1">2</data>
+      <data key="d2">73</data>
+    </node>
+    <node id="green finance">
+      <data key="d0">113</data>
+      <data key="d1">3</data>
+      <data key="d2">98</data>
+    </node>
+    <node id="investment efficiency">
+      <data key="d0">66</data>
+      <data key="d1">5</data>
+      <data key="d2">40</data>
+    </node>
+    <node id="volatility forecasting">
+      <data key="d0">20</data>
+      <data key="d1">2</data>
+      <data key="d2">2</data>
+    </node>
+    <node id="corporate social responsibility">
+      <data key="d0">89</data>
+      <data key="d1">5</data>
+      <data key="d2">46</data>
+    </node>
+    <node id="firm value">
+      <data key="d0">47</data>
+      <data key="d1">5</data>
+      <data key="d2">34</data>
+    </node>
+    <node id="transparency">
+      <data key="d0">27</data>
+      <data key="d1">4</data>
+      <data key="d2">12</data>
+    </node>
+    <node id="artificial intelligence">
+      <data key="d0">334</data>
+      <data key="d1">4</data>
+      <data key="d2">258</data>
+    </node>
+    <node id="asset pricing">
+      <data key="d0">41</data>
+      <data key="d1">2</data>
+      <data key="d2">20</data>
+    </node>
+    <node id="information transparency">
+      <data key="d0">54</data>
+      <data key="d1">5</data>
+      <data key="d2">41</data>
+    </node>
+    <node id="green total factor productivity">
+      <data key="d0">42</data>
+      <data key="d1">3</data>
+      <data key="d2">34</data>
+    </node>
+    <node id="heterogeneity">
+      <data key="d0">27</data>
+      <data key="d1">1</data>
+      <data key="d2">8</data>
+    </node>
+    <node id="metaverse">
+      <data key="d0">42</data>
+      <data key="d1">4</data>
+      <data key="d2">6</data>
+    </node>
+    <node id="supply chain finance">
+      <data key="d0">52</data>
+      <data key="d1">1</data>
+      <data key="d2">30</data>
+    </node>
+    <node id="environmental regulation">
+      <data key="d0">74</data>
+      <data key="d1">3</data>
+      <data key="d2">59</data>
+    </node>
+    <node id="institutional quality">
+      <data key="d0">19</data>
+      <data key="d1">1</data>
+      <data key="d2">2</data>
+    </node>
+    <node id="financial development">
+      <data key="d0">44</data>
+      <data key="d1">3</data>
+      <data key="d2">19</data>
+    </node>
+    <node id="fsqca">
+      <data key="d0">32</data>
+      <data key="d1">4</data>
+      <data key="d2">8</data>
+    </node>
+    <node id="sustainable development goals">
+      <data key="d0">24</data>
+      <data key="d1">4</data>
+      <data key="d2">21</data>
+    </node>
+    <node id="analyst coverage">
+      <data key="d0">19</data>
+      <data key="d1">5</data>
+      <data key="d2">22</data>
+    </node>
+    <node id="analyst attention">
+      <data key="d0">22</data>
+      <data key="d1">5</data>
+      <data key="d2">28</data>
+    </node>
+    <node id="corporate innovation">
+      <data key="d0">81</data>
+      <data key="d1">1</data>
+      <data key="d2">55</data>
+    </node>
+    <node id="circular economy">
+      <data key="d0">31</data>
+      <data key="d1">4</data>
+      <data key="d2">15</data>
+    </node>
+    <node id="capital structure">
+      <data key="d0">25</data>
+      <data key="d1">4</data>
+      <data key="d2">2</data>
+    </node>
+    <node id="green technological innovation">
+      <data key="d0">33</data>
+      <data key="d1">3</data>
+      <data key="d2">28</data>
+    </node>
+    <node id="sustainability">
+      <data key="d0">102</data>
+      <data key="d1">4</data>
+      <data key="d2">106</data>
+    </node>
+    <node id="cash holdings">
+      <data key="d0">35</data>
+      <data key="d1">2</data>
+      <data key="d2">14</data>
+    </node>
+    <node id="operational efficiency">
+      <data key="d0">21</data>
+      <data key="d1">5</data>
+      <data key="d2">9</data>
+    </node>
+    <node id="technology adoption">
+      <data key="d0">29</data>
+      <data key="d1">4</data>
+      <data key="d2">13</data>
+    </node>
+    <node id="total factor productivity">
+      <data key="d0">87</data>
+      <data key="d1">1</data>
+      <data key="d2">49</data>
+    </node>
+    <node id="corporate green innovation">
+      <data key="d0">26</data>
+      <data key="d1">1</data>
+      <data key="d2">15</data>
+    </node>
+    <node id="digital government">
+      <data key="d0">31</data>
+      <data key="d1">1</data>
+      <data key="d2">16</data>
+    </node>
+    <node id="foreign direct investment">
+      <data key="d0">34</data>
+      <data key="d1">3</data>
+      <data key="d2">4</data>
+    </node>
+    <node id="corporate governance">
+      <data key="d0">174</data>
+      <data key="d1">5</data>
+      <data key="d2">133</data>
+    </node>
+    <node id="social media">
+      <data key="d0">73</data>
+      <data key="d1">2</data>
+      <data key="d2">21</data>
+    </node>
+    <node id="investor attention">
+      <data key="d0">31</data>
+      <data key="d1">2</data>
+      <data key="d2">13</data>
+    </node>
+    <node id="information disclosure">
+      <data key="d0">44</data>
+      <data key="d1">5</data>
+      <data key="d2">21</data>
+    </node>
+    <node id="digital technologies">
+      <data key="d0">21</data>
+      <data key="d1">4</data>
+      <data key="d2">7</data>
+    </node>
+    <node id="information asymmetry">
+      <data key="d0">109</data>
+      <data key="d1">5</data>
+      <data key="d2">75</data>
+    </node>
+    <node id="entrepreneurship">
+      <data key="d0">37</data>
+      <data key="d1">4</data>
+      <data key="d2">15</data>
+    </node>
+    <node id="environmental performance">
+      <data key="d0">37</data>
+      <data key="d1">3</data>
+      <data key="d2">34</data>
+    </node>
+    <node id="intellectual property protection">
+      <data key="d0">28</data>
+      <data key="d1">1</data>
+      <data key="d2">17</data>
+    </node>
+    <node id="dynamic capabilities">
+      <data key="d0">57</data>
+      <data key="d1">4</data>
+      <data key="d2">31</data>
+    </node>
+    <node id="green technology innovation">
+      <data key="d0">45</data>
+      <data key="d1">3</data>
+      <data key="d2">21</data>
+    </node>
+    <node id="new quality productivity">
+      <data key="d0">19</data>
+      <data key="d1">1</data>
+      <data key="d2">8</data>
+    </node>
+    <node id="financial markets">
+      <data key="d0">23</data>
+      <data key="d1">2</data>
+      <data key="d2">7</data>
+    </node>
+    <node id="financial technology">
+      <data key="d0">25</data>
+      <data key="d1">2</data>
+      <data key="d2">4</data>
+    </node>
+    <node id="systemic risk">
+      <data key="d0">42</data>
+      <data key="d1">3</data>
+      <data key="d2">11</data>
+    </node>
+    <node id="innovation">
+      <data key="d0">143</data>
+      <data key="d1">4</data>
+      <data key="d2">89</data>
+    </node>
+    <node id="financial literacy">
+      <data key="d0">52</data>
+      <data key="d1">6</data>
+      <data key="d2">7</data>
+    </node>
+    <node id="political connections">
+      <data key="d0">20</data>
+      <data key="d1">3</data>
+      <data key="d2">4</data>
+    </node>
+    <node id="greenwashing">
+      <data key="d0">46</data>
+      <data key="d1">5</data>
+      <data key="d2">40</data>
+    </node>
+    <node id="trust">
+      <data key="d0">37</data>
+      <data key="d1">4</data>
+      <data key="d2">11</data>
+    </node>
+    <node id="family firms">
+      <data key="d0">20</data>
+      <data key="d1">5</data>
+      <data key="d2">6</data>
+    </node>
+    <node id="energy transition">
+      <data key="d0">26</data>
+      <data key="d1">3</data>
+      <data key="d2">14</data>
+    </node>
+    <node id="esg performance">
+      <data key="d0">172</data>
+      <data key="d1">1</data>
+      <data key="d2">155</data>
+    </node>
+    <node id="supply chain">
+      <data key="d0">48</data>
+      <data key="d1">1</data>
+      <data key="d2">37</data>
+    </node>
+    <node id="r and d investment">
+      <data key="d0">38</data>
+      <data key="d1">1</data>
+      <data key="d2">29</data>
+    </node>
+    <node id="economic policy uncertainty">
+      <data key="d0">60</data>
+      <data key="d1">3</data>
+      <data key="d2">27</data>
+    </node>
+    <node id="monetary policy">
+      <data key="d0">47</data>
+      <data key="d1">3</data>
+      <data key="d2">3</data>
+    </node>
+    <node id="difference-in-differences">
+      <data key="d0">53</data>
+      <data key="d1">5</data>
+      <data key="d2">27</data>
+    </node>
+    <node id="signaling theory">
+      <data key="d0">31</data>
+      <data key="d1">2</data>
+      <data key="d2">7</data>
+    </node>
+    <node id="stock market">
+      <data key="d0">22</data>
+      <data key="d1">2</data>
+      <data key="d2">6</data>
+    </node>
+    <node id="earnings management">
+      <data key="d0">49</data>
+      <data key="d1">5</data>
+      <data key="d2">21</data>
+    </node>
+    <node id="green innovation">
+      <data key="d0">242</data>
+      <data key="d1">1</data>
+      <data key="d2">266</data>
+    </node>
+    <node id="financial risk">
+      <data key="d0">22</data>
+      <data key="d1">3</data>
+      <data key="d2">4</data>
+    </node>
+    <node id="financialization">
+      <data key="d0">20</data>
+      <data key="d1">6</data>
+      <data key="d2">6</data>
+    </node>
+    <node id="digital innovation">
+      <data key="d0">25</data>
+      <data key="d1">4</data>
+      <data key="d2">7</data>
+    </node>
+    <node id="small and medium-sized enterprises">
+      <data key="d0">48</data>
+      <data key="d1">4</data>
+      <data key="d2">33</data>
+    </node>
+    <node id="firm performance">
+      <data key="d0">45</data>
+      <data key="d1">5</data>
+      <data key="d2">25</data>
+    </node>
+    <node id="social responsibility">
+      <data key="d0">20</data>
+      <data key="d1">1</data>
+      <data key="d2">4</data>
+    </node>
+    <node id="financial regulation">
+      <data key="d0">34</data>
+      <data key="d1">6</data>
+      <data key="d2">7</data>
+    </node>
+    <node id="climate change">
+      <data key="d0">88</data>
+      <data key="d1">3</data>
+      <data key="d2">50</data>
+    </node>
+    <node id="stock price crash risk">
+      <data key="d0">48</data>
+      <data key="d1">5</data>
+      <data key="d2">27</data>
+    </node>
+    <node id="venture capital">
+      <data key="d0">20</data>
+      <data key="d1">4</data>
+      <data key="d2">4</data>
+    </node>
+    <node id="climate risk">
+      <data key="d0">91</data>
+      <data key="d1">2</data>
+      <data key="d2">62</data>
+    </node>
+    <node id="organizational resilience">
+      <data key="d0">29</data>
+      <data key="d1">4</data>
+      <data key="d2">21</data>
+    </node>
+    <node id="digital infrastructure">
+      <data key="d0">27</data>
+      <data key="d1">1</data>
+      <data key="d2">6</data>
+    </node>
+    <node id="environmental information disclosure">
+      <data key="d0">31</data>
+      <data key="d1">1</data>
+      <data key="d2">30</data>
+    </node>
+    <node id="stock returns">
+      <data key="d0">30</data>
+      <data key="d1">2</data>
+      <data key="d2">11</data>
+    </node>
+    <node id="energy efficiency">
+      <data key="d0">24</data>
+      <data key="d1">6</data>
+      <data key="d2">15</data>
+    </node>
+    <node id="china">
+      <data key="d0">168</data>
+      <data key="d1">5</data>
+      <data key="d2">101</data>
+    </node>
+    <node id="human capital">
+      <data key="d0">56</data>
+      <data key="d1">1</data>
+      <data key="d2">46</data>
+    </node>
+    <node id="resilience">
+      <data key="d0">20</data>
+      <data key="d1">2</data>
+      <data key="d2">7</data>
+    </node>
+    <node id="quantile regression">
+      <data key="d0">21</data>
+      <data key="d1">6</data>
+      <data key="d2">5</data>
+    </node>
+    <node id="financial performance">
+      <data key="d0">39</data>
+      <data key="d1">1</data>
+      <data key="d2">15</data>
+    </node>
+    <node id="cryptocurrency">
+      <data key="d0">56</data>
+      <data key="d1">2</data>
+      <data key="d2">28</data>
+    </node>
+    <node id="esg">
+      <data key="d0">164</data>
+      <data key="d1">2</data>
+      <data key="d2">145</data>
+    </node>
+    <node id="digital finance">
+      <data key="d0">142</data>
+      <data key="d1">6</data>
+      <data key="d2">73</data>
+    </node>
+    <node id="diversification">
+      <data key="d0">21</data>
+      <data key="d1">2</data>
+      <data key="d2">3</data>
+    </node>
+    <node id="event study">
+      <data key="d0">52</data>
+      <data key="d1">3</data>
+      <data key="d2">25</data>
+    </node>
+    <node id="risk management">
+      <data key="d0">36</data>
+      <data key="d1">2</data>
+      <data key="d2">12</data>
+    </node>
+    <node id="credit risk">
+      <data key="d0">35</data>
+      <data key="d1">3</data>
+      <data key="d2">3</data>
+    </node>
+    <node id="financial inclusion">
+      <data key="d0">37</data>
+      <data key="d1">6</data>
+      <data key="d2">20</data>
+    </node>
+    <node id="business environment">
+      <data key="d0">22</data>
+      <data key="d1">1</data>
+      <data key="d2">7</data>
+    </node>
+    <node id="deep learning">
+      <data key="d0">48</data>
+      <data key="d1">2</data>
+      <data key="d2">16</data>
+    </node>
+    <node id="generative artificial intelligence">
+      <data key="d0">68</data>
+      <data key="d1">4</data>
+      <data key="d2">22</data>
+    </node>
+    <node id="economic growth">
+      <data key="d0">46</data>
+      <data key="d1">3</data>
+      <data key="d2">11</data>
+    </node>
+    <node id="text analysis">
+      <data key="d0">23</data>
+      <data key="d1">2</data>
+      <data key="d2">9</data>
+    </node>
+    <node id="green bonds">
+      <data key="d0">46</data>
+      <data key="d1">3</data>
+      <data key="d2">36</data>
+    </node>
+    <node id="digital economy">
+      <data key="d0">125</data>
+      <data key="d1">3</data>
+      <data key="d2">68</data>
+    </node>
+    <node id="green credit">
+      <data key="d0">31</data>
+      <data key="d1">1</data>
+      <data key="d2">17</data>
+    </node>
+    <node id="labor income share">
+      <data key="d0">21</data>
+      <data key="d1">1</data>
+      <data key="d2">10</data>
+    </node>
+    <node id="uncertainty">
+      <data key="d0">29</data>
+      <data key="d1">2</data>
+      <data key="d2">2</data>
+    </node>
+    <node id="risk-taking">
+      <data key="d0">57</data>
+      <data key="d1">1</data>
+      <data key="d2">29</data>
+    </node>
+    <node id="financing constraints">
+      <data key="d0">309</data>
+      <data key="d1">1</data>
+      <data key="d2">366</data>
+    </node>
+    <node id="covid-19">
+      <data key="d0">48</data>
+      <data key="d1">2</data>
+      <data key="d2">13</data>
+    </node>
+    <node id="industrial structure upgrading">
+      <data key="d0">27</data>
+      <data key="d1">6</data>
+      <data key="d2">12</data>
+    </node>
+    <node id="trade credit">
+      <data key="d0">37</data>
+      <data key="d1">1</data>
+      <data key="d2">23</data>
+    </node>
+    <node id="sustainable finance">
+      <data key="d0">35</data>
+      <data key="d1">3</data>
+      <data key="d2">22</data>
+    </node>
+    <node id="corporate performance">
+      <data key="d0">28</data>
+      <data key="d1">1</data>
+      <data key="d2">15</data>
+    </node>
+    <node id="open innovation">
+      <data key="d0">24</data>
+      <data key="d1">4</data>
+      <data key="d2">7</data>
+    </node>
+    <node id="enterprise innovation">
+      <data key="d0">19</data>
+      <data key="d1">1</data>
+      <data key="d2">2</data>
+    </node>
+    <node id="institutional investors">
+      <data key="d0">24</data>
+      <data key="d1">4</data>
+      <data key="d2">9</data>
+    </node>
+    <node id="digital inclusive finance">
+      <data key="d0">70</data>
+      <data key="d1">1</data>
+      <data key="d2">24</data>
+    </node>
+    <node id="bitcoin">
+      <data key="d0">28</data>
+      <data key="d1">2</data>
+      <data key="d2">18</data>
+    </node>
+    <node id="fintech">
+      <data key="d0">101</data>
+      <data key="d1">6</data>
+      <data key="d2">88</data>
+    </node>
+    <node id="sustainable development">
+      <data key="d0">82</data>
+      <data key="d1">3</data>
+      <data key="d2">75</data>
+    </node>
+    <node id="social capital">
+      <data key="d0">30</data>
+      <data key="d1">4</data>
+      <data key="d2">4</data>
+    </node>
+    <node id="carbon emissions">
+      <data key="d0">62</data>
+      <data key="d1">3</data>
+      <data key="d2">38</data>
+    </node>
+    <node id="behavioral finance">
+      <data key="d0">19</data>
+      <data key="d1">2</data>
+      <data key="d2">2</data>
+    </node>
+    <node id="cryptocurrencies">
+      <data key="d0">32</data>
+      <data key="d1">2</data>
+      <data key="d2">16</data>
+    </node>
+    <node id="agency costs">
+      <data key="d0">35</data>
+      <data key="d1">5</data>
+      <data key="d2">53</data>
+    </node>
+    <node id="patient capital">
+      <data key="d0">29</data>
+      <data key="d1">1</data>
+      <data key="d2">17</data>
+    </node>
+    <node id="climate policy uncertainty">
+      <data key="d0">55</data>
+      <data key="d1">3</data>
+      <data key="d2">28</data>
+    </node>
+    <node id="governance">
+      <data key="d0">38</data>
+      <data key="d1">4</data>
+      <data key="d2">17</data>
+    </node>
+    <node id="financial stability">
+      <data key="d0">50</data>
+      <data key="d1">3</data>
+      <data key="d2">15</data>
+    </node>
+    <node id="internationalization">
+      <data key="d0">27</data>
+      <data key="d1">4</data>
+      <data key="d2">12</data>
+    </node>
+    <node id="local government debt">
+      <data key="d0">22</data>
+      <data key="d1">1</data>
+      <data key="d2">6</data>
+    </node>
+    <node id="crowdfunding">
+      <data key="d0">30</data>
+      <data key="d1">4</data>
+      <data key="d2">24</data>
+    </node>
+    <node id="large language models">
+      <data key="d0">51</data>
+      <data key="d1">4</data>
+      <data key="d2">17</data>
+    </node>
+    <node id="corporate financialization">
+      <data key="d0">53</data>
+      <data key="d1">1</data>
+      <data key="d2">29</data>
+    </node>
+    <node id="green transformation">
+      <data key="d0">27</data>
+      <data key="d1">3</data>
+      <data key="d2">25</data>
+    </node>
+    <node id="natural language processing">
+      <data key="d0">19</data>
+      <data key="d1">2</data>
+      <data key="d2">10</data>
+    </node>
+    <node id="market efficiency">
+      <data key="d0">25</data>
+      <data key="d1">2</data>
+      <data key="d2">10</data>
+    </node>
+    <node id="supply chain resilience">
+      <data key="d0">55</data>
+      <data key="d1">1</data>
+      <data key="d2">36</data>
+    </node>
+    <node id="digital financial inclusion">
+      <data key="d0">29</data>
+      <data key="d1">6</data>
+      <data key="d2">8</data>
+    </node>
+    <node id="corporate risk-taking">
+      <data key="d0">33</data>
+      <data key="d1">5</data>
+      <data key="d2">19</data>
+    </node>
+    <node id="moderating effect">
+      <data key="d0">25</data>
+      <data key="d1">1</data>
+      <data key="d2">6</data>
+    </node>
+    <node id="corporate sustainability">
+      <data key="d0">29</data>
+      <data key="d1">1</data>
+      <data key="d2">35</data>
+    </node>
+    <node id="managerial myopia">
+      <data key="d0">30</data>
+      <data key="d1">1</data>
+      <data key="d2">16</data>
+    </node>
+    <node id="digital technology">
+      <data key="d0">27</data>
+      <data key="d1">2</data>
+      <data key="d2">5</data>
+    </node>
+    <node id="blockchain">
+      <data key="d0">45</data>
+      <data key="d1">4</data>
+      <data key="d2">37</data>
+    </node>
+    <node id="emerging market">
+      <data key="d0">20</data>
+      <data key="d1">5</data>
+      <data key="d2">8</data>
+    </node>
+    <node id="csr">
+      <data key="d0">19</data>
+      <data key="d1">2</data>
+      <data key="d2">7</data>
+    </node>
+    <node id="business model innovation">
+      <data key="d0">27</data>
+      <data key="d1">4</data>
+      <data key="d2">4</data>
+    </node>
+    <node id="mergers and acquisitions">
+      <data key="d0">22</data>
+      <data key="d1">5</data>
+      <data key="d2">5</data>
+    </node>
+    <node id="geopolitical risk">
+      <data key="d0">77</data>
+      <data key="d1">3</data>
+      <data key="d2">36</data>
+    </node>
+    <node id="liquidity">
+      <data key="d0">23</data>
+      <data key="d1">2</data>
+      <data key="d2">4</data>
+    </node>
+    <node id="market competition">
+      <data key="d0">33</data>
+      <data key="d1">1</data>
+      <data key="d2">16</data>
+    </node>
+    <node id="geopolitical risks">
+      <data key="d0">22</data>
+      <data key="d1">5</data>
+      <data key="d2">2</data>
+    </node>
+    <node id="technological innovation">
+      <data key="d0">70</data>
+      <data key="d1">1</data>
+      <data key="d2">66</data>
+    </node>
+    <node id="forecasting">
+      <data key="d0">24</data>
+      <data key="d1">2</data>
+      <data key="d2">5</data>
+    </node>
+    <node id="investor sentiment">
+      <data key="d0">55</data>
+      <data key="d1">2</data>
+      <data key="d2">25</data>
+    </node>
+    <node id="emerging markets">
+      <data key="d0">58</data>
+      <data key="d1">2</data>
+      <data key="d2">30</data>
+    </node>
+    <node id="digital transformation">
+      <data key="d0">343</data>
+      <data key="d1">1</data>
+      <data key="d2">324</data>
+    </node>
+    <edge source="topic modeling" target="natural language processing">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="textual analysis" target="artificial intelligence">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="textual analysis" target="climate risk">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="textual analysis" target="digital transformation">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="textual analysis" target="machine learning">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="textual analysis" target="china">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="textual analysis" target="emerging markets">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="textual analysis" target="esg">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="textual analysis" target="investor attention">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="textual analysis" target="managerial myopia">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="information disclosure quality" target="corporate governance">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="information disclosure quality" target="digital transformation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="information disclosure quality" target="agency costs">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="information disclosure quality" target="analyst attention">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="risk spillover" target="climate change">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="risk spillover" target="climate policy uncertainty">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="media attention" target="green innovation">
+      <data key="d3">7</data>
+    </edge>
+    <edge source="media attention" target="digital transformation">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="media attention" target="financing constraints">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="media attention" target="environmental information disclosure">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="media attention" target="esg performance">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="media attention" target="financing constraint">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="media attention" target="artificial intelligence">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="media attention" target="stock price crash risk">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="media attention" target="analyst coverage">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="digitalization" target="digital transformation">
+      <data key="d3">6</data>
+    </edge>
+    <edge source="digitalization" target="innovation">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="digitalization" target="financing constraints">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="digitalization" target="sustainability">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="digitalization" target="artificial intelligence">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="digitalization" target="digital economy">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="digitalization" target="entrepreneurship">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="digitalization" target="financial technology">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="digitalization" target="green innovation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="digitalization" target="internationalization">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="digitalization" target="organizational resilience">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="digitalization" target="risk management">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="digitalization" target="small and medium-sized enterprises">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="digitalization" target="agency costs">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="connectedness" target="covid-19">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="connectedness" target="artificial intelligence">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="internal control" target="digital transformation">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="internal control" target="financing constraints">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="internal control" target="green innovation">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="internal control" target="information transparency">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="internal control" target="artificial intelligence">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="internal control" target="audit quality">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="internal control" target="information disclosure">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="internal control" target="agency costs">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="internal control" target="analyst attention">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="internal control" target="digital economy">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="internal control" target="digital finance">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="internal control" target="digital innovation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="internal control" target="earnings management">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="internal control" target="esg performance">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="internal control" target="greenwashing">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="internal control" target="investment efficiency">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="internal control" target="technological innovation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="threshold effect" target="digital finance">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="financing constraint" target="corporate financialization">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="financing constraint" target="investment efficiency">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="financing constraint" target="corporate governance">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="financing constraint" target="digital transformation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="financing constraint" target="fintech">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="financing constraint" target="green credit">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="financing constraint" target="green finance">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="financing constraint" target="green innovation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="financing constraint" target="heterogeneity">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="green investment" target="environmental regulation">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="green investment" target="sustainable development">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="green investment" target="difference-in-differences">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="green investment" target="green innovation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="green investment" target="green technology innovation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="government subsidies" target="financing constraints">
+      <data key="d3">6</data>
+    </edge>
+    <edge source="government subsidies" target="digital transformation">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="government subsidies" target="green innovation">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="government subsidies" target="esg performance">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="government subsidies" target="corporate innovation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="government subsidies" target="intellectual property protection">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="performance" target="corporate social responsibility">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="performance" target="technological innovation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="audit quality" target="corporate governance">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="audit quality" target="china">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="audit quality" target="artificial intelligence">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="regional heterogeneity" target="digital economy">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="regional heterogeneity" target="digital transformation">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="regional heterogeneity" target="green innovation">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="regional heterogeneity" target="digital finance">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="regional heterogeneity" target="environmental regulation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="regional heterogeneity" target="green total factor productivity">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="default risk" target="esg">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="default risk" target="cash holdings">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="default risk" target="climate change">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="default risk" target="diversification">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="default risk" target="trade credit">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="volatility" target="bitcoin">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="volatility" target="cryptocurrencies">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="volatility" target="market efficiency">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="volatility" target="stock market">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="volatility" target="stock returns">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="volatility" target="uncertainty">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="esg disclosure" target="digital transformation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="esg disclosure" target="greenwashing">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="esg disclosure" target="information asymmetry">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="machine learning" target="asset pricing">
+      <data key="d3">7</data>
+    </edge>
+    <edge source="machine learning" target="cryptocurrency">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="machine learning" target="deep learning">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="machine learning" target="artificial intelligence">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="machine learning" target="esg">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="machine learning" target="green innovation">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="machine learning" target="corporate innovation">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="machine learning" target="fintech">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="machine learning" target="forecasting">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="machine learning" target="generative artificial intelligence">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="machine learning" target="natural language processing">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="machine learning" target="blockchain">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="machine learning" target="crowdfunding">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="machine learning" target="digital transformation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="machine learning" target="event study">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="machine learning" target="financial inclusion">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="machine learning" target="firm value">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="machine learning" target="innovation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="machine learning" target="mergers and acquisitions">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="machine learning" target="risk management">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="machine learning" target="social media">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="machine learning" target="sustainability">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="machine learning" target="text analysis">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="machine learning" target="volatility forecasting">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="green finance" target="green innovation">
+      <data key="d3">10</data>
+    </edge>
+    <edge source="green finance" target="green technological innovation">
+      <data key="d3">6</data>
+    </edge>
+    <edge source="green finance" target="climate change">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="green finance" target="digital transformation">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="green finance" target="financing constraints">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="green finance" target="carbon emissions">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="green finance" target="climate risk">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="green finance" target="environmental regulation">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="green finance" target="fintech">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="green finance" target="digital economy">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="green finance" target="environmental performance">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="green finance" target="esg performance">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="green finance" target="green technology innovation">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="green finance" target="green total factor productivity">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="green finance" target="green transformation">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="green finance" target="patient capital">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="green finance" target="sustainable development">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="green finance" target="technological innovation">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="green finance" target="artificial intelligence">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="green finance" target="china">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="green finance" target="climate policy uncertainty">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="green finance" target="corporate risk-taking">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="green finance" target="economic growth">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="green finance" target="energy efficiency">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="green finance" target="energy transition">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="green finance" target="esg">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="green finance" target="human capital">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="green finance" target="moderating effect">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="green finance" target="sustainable finance">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="investment efficiency" target="financing constraints">
+      <data key="d3">8</data>
+    </edge>
+    <edge source="investment efficiency" target="corporate governance">
+      <data key="d3">7</data>
+    </edge>
+    <edge source="investment efficiency" target="information transparency">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="investment efficiency" target="esg performance">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="investment efficiency" target="information asymmetry">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="investment efficiency" target="risk-taking">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="investment efficiency" target="artificial intelligence">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="investment efficiency" target="information disclosure">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="investment efficiency" target="supply chain finance">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="investment efficiency" target="agency costs">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="corporate social responsibility" target="information asymmetry">
+      <data key="d3">6</data>
+    </edge>
+    <edge source="corporate social responsibility" target="corporate governance">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="corporate social responsibility" target="esg">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="corporate social responsibility" target="corporate innovation">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="corporate social responsibility" target="financial performance">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="corporate social responsibility" target="financing constraints">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="corporate social responsibility" target="firm value">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="corporate social responsibility" target="green innovation">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="corporate social responsibility" target="asset pricing">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="corporate social responsibility" target="digital transformation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="corporate social responsibility" target="environmental information disclosure">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="corporate social responsibility" target="environmental regulation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="corporate social responsibility" target="stock price crash risk">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="corporate social responsibility" target="technological innovation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="corporate social responsibility" target="analyst coverage">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="corporate social responsibility" target="artificial intelligence">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="firm value" target="esg performance">
+      <data key="d3">6</data>
+    </edge>
+    <edge source="firm value" target="china">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="firm value" target="corporate governance">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="firm value" target="digital economy">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="firm value" target="esg">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="firm value" target="financing constraints">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="firm value" target="corporate innovation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="firm value" target="emerging market">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="firm value" target="sustainability">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="firm value" target="agency costs">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="firm value" target="analyst coverage">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="transparency" target="artificial intelligence">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="transparency" target="corporate governance">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="transparency" target="blockchain">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="transparency" target="sustainability">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="artificial intelligence" target="digital transformation">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="artificial intelligence" target="sustainability">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="artificial intelligence" target="green innovation">
+      <data key="d3">11</data>
+    </edge>
+    <edge source="artificial intelligence" target="esg performance">
+      <data key="d3">7</data>
+    </edge>
+    <edge source="artificial intelligence" target="generative artificial intelligence">
+      <data key="d3">6</data>
+    </edge>
+    <edge source="artificial intelligence" target="innovation">
+      <data key="d3">6</data>
+    </edge>
+    <edge source="artificial intelligence" target="supply chain resilience">
+      <data key="d3">6</data>
+    </edge>
+    <edge source="artificial intelligence" target="technology adoption">
+      <data key="d3">6</data>
+    </edge>
+    <edge source="artificial intelligence" target="corporate governance">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="artificial intelligence" target="corporate sustainability">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="artificial intelligence" target="financing constraints">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="artificial intelligence" target="sustainable development">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="artificial intelligence" target="sustainable development goals">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="artificial intelligence" target="total factor productivity">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="artificial intelligence" target="trust">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="artificial intelligence" target="blockchain">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="artificial intelligence" target="climate change">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="artificial intelligence" target="digital government">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="artificial intelligence" target="fintech">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="artificial intelligence" target="governance">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="artificial intelligence" target="green transformation">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="artificial intelligence" target="human capital">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="artificial intelligence" target="organizational resilience">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="artificial intelligence" target="technological innovation">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="artificial intelligence" target="analyst attention">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="artificial intelligence" target="carbon emissions">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="artificial intelligence" target="china">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="artificial intelligence" target="corporate financialization">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="artificial intelligence" target="corporate innovation">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="artificial intelligence" target="dynamic capabilities">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="artificial intelligence" target="energy efficiency">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="artificial intelligence" target="event study">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="artificial intelligence" target="green technological innovation">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="artificial intelligence" target="large language models">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="artificial intelligence" target="small and medium-sized enterprises">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="artificial intelligence" target="social media">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="artificial intelligence" target="trade credit">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="artificial intelligence" target="circular economy">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="artificial intelligence" target="climate risk">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="artificial intelligence" target="corporate performance">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="artificial intelligence" target="digital innovation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="artificial intelligence" target="energy transition">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="artificial intelligence" target="environmental regulation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="artificial intelligence" target="geopolitical risk">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="artificial intelligence" target="green technology innovation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="artificial intelligence" target="greenwashing">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="artificial intelligence" target="information asymmetry">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="artificial intelligence" target="information disclosure">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="artificial intelligence" target="information transparency">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="artificial intelligence" target="labor income share">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="artificial intelligence" target="market competition">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="artificial intelligence" target="natural language processing">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="artificial intelligence" target="resilience">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="artificial intelligence" target="signaling theory">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="artificial intelligence" target="supply chain">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="artificial intelligence" target="supply chain finance">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="artificial intelligence" target="bitcoin">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="artificial intelligence" target="business model innovation">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="artificial intelligence" target="corporate green innovation">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="artificial intelligence" target="covid-19">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="artificial intelligence" target="cryptocurrency">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="artificial intelligence" target="difference-in-differences">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="artificial intelligence" target="digital economy">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="artificial intelligence" target="digital finance">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="artificial intelligence" target="digital inclusive finance">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="artificial intelligence" target="digital technologies">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="artificial intelligence" target="digital technology">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="artificial intelligence" target="diversification">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="artificial intelligence" target="emerging market">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="asset pricing" target="esg">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="asset pricing" target="deep learning">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="asset pricing" target="stock returns">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="information transparency" target="financing constraints">
+      <data key="d3">7</data>
+    </edge>
+    <edge source="information transparency" target="esg performance">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="information transparency" target="stock price crash risk">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="information transparency" target="corporate governance">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="information transparency" target="earnings management">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="information transparency" target="esg">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="information transparency" target="digital finance">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="information transparency" target="supply chain finance">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="information transparency" target="agency costs">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="information transparency" target="analyst attention">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="information transparency" target="analyst coverage">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="green total factor productivity" target="green innovation">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="green total factor productivity" target="digital transformation">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="green total factor productivity" target="green technology innovation">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="green total factor productivity" target="climate policy uncertainty">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="green total factor productivity" target="digital economy">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="green total factor productivity" target="environmental regulation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="green total factor productivity" target="financing constraints">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="green total factor productivity" target="fintech">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="green total factor productivity" target="foreign direct investment">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="green total factor productivity" target="green transformation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="green total factor productivity" target="sustainability">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="heterogeneity" target="digital transformation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="heterogeneity" target="human capital">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="heterogeneity" target="moderating effect">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="metaverse" target="innovation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="metaverse" target="sustainability">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="metaverse" target="technology adoption">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="supply chain finance" target="financing constraints">
+      <data key="d3">7</data>
+    </edge>
+    <edge source="supply chain finance" target="digital transformation">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="supply chain finance" target="esg">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="supply chain finance" target="new quality productivity">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="supply chain finance" target="supply chain resilience">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="supply chain finance" target="technological innovation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="supply chain finance" target="total factor productivity">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="supply chain finance" target="trade credit">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="environmental regulation" target="green innovation">
+      <data key="d3">7</data>
+    </edge>
+    <edge source="environmental regulation" target="digital economy">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="environmental regulation" target="environmental information disclosure">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="environmental regulation" target="green technological innovation">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="environmental regulation" target="difference-in-differences">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="environmental regulation" target="market competition">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="environmental regulation" target="sustainable development">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="environmental regulation" target="china">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="environmental regulation" target="digital finance">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="environmental regulation" target="environmental performance">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="environmental regulation" target="financing constraints">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="environmental regulation" target="green bonds">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="environmental regulation" target="green transformation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="environmental regulation" target="political connections">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="environmental regulation" target="technological innovation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="institutional quality" target="business environment">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="financial development" target="carbon emissions">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="financial development" target="digital economy">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="financial development" target="economic growth">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="financial development" target="china">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="financial development" target="energy transition">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="financial development" target="financing constraints">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="financial development" target="geopolitical risk">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="financial development" target="sustainable development">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="fsqca" target="digital transformation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="fsqca" target="dynamic capabilities">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="fsqca" target="innovation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="fsqca" target="open innovation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="sustainable development goals" target="sustainability">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="sustainable development goals" target="esg performance">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="sustainable development goals" target="crowdfunding">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="sustainable development goals" target="financial inclusion">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="sustainable development goals" target="generative artificial intelligence">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="sustainable development goals" target="sustainable development">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="sustainable development goals" target="analyst coverage">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="analyst coverage" target="corporate governance">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="analyst coverage" target="information asymmetry">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="analyst coverage" target="investor sentiment">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="analyst coverage" target="stock price crash risk">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="analyst coverage" target="china">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="analyst coverage" target="corporate innovation">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="analyst coverage" target="corporate sustainability">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="analyst coverage" target="credit risk">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="analyst coverage" target="digital innovation">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="analyst coverage" target="economic policy uncertainty">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="analyst coverage" target="emerging markets">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="analyst coverage" target="esg">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="analyst coverage" target="managerial myopia">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="analyst attention" target="esg performance">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="analyst attention" target="financing constraints">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="analyst attention" target="information disclosure">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="analyst attention" target="corporate financialization">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="analyst attention" target="corporate governance">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="analyst attention" target="corporate green innovation">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="analyst attention" target="environmental performance">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="analyst attention" target="fintech">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="analyst attention" target="green credit">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="analyst attention" target="green innovation">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="analyst attention" target="information asymmetry">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="analyst attention" target="investor sentiment">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="analyst attention" target="r and d investment">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="analyst attention" target="sustainable development">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="analyst attention" target="technological innovation">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="corporate innovation" target="financing constraints">
+      <data key="d3">8</data>
+    </edge>
+    <edge source="corporate innovation" target="digital transformation">
+      <data key="d3">6</data>
+    </edge>
+    <edge source="corporate innovation" target="esg performance">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="corporate innovation" target="agency costs">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="corporate innovation" target="china">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="corporate innovation" target="corporate governance">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="corporate innovation" target="digital economy">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="corporate innovation" target="geopolitical risk">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="corporate innovation" target="intellectual property protection">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="corporate innovation" target="labor income share">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="corporate innovation" target="patient capital">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="corporate innovation" target="r and d investment">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="corporate innovation" target="supply chain">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="corporate innovation" target="supply chain resilience">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="corporate innovation" target="venture capital">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="circular economy" target="sustainability">
+      <data key="d3">7</data>
+    </edge>
+    <edge source="circular economy" target="digital transformation">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="circular economy" target="open innovation">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="capital structure" target="small and medium-sized enterprises">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="green technological innovation" target="financing constraints">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="green technological innovation" target="sustainable development">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="green technological innovation" target="economic policy uncertainty">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="green technological innovation" target="environmental information disclosure">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="green technological innovation" target="environmental performance">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="green technological innovation" target="agency costs">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="sustainability" target="crowdfunding">
+      <data key="d3">11</data>
+    </edge>
+    <edge source="sustainability" target="green innovation">
+      <data key="d3">7</data>
+    </edge>
+    <edge source="sustainability" target="digital transformation">
+      <data key="d3">6</data>
+    </edge>
+    <edge source="sustainability" target="esg">
+      <data key="d3">6</data>
+    </edge>
+    <edge source="sustainability" target="blockchain">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="sustainability" target="corporate governance">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="sustainability" target="esg performance">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="sustainability" target="fintech">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="sustainability" target="china">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="sustainability" target="climate risk">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="sustainability" target="governance">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="sustainability" target="innovation">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="sustainability" target="small and medium-sized enterprises">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="sustainability" target="environmental performance">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="sustainability" target="internationalization">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="sustainability" target="open innovation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="sustainability" target="supply chain">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="sustainability" target="agency costs">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="cash holdings" target="climate risk">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="cash holdings" target="financing constraints">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="cash holdings" target="china">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="cash holdings" target="corporate governance">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="cash holdings" target="emerging markets">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="operational efficiency" target="digital transformation">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="operational efficiency" target="corporate governance">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="operational efficiency" target="firm performance">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="operational efficiency" target="agency costs">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="technology adoption" target="generative artificial intelligence">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="technology adoption" target="digital transformation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="total factor productivity" target="financing constraints">
+      <data key="d3">10</data>
+    </edge>
+    <edge source="total factor productivity" target="digital transformation">
+      <data key="d3">6</data>
+    </edge>
+    <edge source="total factor productivity" target="green innovation">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="total factor productivity" target="human capital">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="total factor productivity" target="r and d investment">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="total factor productivity" target="china">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="total factor productivity" target="climate policy uncertainty">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="total factor productivity" target="corporate financialization">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="total factor productivity" target="esg">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="total factor productivity" target="esg performance">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="total factor productivity" target="innovation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="total factor productivity" target="managerial myopia">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="total factor productivity" target="technological innovation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="corporate green innovation" target="financing constraints">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="corporate green innovation" target="climate risk">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="corporate green innovation" target="fintech">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="corporate green innovation" target="green credit">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="corporate green innovation" target="market competition">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="corporate green innovation" target="risk-taking">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="digital government" target="digital transformation">
+      <data key="d3">6</data>
+    </edge>
+    <edge source="digital government" target="china">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="digital government" target="financing constraints">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="digital government" target="green innovation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="foreign direct investment" target="geopolitical risk">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="corporate governance" target="digital transformation">
+      <data key="d3">8</data>
+    </edge>
+    <edge source="corporate governance" target="esg performance">
+      <data key="d3">8</data>
+    </edge>
+    <edge source="corporate governance" target="financing constraints">
+      <data key="d3">7</data>
+    </edge>
+    <edge source="corporate governance" target="information asymmetry">
+      <data key="d3">7</data>
+    </edge>
+    <edge source="corporate governance" target="earnings management">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="corporate governance" target="china">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="corporate governance" target="firm performance">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="corporate governance" target="stock price crash risk">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="corporate governance" target="agency costs">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="corporate governance" target="corporate risk-taking">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="corporate governance" target="emerging market">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="corporate governance" target="emerging markets">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="corporate governance" target="esg">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="corporate governance" target="family firms">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="corporate governance" target="greenwashing">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="corporate governance" target="risk-taking">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="corporate governance" target="corporate performance">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="corporate governance" target="difference-in-differences">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="corporate governance" target="innovation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="corporate governance" target="institutional investors">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="corporate governance" target="r and d investment">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="corporate governance" target="sustainable development">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="social media" target="signaling theory">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="social media" target="text analysis">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="social media" target="behavioral finance">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="social media" target="cryptocurrency">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="social media" target="deep learning">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="social media" target="investor sentiment">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="social media" target="natural language processing">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="investor attention" target="investor sentiment">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="investor attention" target="climate risk">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="investor attention" target="esg performance">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="investor attention" target="stock market">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="information disclosure" target="green innovation">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="information disclosure" target="digital transformation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="information disclosure" target="esg performance">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="information disclosure" target="financing constraints">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="information disclosure" target="stock price crash risk">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="digital technologies" target="digital transformation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="digital technologies" target="innovation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="digital technologies" target="social capital">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="information asymmetry" target="financing constraints">
+      <data key="d3">10</data>
+    </edge>
+    <edge source="information asymmetry" target="digital transformation">
+      <data key="d3">6</data>
+    </edge>
+    <edge source="information asymmetry" target="agency costs">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="information asymmetry" target="china">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="information asymmetry" target="esg performance">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="information asymmetry" target="stock price crash risk">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="information asymmetry" target="blockchain">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="information asymmetry" target="climate risk">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="information asymmetry" target="difference-in-differences">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="information asymmetry" target="esg">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="information asymmetry" target="firm performance">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="information asymmetry" target="green innovation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="information asymmetry" target="greenwashing">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="information asymmetry" target="mergers and acquisitions">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="information asymmetry" target="supply chain">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="information asymmetry" target="supply chain resilience">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="information asymmetry" target="trade credit">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="entrepreneurship" target="innovation">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="entrepreneurship" target="sustainable development">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="entrepreneurship" target="digital financial inclusion">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="entrepreneurship" target="digital transformation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="entrepreneurship" target="esg">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="environmental performance" target="green bonds">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="environmental performance" target="digital transformation">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="environmental performance" target="financial performance">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="environmental performance" target="green innovation">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="environmental performance" target="carbon emissions">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="environmental performance" target="corporate sustainability">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="environmental performance" target="environmental information disclosure">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="environmental performance" target="event study">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="environmental performance" target="financing constraints">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="intellectual property protection" target="financing constraints">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="intellectual property protection" target="digital transformation">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="intellectual property protection" target="difference-in-differences">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="intellectual property protection" target="new quality productivity">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="intellectual property protection" target="r and d investment">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="dynamic capabilities" target="digital transformation">
+      <data key="d3">7</data>
+    </edge>
+    <edge source="dynamic capabilities" target="business model innovation">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="dynamic capabilities" target="firm performance">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="dynamic capabilities" target="organizational resilience">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="dynamic capabilities" target="small and medium-sized enterprises">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="dynamic capabilities" target="supply chain resilience">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="dynamic capabilities" target="corporate performance">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="dynamic capabilities" target="green innovation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="green technology innovation" target="digital economy">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="green technology innovation" target="digital inclusive finance">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="green technology innovation" target="environmental information disclosure">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="green technology innovation" target="financing constraints">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="green technology innovation" target="industrial structure upgrading">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="new quality productivity" target="digital economy">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="new quality productivity" target="digital transformation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="financial markets" target="cryptocurrency">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="financial markets" target="climate policy uncertainty">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="financial markets" target="market efficiency">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="financial technology" target="risk management">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="systemic risk" target="financial stability">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="systemic risk" target="geopolitical risk">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="systemic risk" target="climate risk">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="systemic risk" target="digital transformation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="innovation" target="digital transformation">
+      <data key="d3">7</data>
+    </edge>
+    <edge source="innovation" target="china">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="innovation" target="human capital">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="innovation" target="esg">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="innovation" target="fintech">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="innovation" target="digital finance">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="innovation" target="institutional investors">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="innovation" target="r and d investment">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="innovation" target="small and medium-sized enterprises">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="innovation" target="sustainable development">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="innovation" target="blockchain">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="innovation" target="carbon emissions">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="innovation" target="climate change">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="innovation" target="economic growth">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="innovation" target="esg performance">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="innovation" target="firm performance">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="innovation" target="generative artificial intelligence">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="innovation" target="internationalization">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="innovation" target="large language models">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="innovation" target="supply chain">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="financial literacy" target="digital finance">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="financial literacy" target="china">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="financial literacy" target="digital economy">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="political connections" target="green innovation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="greenwashing" target="esg">
+      <data key="d3">6</data>
+    </edge>
+    <edge source="greenwashing" target="green innovation">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="greenwashing" target="financing constraints">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="greenwashing" target="china">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="greenwashing" target="difference-in-differences">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="greenwashing" target="environmental information disclosure">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="greenwashing" target="event study">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="greenwashing" target="green bonds">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="greenwashing" target="green credit">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="greenwashing" target="managerial myopia">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="greenwashing" target="agency costs">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="trust" target="blockchain">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="trust" target="governance">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="family firms" target="green innovation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="family firms" target="agency costs">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="energy transition" target="digital transformation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="energy transition" target="financing constraints">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="energy transition" target="geopolitical risk">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="energy transition" target="technological innovation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="esg performance" target="financing constraints">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="esg performance" target="green innovation">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="esg performance" target="digital transformation">
+      <data key="d3">11</data>
+    </edge>
+    <edge source="esg performance" target="corporate sustainability">
+      <data key="d3">9</data>
+    </edge>
+    <edge source="esg performance" target="china">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="esg performance" target="sustainable development">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="esg performance" target="climate risk">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="esg performance" target="financial performance">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="esg performance" target="supply chain resilience">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="esg performance" target="technological innovation">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="esg performance" target="climate policy uncertainty">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="esg performance" target="economic policy uncertainty">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="esg performance" target="esg">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="esg performance" target="fintech">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="esg performance" target="internationalization">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="esg performance" target="managerial myopia">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="esg performance" target="market competition">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="esg performance" target="organizational resilience">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="esg performance" target="patient capital">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="esg performance" target="r and d investment">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="esg performance" target="agency costs">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="supply chain" target="blockchain">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="supply chain" target="digital transformation">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="supply chain" target="green innovation">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="supply chain" target="resilience">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="supply chain" target="trade credit">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="supply chain" target="financial performance">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="supply chain" target="financing constraints">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="supply chain" target="geopolitical risk">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="r and d investment" target="financing constraints">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="r and d investment" target="difference-in-differences">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="r and d investment" target="digital transformation">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="r and d investment" target="corporate financialization">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="r and d investment" target="green innovation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="economic policy uncertainty" target="digital transformation">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="economic policy uncertainty" target="financing constraints">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="economic policy uncertainty" target="geopolitical risk">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="economic policy uncertainty" target="investor sentiment">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="economic policy uncertainty" target="china">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="economic policy uncertainty" target="climate change">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="economic policy uncertainty" target="corporate financialization">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="economic policy uncertainty" target="corporate risk-taking">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="economic policy uncertainty" target="firm performance">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="monetary policy" target="financial stability">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="difference-in-differences" target="china">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="difference-in-differences" target="corporate risk-taking">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="difference-in-differences" target="event study">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="difference-in-differences" target="green bonds">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="difference-in-differences" target="agency costs">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="signaling theory" target="digital technology">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="stock market" target="event study">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="earnings management" target="digital transformation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="earnings management" target="emerging markets">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="earnings management" target="financing constraints">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="earnings management" target="human capital">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="earnings management" target="investor sentiment">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="earnings management" target="agency costs">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="green innovation" target="financing constraints">
+      <data key="d3">28</data>
+    </edge>
+    <edge source="green innovation" target="digital transformation">
+      <data key="d3">20</data>
+    </edge>
+    <edge source="green innovation" target="esg">
+      <data key="d3">9</data>
+    </edge>
+    <edge source="green innovation" target="digital economy">
+      <data key="d3">8</data>
+    </edge>
+    <edge source="green innovation" target="environmental information disclosure">
+      <data key="d3">8</data>
+    </edge>
+    <edge source="green innovation" target="china">
+      <data key="d3">6</data>
+    </edge>
+    <edge source="green innovation" target="fintech">
+      <data key="d3">6</data>
+    </edge>
+    <edge source="green innovation" target="carbon emissions">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="green innovation" target="climate risk">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="green innovation" target="corporate sustainability">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="green innovation" target="digital finance">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="green innovation" target="energy efficiency">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="green innovation" target="green credit">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="green innovation" target="sustainable development">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="green innovation" target="climate change">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="green innovation" target="digital inclusive finance">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="green innovation" target="green transformation">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="green innovation" target="managerial myopia">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="green innovation" target="organizational resilience">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="green innovation" target="corporate performance">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="green innovation" target="csr">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="green innovation" target="digital financial inclusion">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="green innovation" target="financial performance">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="green innovation" target="green bonds">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="green innovation" target="human capital">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="green innovation" target="small and medium-sized enterprises">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="green innovation" target="trade credit">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="green innovation" target="agency costs">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="financial risk" target="financing constraints">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="financial risk" target="geopolitical risk">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="financialization" target="financing constraints">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="financialization" target="financial regulation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="financialization" target="agency costs">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="digital innovation" target="organizational resilience">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="small and medium-sized enterprises" target="digital transformation">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="small and medium-sized enterprises" target="emerging markets">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="small and medium-sized enterprises" target="financing constraints">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="small and medium-sized enterprises" target="china">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="small and medium-sized enterprises" target="internationalization">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="firm performance" target="digital transformation">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="firm performance" target="esg">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="firm performance" target="financing constraints">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="firm performance" target="human capital">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="social responsibility" target="digital transformation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="social responsibility" target="financing constraints">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="financial regulation" target="financing constraints">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="financial regulation" target="fintech">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="financial regulation" target="agency costs">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="climate change" target="carbon emissions">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="climate change" target="climate risk">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="climate change" target="esg">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="climate change" target="financial stability">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="climate change" target="green bonds">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="climate change" target="sustainable finance">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="climate change" target="china">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="climate change" target="climate policy uncertainty">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="climate change" target="corporate sustainability">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="climate change" target="credit risk">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="climate change" target="event study">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="climate change" target="geopolitical risk">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="stock price crash risk" target="financing constraints">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="stock price crash risk" target="financial stability">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="stock price crash risk" target="investor sentiment">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="stock price crash risk" target="agency costs">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="venture capital" target="large language models">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="climate risk" target="financing constraints">
+      <data key="d3">9</data>
+    </edge>
+    <edge source="climate risk" target="esg">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="climate risk" target="digital transformation">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="climate risk" target="emerging markets">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="climate risk" target="china">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="climate risk" target="corporate performance">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="climate risk" target="geopolitical risk">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="climate risk" target="sustainable finance">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="organizational resilience" target="digital transformation">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="organizational resilience" target="digital economy">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="digital infrastructure" target="digital transformation">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="digital infrastructure" target="digital finance">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="environmental information disclosure" target="financing constraints">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="environmental information disclosure" target="green transformation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="stock returns" target="china">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="stock returns" target="event study">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="stock returns" target="investor sentiment">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="energy efficiency" target="carbon emissions">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="energy efficiency" target="digital finance">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="energy efficiency" target="industrial structure upgrading">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="china" target="esg">
+      <data key="d3">6</data>
+    </edge>
+    <edge source="china" target="digital transformation">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="china" target="geopolitical risk">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="china" target="corporate risk-taking">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="china" target="digital economy">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="china" target="digital finance">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="china" target="digital inclusive finance">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="china" target="emerging market">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="china" target="financing constraints">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="china" target="geopolitical risks">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="china" target="internationalization">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="china" target="technological innovation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="china" target="agency costs">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="human capital" target="digital transformation">
+      <data key="d3">6</data>
+    </edge>
+    <edge source="human capital" target="digital economy">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="human capital" target="technological innovation">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="human capital" target="digital finance">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="human capital" target="digital inclusive finance">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="human capital" target="financing constraints">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="human capital" target="fintech">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="human capital" target="labor income share">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="human capital" target="moderating effect">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="resilience" target="covid-19">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="quantile regression" target="bitcoin">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="quantile regression" target="financial inclusion">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="quantile regression" target="agency costs">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="financial performance" target="esg">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="cryptocurrency" target="bitcoin">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="cryptocurrency" target="blockchain">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="cryptocurrency" target="event study">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="cryptocurrency" target="fintech">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="cryptocurrency" target="forecasting">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="esg" target="financing constraints">
+      <data key="d3">9</data>
+    </edge>
+    <edge source="esg" target="sustainable development">
+      <data key="d3">6</data>
+    </edge>
+    <edge source="esg" target="sustainable finance">
+      <data key="d3">6</data>
+    </edge>
+    <edge source="esg" target="csr">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="esg" target="digital transformation">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="esg" target="emerging markets">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="esg" target="covid-19">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="esg" target="fintech">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="esg" target="agency costs">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="esg" target="governance">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="esg" target="corporate sustainability">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="esg" target="institutional investors">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="esg" target="managerial myopia">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="esg" target="risk management">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="esg" target="supply chain resilience">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="esg" target="text analysis">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="digital finance" target="financing constraints">
+      <data key="d3">8</data>
+    </edge>
+    <edge source="digital finance" target="digital transformation">
+      <data key="d3">6</data>
+    </edge>
+    <edge source="digital finance" target="financial inclusion">
+      <data key="d3">6</data>
+    </edge>
+    <edge source="digital finance" target="fintech">
+      <data key="d3">6</data>
+    </edge>
+    <edge source="digital finance" target="technological innovation">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="digital finance" target="industrial structure upgrading">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="digital finance" target="sustainable development">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="digital finance" target="carbon emissions">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="digital finance" target="digital economy">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="digital finance" target="investor sentiment">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="digital finance" target="agency costs">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="event study" target="green bonds">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="event study" target="investor sentiment">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="risk management" target="fintech">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="risk management" target="green credit">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="financial inclusion" target="fintech">
+      <data key="d3">8</data>
+    </edge>
+    <edge source="business environment" target="financing constraints">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="business environment" target="digital transformation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="deep learning" target="large language models">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="deep learning" target="text analysis">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="generative artificial intelligence" target="large language models">
+      <data key="d3">6</data>
+    </edge>
+    <edge source="economic growth" target="sustainable development">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="economic growth" target="technological innovation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="green bonds" target="sustainable finance">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="green bonds" target="financing constraints">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="green bonds" target="carbon emissions">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="green bonds" target="cryptocurrencies">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="green bonds" target="geopolitical risk">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="green bonds" target="sustainable development">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="digital economy" target="digital transformation">
+      <data key="d3">6</data>
+    </edge>
+    <edge source="digital economy" target="financing constraints">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="digital economy" target="corporate sustainability">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="digital economy" target="green transformation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="digital economy" target="supply chain resilience">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="digital economy" target="sustainable development">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="digital economy" target="agency costs">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="green credit" target="financing constraints">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="green credit" target="fintech">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="labor income share" target="digital transformation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="labor income share" target="financing constraints">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="risk-taking" target="financing constraints">
+      <data key="d3">10</data>
+    </edge>
+    <edge source="risk-taking" target="digital transformation">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="risk-taking" target="agency costs">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="risk-taking" target="climate policy uncertainty">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="risk-taking" target="corporate financialization">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="financing constraints" target="digital transformation">
+      <data key="d3">26</data>
+    </edge>
+    <edge source="financing constraints" target="agency costs">
+      <data key="d3">9</data>
+    </edge>
+    <edge source="financing constraints" target="technological innovation">
+      <data key="d3">9</data>
+    </edge>
+    <edge source="financing constraints" target="corporate financialization">
+      <data key="d3">7</data>
+    </edge>
+    <edge source="financing constraints" target="fintech">
+      <data key="d3">7</data>
+    </edge>
+    <edge source="financing constraints" target="digital inclusive finance">
+      <data key="d3">6</data>
+    </edge>
+    <edge source="financing constraints" target="patient capital">
+      <data key="d3">6</data>
+    </edge>
+    <edge source="financing constraints" target="supply chain resilience">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="financing constraints" target="trade credit">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="financing constraints" target="corporate risk-taking">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="financing constraints" target="geopolitical risk">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="financing constraints" target="green transformation">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="financing constraints" target="local government debt">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="financing constraints" target="market competition">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="financing constraints" target="sustainable development">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="financing constraints" target="climate policy uncertainty">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="financing constraints" target="digital financial inclusion">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="financing constraints" target="digital technology">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="financing constraints" target="enterprise innovation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="financing constraints" target="investor sentiment">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="covid-19" target="emerging markets">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="industrial structure upgrading" target="digital inclusive finance">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="industrial structure upgrading" target="technological innovation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="trade credit" target="digital transformation">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="sustainable finance" target="carbon emissions">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="sustainable finance" target="institutional investors">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="corporate performance" target="corporate financialization">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="corporate performance" target="digital transformation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="digital inclusive finance" target="digital transformation">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="digital inclusive finance" target="local government debt">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="bitcoin" target="cryptocurrencies">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="bitcoin" target="blockchain">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="fintech" target="blockchain">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="fintech" target="carbon emissions">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="fintech" target="crowdfunding">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="fintech" target="corporate risk-taking">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="fintech" target="digital financial inclusion">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="fintech" target="supply chain resilience">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="fintech" target="sustainable development">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="sustainable development" target="crowdfunding">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="sustainable development" target="governance">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="sustainable development" target="technological innovation">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="sustainable development" target="carbon emissions">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="sustainable development" target="climate policy uncertainty">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="sustainable development" target="digital transformation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="sustainable development" target="agency costs">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="social capital" target="digital transformation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="carbon emissions" target="corporate sustainability">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="cryptocurrencies" target="market efficiency">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="cryptocurrencies" target="geopolitical risk">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="cryptocurrencies" target="liquidity">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="agency costs" target="digital transformation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="agency costs" target="climate policy uncertainty">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="agency costs" target="local government debt">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="agency costs" target="mergers and acquisitions">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="patient capital" target="supply chain resilience">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="patient capital" target="technological innovation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="climate policy uncertainty" target="technological innovation">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="climate policy uncertainty" target="digital transformation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="climate policy uncertainty" target="geopolitical risk">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="governance" target="corporate financialization">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="financial stability" target="digital transformation">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="crowdfunding" target="emerging markets">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="corporate financialization" target="digital transformation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="green transformation" target="digital transformation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="green transformation" target="technological innovation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="market efficiency" target="liquidity">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="supply chain resilience" target="digital transformation">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="supply chain resilience" target="technological innovation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="corporate risk-taking" target="digital transformation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="corporate sustainability" target="digital transformation">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="corporate sustainability" target="emerging markets">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="managerial myopia" target="digital transformation">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="market competition" target="digital transformation">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="technological innovation" target="digital transformation">
+      <data key="d3">7</data>
+    </edge>
+  </graph>
+</graphml>

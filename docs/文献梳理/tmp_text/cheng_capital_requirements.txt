@@ -1,0 +1,1195 @@
+                                                               Journal of Development Economics 170 (2024) 103304
+
+
+                                                                     Contents lists available at ScienceDirect
+
+
+                                                        Journal of Development Economics
+                                                            journal homepage: www.elsevier.com/locate/devec
+
+
+Regular article
+
+The effectiveness of entry deregulation: Novel evidence from removing
+minimum capital requirements✩
+Hua Cheng a , Siying Ding b , Yongzheng Liu c ,∗
+a
+    Zhongnan University of Economics and Law, China
+b
+    School of International Trade and Economics, University of International Business and Economics, China
+c
+    China Financial Policy Research Center, School of Finance, Renmin University of China, China
+
+
+
+ARTICLE                  INFO                               ABSTRACT
+
+JEL classification:                                         Although minimum paid-in capital requirements impede firm entry, governments worldwide have only recently
+L22                                                         started to reduce or remove such requirements. This study is among the first to examine the effectiveness of an
+L26                                                         entry deregulation reform in China that eliminated such requirements. We exploit city–year–month variation
+L51
+                                                            in reform implementation and employ a large nationwide administrative dataset of firm registrations, finding
+O12
+                                                            that the deregulation strongly encourages firm and job creation. Moreover, we find that the deregulation
+Keywords:                                                   exerts a pro-competitive effect by encouraging the entry of small and medium-sized firms, private firms, and
+Entry deregulation
+                                                            single-shareholder firms, which diversifies the industrial bases and reduces the industrial concentration of
+Paid-in capital
+                                                            economic activity. Finally, we provide suggestive evidence that the deregulation promotes economic growth
+Firm entry
+Job creation                                                in the deregulated cities.
+Market dynamics
+
+
+
+1. Introduction                                                                                      Early researchers approached this question by conducting cross-
+                                                                                                 country analyses. These studies, pioneered by Djankov et al. (2002),
+   Over the past two decades, countries worldwide have implemented                               attempt to measure the stringency of entry regulations in different
+profound reforms to deregulate firm entry. The World Bank estimates                              economies and link it to particular economic performance measures
+that since 2003, more than 700 reforms aimed at reducing or eliminat-                            (e.g., Klapper et al., 2006; Ciccone and Papaioannou, 2007; Bjørn-
+ing barriers to firm entry have been initiated in 178 countries, predom-                         skov and Foss, 2008; Fisman and Allende, 2010).1 While extensive
+inantly those considered to be middle-income countries (World Bank,                              cross-country studies generally agree that regulating new firms’ en-
+2020). These deregulation reforms are expected to encourage firm                                 try has a negative impact, this method has been criticized as inade-
+entry and create jobs, which have long been regarded as key sources                              quate for establishing a causal inference.2 More recently, researchers
+of economic growth (e.g., Schumpeter, 1911; Hause and Du Rietz,                                  have taken advantage of some form of natural experiment within a
+1984). However, the extent to which these deregulations are effective                            particular country for empirical identification. In such cases, some
+remains an open question because of the significant heterogeneity in                             regions and/or industries experienced varied types of deregulation
+the practices among countries.
+
+
+  ✩ This paper was previously circulated under the title ‘‘Entry Deregulation and Firm Creation: Evidence from China’’. This work was supported by the National
+Natural Science Foundation of China (No. 72173123; No. 71773128; No. 71533006), the National Social Science Foundation of China (No. 22AZD029), the
+Beijing Municipal Social Science Foundation for Young Academic Leaders (No. 21DTR009), and the Fundamental Research Funds for the Central Universities and
+Research Funds of Renmin University of China (No. 22XNL002). We would like to thank the conference participants at the 2021 Asian meeting of the Econometric
+Society, China Service Economics conference, and China Industrial Economics conference for their helpful comments. We are especially grateful to two anonymous
+referees and the editor for many helpful comments and suggestions that have substantially improved the paper. All authors contribute equally.
+  ∗ Corresponding author.
+     E-mail addresses: harrychenghua@utexas.edu (H. Cheng), dingsiy@uibe.edu.cn (S. Ding), yongzheng.liu@ruc.edu.cn (Y. Liu).
+   1
+     Bripi (2016) and Bailey and Thomas (2017) extend the empirical strategy developed by Klapper et al. (2006) to identify the effects of cross-industry variation
+in regulatory barriers on new firm entry in Italy and the United States, respectively. Monteiro and Assunção (2012) find that a program in Brazil regarding
+bureaucracy simplification and tax reduction promotes firm entry only among retail firms.
+   2
+     This is because entry regulation is strongly associated with other institutional variables like bureaucratic quality and political regimes (Bruhn,
+2011; Commander and Svejnar, 2011; Branstetter et al., 2014; Bailey and Thomas, 2017).
+
+https://doi.org/10.1016/j.jdeveco.2024.103304
+Received 11 January 2023; Received in revised form 7 April 2024; Accepted 10 April 2024
+Available online 23 April 2024
+0304-3878/© 2024 Elsevier B.V. All rights reserved.
+H. Cheng et al.                                                                                                   Journal of Development Economics 170 (2024) 103304
+
+
+in relation to firm entry while others remain unchanged, facilitat-                covered by the Chinese media, there has generally been a dearth of
+ing a more causal nature of identification to gain insights into entry             empirical studies on firm creation and performance in China, largely
+deregulation effects (e.g., Bertrand and Kramarz, 2002; Aghion et al.,             due to the unavailability of detailed registration data. Our study aims
+2008; Bruhn, 2011;Bruhn, 2013; Kaplan et al., 2011; Monteiro and As-               to fill this gap by using the newly available administrative dataset for
+sunção, 2012; Alfaro and Chari, 2014; Branstetter et al., 2014; Schmalz            all firm registrations in the country.
+et al., 2017; Hombert et al., 2020).                                                   Lastly, this study sheds some light on the efficiency implications of
+    In accordance with the abovementioned literature, this study em-               entry deregulation. While the positive effect of entry deregulation in
+pirically examines the firm and job creation effects of a novel entry              promoting firm creation has been well documented in the literature, its
+deregulation reform in China that removed the minimum paid-in cap-                 efficiency implications remain much less clear. Theoretically, this point
+ital (MPC) requirements for new firm registration, a measure widely                is unclear because of the heated debate over the public interest view
+advocated by the World Bank to speed up firm creation in recent years              from Pigou (1938) and the regulatory capture view from Stigler (1971).
+but one that still lacks rigorous empirical examinations. This policy              The public interest view argues that regulation is needed to achieve ef-
+action, namely the Registered Capital System (RCS) reform, is expected             ficient outcomes by, for example, correcting excess entry of low-quality
+to have a large impact on firm creation, as it significantly lowers the            firms and negative externalities. By contrast, the regulatory capture
+barriers for entrepreneurs, especially those with less start-up capital,           view suggests the opposite, that is, unencumbered entry is desirable for
+who thus face more binding financial constraints.                                  market efficiency, as entry regulation keeps out competitors and raises
+    The reform was initially implemented in some cities on a pilot                 incumbents’ market power, eventually diminishing consumers’ benefits
+basis in early 2013 and then gradually expanded nationally in the                  and the overall market efficiency. Our empirical evidence suggests that
+subsequent months and years. Thus, this quasi-experimental setting                 removing the MPC requirements intensifies market competition and
+enables us to exploit the city–year–month variation in policy imple-
+                                                                                   improves market efficiency, which are evidenced by the diversification
+mentation for empirical identification. Particularly, using a unique
+                                                                                   of market participants and industrial bases, along with the potential
+administrative dataset from the State Administration for Industry and
+                                                                                   increase of economic growth in the deregulated cities.
+Commerce (SAIC), which contains details of all firm registrations in
+                                                                                       The remainder of this paper is organized as follows. Section 2
+China, and a difference-in-differences (DID) approach, we estimate the
+                                                                                   provides the institutional background of firm registration in China
+reform’s treatment effect on firm and job creation. Our estimation
+                                                                                   and the RCS reform. Section 3 describes the data. Section 4 lays out
+results suggest that, following the reform, firm entry and employment
+                                                                                   the identification strategy, presents the main empirical results, and
+increased substantially. On average, the reform raised the numbers of
+                                                                                   robustness checks. Section 5 discusses the reform’s role in shaping
+newly registered firms and initial employment in the newly registered
+                                                                                   market dynamics and efficiency, and finally, Section 6 concludes.
+firms in treated cities relative to the control cities by 36.8% and 30.1%,
+respectively. In addition, we find that the reform shaped the types of
+new market participants by strongly driving entry of smaller, private,             2. Institutional background
+and single-shareholder firms, thus exhibiting pro-competitive effects.
+Moreover, the reform diversified the industrial base and improved                      In China, firm registration is regulated by the SAIC. Every new
+overall market efficiency, which are evidenced in several important                firm is required to register with an SAIC bureau prior to commencing
+dimensions.                                                                        operations. Before 2013, the registration process – under the stipu-
+    Our study contributes to several strands of literature. First, our study       lations of the Chinese Company Law enacted in 2005 (hereafter, the
+is one of the first studies to evaluate the effectiveness of entry dereg-          Law) – involved a series of regulations; among these, a significant one
+ulation in the form of eliminating the MPC requirements for new firm               involved the paid-in capital requirements. The Law explicitly stipu-
+registration. While many countries worldwide have implemented entry                lated the MPC that a newly registered firm was required to deposit
+deregulation reforms that simplified registration procedures around the            with a commercial bank or notary—the amounts for limited liability
+2000s, reforms targeted at removing or reducing the MPC requirements               companies, single-shareholder limited liability companies,5 and joint
+have only recently been implemented, even though countries have long               stock (limited) companies were RMB 30 thousand, RMB 100 thousand,
+stipulated the MPC requirements to control new firm establishment,                 and RMB 5 million, respectively, equivalent to 3, 10, and 500 times
+and moreover, these requirements have long been shown to be inef-                  of the annual per capita income in China in 2010 (around RMB 10
+ficient for firm creation (Djankov et al., 2002; Dreher and Gassebner,             thousand).6 Further, the Law explicitly regulated payment timing and
+2013). Particularly, among the investigated economies in the World                 the ratio of cash payments,7 and the full amount of paid-in capital had
+Bank Doing Business reports, about 40 economies have reduced or
+eliminated the MPC requirements since 2008, while most of them have
+adopted such policies after 2013.3 Nevertheless, it is surprising that                5
+                                                                                        According to the Law, single-shareholder limited liability companies can
+this recent worldwide trendy reform of removing MPC requirements                   be set up by either a physical person or a juridical person (entity). The
+is paired with a lack of academic attention. Therefore, a systematic               shareholder needs to pay the full amount of paid-in capital at registration
+evaluation of the policy effect of eliminating MPC requirements is                 and is responsible for the entire liability of corporate debt unless they can
+needed to provide empirical support for such a global trend.                       prove that corporate property is independent from themself. Moreover, single-
+    Second, we provide the first rigorous, comprehensive, and novel                shareholder limited liability companies cannot hold a stockholders’ conference,
+                                                                                   and a physical person cannot set up more than one single-shareholder limited
+empirical evidence on the effects of entry deregulation in the world’s
+                                                                                   liability company.
+largest developing economy. According to a report released by the                     6
+                                                                                        The MPC requirements in some other countries are also burdensome. For
+Xinhua News (the official media of the Chinese central government),
+                                                                                   instance, in 1982, the MPC in Germany was equivalent to 42 times annual per
+there were 106 million firms in China by the end of 2018, of which                 capita income; in 2003, the MPC in Uruguay was equivalent to 212% of the
+73% were created in the post-RCS period—the daily number of newly                  annual per capita income; in 2004, the MPC in Central African Republic and
+registered firms increased from 6900 before the reform to 18,400 after             Saudi Arabia were over 500% and 1000% of income per capita, respectively
+the reform.4 Despite the tremendous success of this deregulation reform            (World Bank, 2020).
+                                                                                      7
+                                                                                        According to the Law, for both limited liability companies and joint
+                                                                                   stock (limited) companies, the initial payment of paid-in capital should be
+   3                                                                               at least 20% of the total paid-in capital and higher than the minimum capital
+     For details, please see https://archive.doingbusiness.org/en/reforms/
+overview/topic/starting-a-business.                                                requirement, and the remainder needs to be paid within two years. Moreover,
+   4
+     https://www.gov.cn/guowuyuan/2018-12/23/content_5351252.htm?                  for joint stock (limited) companies, cash should be at least 30% of the total
+cid=303                                                                            paid-in capital.
+
+
+                                                                               2
+H. Cheng et al.                                                                                                             Journal of Development Economics 170 (2024) 103304
+
+
+to be notarized by the bank before the SAIC would issue a business
+license.
+    The MPC represents a substantial entry cost and a barrier to en-
+trepreneurs. Accordingly, many countries have initiated a series of
+policy reforms in recent years to ease the burden on firm creation and
+promote economic development. China is among the major economies
+showing willingness to reform business registration in key areas. The
+most significant reform, the RCS, was launched by the Chinese central
+authority in February 2013, the most important amendment to the Law
+since its enactment in 2005.
+    Specifically, the reform involves two significant aspects. First, it
+eliminated the MPC requirements for all new firms and replaced them
+with the subscribed capital of registration, whereby entrepreneurs can
+declare any amount of registered capital (without actual payments
+at the time of registration) based on their needs and actual financial
+capacity. Second, the original requirements regarding the proportion of
+initial contributions from shareholders in forming a new company and
+the minimum percentage of cash contributions were also eliminated.                       Fig. 1. Total number of newly registered firms in China.
+Taken together, the reform practices a new rule that paid-in capital is                  Notes: This figure presents the total number of newly registered firms in
+no longer required as a prerequisite for incorporation registration, and                 China from 2000–2016. The vertical line represents the year before the RCS
+                                                                                         implementation.
+a company is also not required to submit a capital verification report                   Source: SAIC and authors’ calculations.
+at the time of its registration. Both actions significantly lowered the
+costs for entrepreneurs to start up a company and the time to obtain
+a business license for operations.8 Nevertheless, it is worth noting
+                                                                                         to switch to the new firm registration process. Therefore, the pattern
+that even though the reform allowed for a considerably more flexible
+                                                                                         of reform timing shows some randomness. To evaluate this point, we
+arrangement for the amounts of subscribed capital and the timing of
+                                                                                         follow the insights of previous work (e.g., Dinc and Gupta, 2011; Pi-
+contribution, this information can be legally binding and subject to
+                                                                                         otroski and Zhang, 2014) and use the Cox proportional hazard model
+governments’ spot checks as long as they are recorded in the company’s
+                                                                                         to assess the potential effects of various local geographic and economic
+bylaws. According to the Law and the judicial interpretation issued by
+                                                                                         factors on the reform timing of the cities.11 This model is flexible in that
+the Supreme People’s Court in 2014, shareholders take full responsibil-
+                                                                                         it does not assume any particular distribution for the time to reform.
+ity for the subscribed registered capital, which represents the maximum
+                                                                                         The results in Table A.1 in the Online Appendix show that no factor is
+liability that debt holders can claim in the event of a default. Therefore,
+                                                                                         statistically significant under the 10% level, supporting our argument
+the replacement of the MPC with the subscribed registered capital did
+                                                                                         that there was little flexibility for local governments to choose their
+not necessarily imply that entrepreneurs will declare any discretionary
+                                                                                         implementation timing based on local incentives.12
+amount of registered capital. Additionally, while entrepreneurs are
+                                                                                             Fig. 1 provides a first impression of the potential impact of the
+allowed to freely declare the timing of contribution for the subscribed
+                                                                                         RCS, where we plot the annual total number of newly registered firms
+registered capital, a long-declared period of contribution may send a
+                                                                                         in China for 2000–2016. The gray vertical line denotes 2012 as the
+signal for business partners to discount the firm’s financial strength.9
+                                                                                         year before the introduction of the RCS.13 We see a clear acceleration
+    The RCS was implemented following a top-down approach. The
+Second Plenary Session of the 18th Communist Party of China (CPC)                        in the total number of new-firm registrations in the post-2012 period
+Central Committee decided to implement the RCS in February 2013,                         (from 1.7 million in 2012 to 5 million in 2016), corresponding to the
+leaving little discretion for local governments to determine whether                     implementation of the RCS.
+to implement it. Like many other policy reforms in China, the central
+authority took a gradual approach to implementing the RCS on a pilot                     3. Data and summary statistics
+basis. The central authority’s general principle is to minimize the risk
+of failure associated with certain local characteristics. Therefore, the                     Our primary data are drawn from an administrative dataset main-
+chosen pilot cities are not clustered; rather, they are located in mostly                tained by the SAIC, which covers all registered firms in China. This
+non-contiguous provinces.10 Additionally, the timing of adopting the                     administrative dataset offers several unique advantages. First, unlike
+RCS was inconsistent across the country. According to our data, 64                       any other comparable datasets previously used in the literature, it
+out of more than 300 cities had implemented the reform before the                        includes all firms operating in China, eliminating concerns about sam-
+nationwide implementation in March 2014. Moreover, after March                           ple selection. Second, the dataset includes the exact establishment
+2014, some variations in implementation timing persisted because of                      and termination dates (if applicable) for all firms, which allow us
+differences in the levels to which local SAIC bureaus were prepared
+
+                                                                                           11
+                                                                                              Local geographic factors include longitude, latitude, elevation, and others;
+  8
+     Our calculation based on the SAIC dataset indicates that the average                local economic variables include real GDP per capita, population density, and
+registered capital for all new firms was significantly reduced from 1785                 others. These factors are sometimes considered to be important selecting crite-
+thousand before the RCS reform to 284 thousand after it, a result consistent             ria for China’s policy experiments under various contexts. For instance, Wang
+with our prediction.                                                                     and Yang (2021) show that positive selection on per capita GDP is prevalent
+   9
+     A typical situation in reality is that many entrepreneurs, especially owners        in China’s policy experiments. Therefore, by showing an insignificant effect of
+of small business startups, do not pay significant amounts of registered capital         these variables in determining the RCS reform timing, it sheds light on the
+during registration, and the actual payments of this capital (partially) depend          potential randomness of the RCS implementation.
+                                                                                           12
+on the subsequent business performance and needs.                                             Additionally, Wang and Yang (2021) argue that the sample selection issue
+  10
+     For instance, the pilot cities include those located in the developed               in policy experimentation is less severe when the policy is directly designated
+Guangdong province, as well as those located in the less-developed Hunan                 and assigned by the central government.
+                                                                                           13
+province. In Guangdong province, pilot cities include relatively rich cities, such            The minor slowdown in 2007/08 may reflect the impact of the economic
+as Dongguan, and relatively less developed cities, such as Yangjiang.                    downturn led by the global recession.
+
+
+                                                                                     3
+H. Cheng et al.                                                                                                         Journal of Development Economics 170 (2024) 103304
+
+
+to construct key variables (i.e., firm creation at the city level) with               exploits the staggered RCS implementation to design a DID strategy,
+monthly frequency. This is very relevant for our study because the                    where the identification relies on the monthly variation in policy
+RCS was implemented promptly, and variations are reflected monthly.                   implementation across cities. Specifically, we estimate the following
+Third, this dataset includes the most recent years, covering the periods              equation:
+before and after RCS implementation, whereas other major firm-level
+                                                                                      𝑦𝑐𝑚𝑡 = 𝛼 + 𝛽𝑅𝐶𝑆𝑐𝑚𝑡 + 𝛾𝑋𝑐𝑡 + 𝜇𝑐 + 𝜑𝑚𝑡 + 𝜔𝑝𝑡 + 𝜀𝑐𝑚𝑡                               (1)
+datasets in China, such as the Annual Survey of Industrial Firms (ASIF),
+ended in 2013. Fourth, unlike the ASIF, which only contains data for                  where the outcome variable 𝑦𝑐𝑚𝑡 is the inverse hyperbolic sine (IHS)
+large manufacturing firms, our dataset covers a full range of industries,             function of the number of newly registered firms or the number of ini-
+including agriculture, mining, manufacturing, building, services, and                 tial employment in newly registered firms in city 𝑐, month 𝑚 ∈ [1, 12],
+others. This is important, as service industries already account for                  and year 𝑡 ∈ [2011, 2016].17 𝑅𝐶𝑆𝑐𝑚𝑡 is a dummy variable indicating RCS
+half of China’s total GDP, and they are the most active industries in                 implementation in a city and equals 1 for the reforming month and all
+firm creation. Fifth, this administrative dataset contains shareholder                subsequent months, and 0 otherwise. 𝜇𝑐 is city fixed effects; 𝜑𝑚𝑡 is year–
+information for all new firms, enabling us to explore the policy’s impact             month fixed effects. The error term is denoted by 𝜀𝑐𝑚𝑡 . In all regressions,
+on the shareholder composition of newly registered firms.                             the standard errors are clustered by city.
+    To clean the data, we retain all newly registered firms with                          Thereafter, we add a set of time-varying control variables 𝑋𝑐𝑡 at the
+prefecture-level city, industry, ownership, and complete registered cap-              city level to the parsimonious specification. These controls, including
+ital information. We exclude the four municipalities (Beijing, Shanghai,              real GDP per capita (in logarithm form), the share of secondary and
+Tianjin, and Chongqing) that are directly governed by the central                     tertiary industries in total GDP, population density (in logarithm form),
+government, and hence, are not comparable to other regular prefectural                government size (measured as the ratio of government expenditure
+cities. To better identify the policy effect, we restrict our sample period           to GDP), and financial development (measured as the ratio of total
+                                                                                      deposits plus loans to GDP), are included to rule out city-year-specific
+to January 2011–December 2016, approximately 24 months before the
+                                                                                      economic conditions that may affect firm entry decision.18 We also add
+first city implemented the RCS reform (December 2012) and 24 months
+                                                                                      a dummy variable at the city–year–month level to capture the potential
+after the last city implemented it (September 2014).14 Thus, our work-
+                                                                                      confounding effect from another pilot, conducted in some cities around
+ing dataset consists of 15,287,111 newly registered firms, including
+                                                                                      late 2014, that simplified registration procedures by allowing specific
+15,138,849 private, 39,772 state-owned, and 108,490 foreign firms
+                                                                                      prerequisite procedures of registration to be completed later. Moreover,
+(fully or partially owned by foreign entities). These newly registered
+                                                                                      to account for regional shocks that may affect firm entry, we further
+firms are mainly concentrated in the service industries, followed by
+                                                                                      add province-year fixed effects (𝜔𝑝𝑡 ) into our specification.19
+manufacturing and agriculture. As the policy variation is at the city–
+                                                                                          Identifying causal effects in this model requires common trends
+year–month level, we aggregate the total numbers of newly registered                  in the treated and non-treated cities before policy implementation,
+firms and initial employment in the newly registered firms at this level.             with no statistically significant firm entry and employment responses
+In addition, we also calculate the city–year–month level total number                 preceding the RCS. To validate this key assumption, we extend the
+of newly registered firms by different categories, such as employment                 standard DID specification to an event-study setting to check if firm
+size, industry, ownership, and number of shareholders.15                              entry/employment responses to the RCS in particular cities and time
+    Our key variable of interest – a dummy variable indicating RCS                    periods are correlated with existing trends. In particular, we consider
+reform implementation – is gathered manually through two channels.                    the following variant of our baseline specification:
+First, we collect the reform timing information for each city based
+on the official notices issued by the local governments, which can be                              ∑
+                                                                                                   6
+                                                                                      𝑦𝑐𝑚𝑡 = 𝛼 +          𝛽𝑘 𝐷𝑐𝑘 + 𝛾𝑋𝑐𝑡 + 𝜇𝑐 + 𝜑𝑚𝑡 + 𝜔𝑝𝑡 + 𝜀𝑐𝑚𝑡                       (2)
+obtained from the PkuLaw and the official websites of the correspond-                              𝑘=−6
+ing provincial or city governments.16 Then, we supplement the official
+notices with news reports released by mainstream/local government-
+controlled media that contained the reform timing information for                       17
+                                                                                           Given the existence of zero new firm entries in a few cities and months,
+different cities. In Online Appendix B, we provide examples of the                    our measure takes the IHS transformation, which is similar to a logarithmic
+search for each channel of data collection (see Figures B.1 and B.2),                 transformation, but presents the feature of well definition over zero values.
+along with a figure documenting the spatial distribution of the RCS                   Following Chari et al. (2021), we use the IHS transformation for outcome
+implementation across cities (see Figure B.3). Finally, all control vari-             variables that contain zero values and use the logarithmic transformation for
+ables at the city level are obtained from various issues of the China                 those without zeros. In Section 4.3.3, we also try several alternative measures
+City Statistical Yearbook. Table A.2 in the Online Appendix provides                  to check the robustness of the results.
+                                                                                        18
+                                                                                           Following the relevant literature, real GDP per capita and the shares of
+detailed definitions of all variables, and summary statistics for the
+                                                                                      secondary and tertiary industries in GDP are included to capture the economic
+regression sample are given in Table 1.
+                                                                                      conditions of the locality that may affect firm entry decisions (e.g., Kong and
+                                                                                      Qin, 2021). It is generally believed that more developed cities may provide
+4. Firm and job creation effects of entry deregulation
+                                                                                      significant lucrative business opportunities, which are likely to attract en-
+                                                                                      trepreneurship. Moreover, higher population density can lead to agglomeration
+4.1. Empirical strategy                                                               and knowledge spillovers, which make firms and workers more productive
+                                                                                      (Duranton and Puga, 2020); thus, entrepreneurs expecting such benefits may
+   Following the previous literature (e.g., Bruhn, 2011; Bruhn, 2013;                 be more willing to start their businesses in more densely populated cities
+Kaplan et al., 2011; Branstetter et al., 2014), our empirical strategy                than in other cities. Furthermore, governments with more fiscal resources are
+                                                                                      able to provide incremental support to new firms, adding to the additional
+                                                                                      attractiveness to start businesses in these regions. Finally, vast amounts of
+  14                                                                                  evidence exist at both the industry and country levels that financial sectors
+     Dongguan is found to be the only city practicing the RCS reform in
+December 2012. All the other cities started to implement it after February            and financial intermediation are conducive to entrepreneurship (e.g., Beck and
+2013, the time the Chinese central authority announced the reform.                    Demirguc-Kunt, 2006; Klapper et al., 2006; Klapper and Love, 2011).
+  15                                                                                    19
+     It is acknowledged that the dataset cannot distinguish the establishment              The rich fixed effects in our specification allow us to exclude the potential
+of new firms from the possible formalization of existing informal firms. While        confounding effects from other events that do not have variations at the
+we are not able to completely rule out this possibility, we provide an in-depth       city–year–month level during our sample period. For instance, in order to
+discussion in Section 4.4 to address this concern within the Chinese context.         effectively reduce the burden on small and micro enterprises, the central
+  16
+     The PkuLaw is a database that provides comprehensive coverage of                 government decided to exempt these enterprises from some administrative fees
+local laws and regulations in China, which is also used by some influential           nationwide from 2012–2014, the effect of which should be controlled by the
+researches such as Chari et al. (2021).                                               year fixed effects in our specification.
+
+
+                                                                                  4
+H. Cheng et al.                                                                                                                      Journal of Development Economics 170 (2024) 103304
+
+Table 1
+Summary statistics.
+ Variables                                   Observations                          Mean                            SD                              Min                             Max
+ FirmEntry_IHS                               23,033                                6.288                           1.181                           2.776                           9.378
+ Employment_IHS                              22,602                                7.331                           1.307                           3.785                           10.586
+ RCS                                         23,033                                0.479                           0.500                           0.000                           1.000
+ GDPPC                                       23,009                                8.707                           0.669                           6.965                           11.320
+ Pop_density                                 22,589                                −1.480                          1.319                           −7.046                          0.997
+ Share_Secondary                             23,033                                47.626                          11.070                          9.942                           89.337
+ Share_Tertiary                              23,033                                38.694                          9.248                           10.145                          85.937
+ Gov_Size                                    23,033                                0.237                           0.190                           0.035                           2.865
+ Fin_Dev                                     21,485                                2.191                           0.914                           0.590                           6.748
+ Simple_Register                             23,033                                0.395                           0.489                           0.000                           1.000
+ Entry_Private                               22,708                                6.277                           1.160                           2.095                           9.366
+ Entry_SOE                                   22,831                                0.899                           0.834                           0.000                           3.690
+ Entry_Foreign                               22,881                                0.905                           1.204                           0.000                           5.841
+ Entry_SingleOwner                           22,703                                5.322                           1.286                           0.881                           9.027
+ Entry_TwoOwner                              22,694                                5.232                           1.252                           0.881                           8.800
+ Entry_ThreeOwner                            21,823                                4.160                           1.080                           1.444                           7.762
+ Night_Lights                                14,980                                1.722                           1.471                           0.010                           15.430
+ Num_Industries                              22,981                                3.635                           0.428                           1.386                           4.277
+ HHI_Industries                              22,889                                0.377                           0.203                           0.000                           1.000
+
+Notes: The basic unit in this table is city-by-year–month. ‘‘FirmEntry_IHS’’ and ‘‘Employment_IHS’’ are the main dependent variables in our estimations, which represent the inverse
+hyperbolic sine (IHS) function of total number of newly registered firms and the IHS function of total number of initial employees in newly registered firms, respectively. ‘‘RCS’’ is
+the treatment variable, which equals 1 if the city has implemented the reform and 0 otherwise. The following seven variables are control variables in our DID estimations: ‘‘GDPPC’’
+is the logarithm of real GDP per capita; ‘‘Pop_density’’ is the logarithm of population density; ‘‘Share_Secondary’’ is the share of the secondary industry in GDP; ‘‘Share_Tertiary’’ is
+the share of the tertiary industry in GDP; ‘‘Gov_Size’’ is the ratio of government expenditure to GDP; ‘‘Fin_Dev’’ is the ratio of total deposits plus loans to GDP; and ‘‘Simple_Register’’
+is a dummy for the reform of simplifying registration procedures in late 2014. Additionally, ‘‘Entry_Private’’, ‘‘Entry_SOE’’, and ‘‘Entry_Foreign’’ are the IHS function of total number
+of newly registered private firms, SOE firms, and foreign firms, respectively. ‘‘Entry_SingleOwner’’, ‘‘Entry_TwoOwner’’, and ‘‘Entry_ThreeOwner’’ are the IHS function of total
+number of newly registered single-owner firms, two-owner firms, and three-or-more-owner firms, respectively. ‘‘Night_Lights’’ is the intensity of night lights. ‘‘Num_Industries’’ is
+the logarithm of the number of two-digit industries the newly registered firms belong to. ‘‘HHI_Industries’’ is the measure of market concentration. For detailed definitions of these
+variables, see Table A.2 in the Online Appendix.
+
+
+where 𝐷𝑐𝑘 is a set of event-time dummy variables for 𝑘 periods relative                          brought about by the RCS significantly increases new firm entry and
+to the RCS implementation in city 𝑐. Thus, the estimated coefficient 𝛽𝑘                          employment. Quantitatively, Columns (3) and (6) indicate that, relative
+measures the lead and lag effect of entry deregulation on firm and job                           to the control cities, the reform led to 36.8% and 30.1% increases
+creation. The dummy for the period before RCS implementation is omit-                            in new firm entry and firms’ initial employment, respectively, in the
+ted (𝑘 = −1), which normalizes the estimates of 𝛽𝑘 . Given the length                            treated cities.20 On average, these figures correspond to an annual
+of exposure to the event, we set a baseline event window, running                                increase of 1559 total newly registered firms (5447 total new workers)
+from 11 and more months before and after the RCS implementation.                                 per city, equivalent to 6.2% of the number of existing firms (1.3% of
+More specifically, we include the following indicators in event time: 9–                         the number of existing urban employment) in a city.21
+10 months pre-event (𝑘 = −5), 7–8 months pre-event (𝑘 = −4), . . . ,                                 To explore the validity of our empirical strategy, we estimate the
+1–2 months pre-event (𝑘 = −1), event month (𝑘 = 0), 1–2 months                                   event-study specification and present the results graphically in Fig. 2.
+post-event (𝑘 = 1), 3–4 months post-event (𝑘 = 2), . . . , 9–10 months                           The figure shows the estimates and 95 percent-level confidence in-
+post-event (𝑘 = 5). As per common practice, we bin up event dummies                              tervals on the event-time dummy variables around the month of RCS
+at the endpoints of the event window, and hence, 11 and more months                              implementation. Each point on the graph represents two months. By
+before or after the RCS are grouped as 𝑘 = −6 and 𝑘 = 6, respectively.                           adjusting the estimates to be relative to the period before RCS imple-
+By focusing on the lead variables (the event dummies leading up                                  mentation – which is set to zero – the point estimates are interpreted
+to policy implementation), their pattern and statistical significance                            as changes in the treated cities’ new firm entry/employment (relative
+provide a direct test of the common trends assumption. Moreover, the                             to the control cities). The results show that new firm entry and jobs
+lag variables (the event dummies after policy implementation) capture                            created in the treated and control cities were on similar paths before
+the dynamic effects of the RCS, as is highly relevant for identifying the                        the RCS was implemented; upon implementation and for the periods
+long-term effects of entry deregulation in China.                                                thereafter, new firm entry and jobs created in the treated cities in-
+                                                                                                 creased significantly relative to other units. These results enhance our
+                                                                                                 confidence in our identification strategy, as it would be difficult to
+4.2. Main results
+
+    Table 2 provides estimates of our baseline specification (1) using the                         20
+                                                                                                       These numbers are much larger than that found in the previous studies
+IHS function of the number of newly registered firms (Columns (1)–(3))                           that examined the effects of deregulation in the form of simplifying registration
+and the IHS function of the number of initial employment in newly reg-                           procedures. For example, Kaplan et al. (2011) estimate the effect of policy that
+istered firms (Columns (4)–(6)) as the dependent variables. We begin                             speeds up firm registration procedures in Mexico; they find only a 5% increase
+the estimation by only controlling for city and year–month fixed effects                         in firm entry after the implementation of the policy. Branstetter et al. (2014)
+in Columns (1) and (4), where the estimated coefficients of the RCS are                          study a reform of simplifying firm registration procedures in Portugal and find
+found to be positive and significantly associated with the creation of                           the reform contributes to a 17% increase in firm creation.
+                                                                                                   21
+                                                                                                       Our data reveals that the average monthly numbers of new firm entry and
+new firms and jobs. We then add major city characteristics and regional
+                                                                                                 initial employment in 2011 (the initial year of our working sample) per city
+shocks to the model continuously in Columns (2) and (5) and Columns
+                                                                                                 are 353 and 1508, respectively. Therefore, the annual increases of total newly
+(3) and (6), respectively. This helps control for possible confounding                           registered firms and total new workers per city brought about by the RCS
+factors that may simultaneously affect RCS implementation and firm                               reform can be calculated as 353*0.368*12=1559 and 1508*0.301*12=5447,
+entry. As shown, the estimated coefficients of the RCS are substantially                         respectively. It is also noted that the average numbers of existing firms and
+robust in both magnitude and significance levels across alternative                              urban employment per city in 2011 are 25,083 and 418,745, respectively,
+specifications. Overall, these findings imply that entry deregulation                            which are obtained from the SAIC and the China City Statistical Yearbook.
+
+
+                                                                                             5
+H. Cheng et al.                                                                                                               Journal of Development Economics 170 (2024) 103304
+
+Table 2
+Baseline Results: Impact of the RCS on Firm Entry and Employment.
+                                   Firm Entry                                                                          Employment
+                                   (1)                    (2)                    (3)                                   (4)                     (5)                    (6)
+ RCS                               0.370***               0.368***               0.368***                              0.368***                0.305***               0.301***
+                                   (0.039)                (0.041)                (0.043)                               (0.043)                 (0.043)                (0.051)
+
+ Controls                          No                     Yes                    Yes                                   No                      Yes                    Yes
+ City fixed                        Yes                    Yes                    Yes                                   Yes                     Yes                    Yes
+ Year–Month fixed                  Yes                    Yes                    Yes                                   Yes                     Yes                    Yes
+ Province-year fixed               No                     No                     Yes                                   No                      No                     Yes
+ Observations                      23,033                 21,041                 21,041                                22,716                  20,859                 20,859
+ R-squared                         0.948                  0.951                  0.961                                 0.877                   0.884                  0.924
+
+Note: This table presents the regression results of specification (1). The dependent variables in Columns (1) to (3) are the IHS function of the number of newly registered firms
+(FirmEntry_IHS), while the dependent variables in Columns (4) to (6) are the IHS function of the number of initial employees in newly registered firms (Employment_IHS). RCS is
+a dummy variable indicating RCS implementation in cities, which equals one for the reforming month and all subsequent months, and zero otherwise. Control variables include
+real GDP per capita (GDPPC), the share of secondary and tertiary industries in total GDP (Share_Secondary and Share_Tertiary), population density (Pop_density), government size
+(Gov_Size), financial development (Fin_Dev), and a dummy variable capturing the pilot in some cities to simplify registration procedures (Simple_Register). Standard errors are
+clustered at the city level. *** 𝑝 < 0.01.
+
+
+explain the discontinuous increase in new firm entry and job creation in                    group and period, with some possibly negative weights. When treat-
+the months immediately following the RCS implementation as a result                         ment effects vary over time or across treated groups, negative weights
+of trends in unobservables. Focusing on the magnitudes of lag variable                      may lead to a negative estimate even if all the average treatment effects
+estimates, our results further suggest that the impact of entry deregula-                   are positive. To address this concern, we alternatively use methods
+tion tends to be stable over time and the policy exerts a long-term effect                  proposed by Borusyak et al. (2024), Cengiz et al. (2019), and Sun
+on stimulating entry of new firms and new job opportunities, which is                       and Abraham (2021) to estimate refined event-study specifications that
+particularly evidenced by the estimate of 11 and more months after the                      account for the staggered treatment timing and possible treatment
+RCS (i.e., 𝑘 = −6).22                                                                       effect heterogeneity in implementing deregulation policy. Reassuringly,
+                                                                                            as shown in Figure A.1 of the Online Appendix, we observe patterns
+4.3. Robustness checks                                                                      similar to that in Fig. 2.23
+
+
+4.3.1. Alternative specifications                                                           4.3.2. Alternative subsamples
+    To check the robustness of the main results, we exploit several alter-                      We further restrict our working sample to be more comparable,
+native specifications. First, because the policy variation is partially at                  and hence, less likely to be subject to certain sample selection issues.
+the provincial level, there may be concern regarding serial correlation                     First, we exclude the capital city of each province from the regression
+in the standard errors of the cities within a province. We account for                      sample, as they rank relatively higher in hierarchical significance and
+this in the baseline specification by clustering standard errors at the                     may not be comparable to other regular (prefectural) cities. The new
+provincial level in Columns (1) and (4) of Table 3; the RCS estimated                       estimation results are reported in Columns (3) and (6) of Table 3 and
+coefficients remain statistically significant at the 1% level.                              are virtually unchanged, suggesting that our baseline results are not
+    Second, we add city-specific time trends into the benchmark model,                      affected by including capital cities.
+which, combined with the existing province-year fixed effects, further                          Second, one may be concerned that if the more-developed cities
+controls for provincial common shocks while capturing any specific                          have a higher chance to be selected as the treated cities, then our
+time trends in firm entry/employment in each city. Compared to the                          baseline estimates are likely to be upward biased because these cities
+                                                                                            would have a faster growth trajectory subsequently. While we believe
+baseline results, the estimated coefficients of interest in Columns (2)
+                                                                                            that this concern should be largely weakened by the parallel trends
+and (5) of Table 3 are largely unchanged in terms of magnitude and
+                                                                                            (between treated and non-treated cities) documented in Fig. 2 and the
+significance level.
+                                                                                            insignificant role of GDP variables in explaining the RCS reform timing
+    Third, recent literature highlights the potential bias relating to
+                                                                                            across cities in Table A.1 in the Online Appendix, we further address
+treatment effect heterogeneity in a staggered DID design (e.g., Borusyak
+                                                                                            this concern by testing whether there are any differential impacts of
+et al., 2024; Callaway and Sant’Anna, 2021; Goodman-Bacon, 2021).
+                                                                                            the deregulation policy between the more- and less-developed cities.
+They point out that the two-way fixed effects estimator can be written
+                                                                                            Specifically, we split our sample into two groups (i.e., ‘‘more-developed
+as a weighted sum of the average treatment effects in each treated
+                                                                                            cities’’ and ‘‘less-developed cities’’) based on the median level of city
+                                                                                            GDP per capita in 2011 and re-estimate specification (1) for the two
+  22
+                                                                                            groups of cities, respectively. The results are reported in Table A.3 in
+      Our main results unambiguously indicate the deregulation policy’s signif-
+                                                                                            the Online Appendix, where we find similar estimates for the RCS in
+icant effect in boosting new firm entry by considerably reducing institutional
+entry barriers and operational transaction costs. These results support the sub-
+                                                                                            both groups of cities. This alleviates the concern of sample selection
+stantial literature that examines the role of institutions – particularly economic          based on economic development in driving our main findings.24
+institutions involving government regulatory policies – in influencing firm
+entry decisions (e.g., Sine et al., 2005; Eesley, 2016). This implies that the
+policy reform impact may partially depend on the pre-reform conditions of                     23
+                                                                                                 It is noted that the result on employment estimated by Sun and Abraham’s
+regional economic institutions. We therefore explore the extent to which the                (2021) method displays wider confidence intervals for the coefficients in
+impact of entry deregulation varies across regions with different institutional             post-reform periods, potentially indicating the sensitiveness of the result on
+environments in Online Appendix C. We find that the effects of the RCS                      employment to this robustness check. Part of the reason might be the relatively
+reform tend to be smaller in provinces with better economic institutions,                   poor quality of data on employment reported by the SAIC.
+                                                                                              24
+which is consistent with the argument that in provinces with relatively strong                   Alternatively, we also try adding the interaction terms of log per capita
+institutions, entrepreneurial activities and firm entry may be less depressed               GDP in 2011 and year–month fixed effects, as well as the interaction terms of
+initially, and hence, the improved economic institutional conditions brought                GDP growth in 2011 and year–month fixed effects to the main specification
+about by the RCS would have a less salient impact in these provinces.                       (1). The inclusion of these interaction terms helps to control for any differential
+
+
+                                                                                        6
+H. Cheng et al.                                                                                                               Journal of Development Economics 170 (2024) 103304
+
+Table 3
+Robustness Checks: Alternative Specifications and Subsamples.
+                                   Firm Entry                                                                          Employment
+                                   (1)                    (2)                    (3)                                   (4)                     (5)                    (6)
+ RCS                               0.368***               0.367***               0.371***                              0.301***                0.296***               0.300***
+                                   (0.056)                (0.043)                (0.046)                               (0.067)                 (0.051)                (0.055)
+
+ Controls                          Yes                    Yes                    Yes                                   Yes                     Yes                    Yes
+ City fixed                        Yes                    Yes                    Yes                                   Yes                     Yes                    Yes
+ Year–Month fixed                  Yes                    Yes                    Yes                                   Yes                     Yes                    Yes
+ Province-year fixed               Yes                    Yes                    Yes                                   Yes                     Yes                    Yes
+ City time trends                  No                     Yes                    No                                    No                      Yes                    No
+ Capital cities                    Included               Included               Excluded                              Included                Included               Excluded
+ Cluster                           Province               City                   City                                  Province                City                   City
+ Observations                      21,041                 21,041                 19,516                                20,859                  20,859                 19,326
+ R-squared                         0.961                  0.966                  0.953                                 0.924                   0.933                  0.916
+
+Note: This table presents regression results of specification (1). The dependent variables in Columns (1) to (3) are the IHS function of the number of newly registered firms
+(FirmEntry_IHS), while the dependent variables in Columns (4) to (6) are the IHS function of the number of initial employees in newly registered firms (Employment_IHS). RCS
+is a dummy variable indicating RCS implementation in cities, which equals one for the reforming month and all subsequent months, and zero otherwise. In Columns (1) and (4),
+we cluster standard errors at the provincial level. In Columns (2) and (5), we add city-specific time trends (i.e., the interaction between the city dummies and the time trends,
+where the time trends are defined as 𝑡 = 𝑦𝑒𝑎𝑟 − 2010) into the baseline specification. In Columns (3) and (6), we exclude the capital city of each province from the regression
+sample. Control variables include real GDP per capita (GDPPC), the share of secondary and tertiary industries in total GDP (Share_Secondary and Share_Tertiary), population
+density (Pop_density), government size (Gov_Size), financial development (Fin_Dev), and a dummy variable capturing the pilot in some cities to simplify registration procedures
+(Simple_Register). Standard errors are clustered at the city level for Columns (2)–(3) and (5)–(6). *** 𝑝 < 0.01.
+
+
+4.3.3. Alternative measures of key variables                                                the reformed cities but have not yet implemented the deregulation
+    Our primary measure of the dependent variables is the IHS transfor-                     reform, and then re-estimate specification (1). The argument here is
+mation of the total number of firm entries/employment, which exhibit                        that if the anticipation effect exists, then it is more likely to affect
+the benefit of well definition over zero values. In this subsection,                        the potential firm entrants in cities that are adjacent to the reformed
+we employ three alternative measures of the dependent variables as                          cities, which should be exposed to the reform in a more direct way.
+robustness checks: (i) the log-transformations of one plus total number                     Columns (1) and (2) of Table 5 report the new estimated results with
+of firm entries/employment, which appear to be the traditional method                       the sample that eliminated the adjacent control cities. The results show
+applied in previous relevant studies (see, for example, Kaplan et al.,                      that the estimated coefficients for RCS are still significantly positive
+2011); (ii) the ratio of the number of newly registered firms to total                      with similar magnitudes as that of the baseline results, suggesting that
+number of existing firms in the last year, and the ratio of the number of                   the anticipation effect is less of a concern.
+initial employees in newly registered firms to total number of existing                         Alternatively, we keep only the city sample that have not yet imple-
+employees in the last year; (iii) the ratio of the number of newly reg-                     mented the RCS reform and designate those cities that are adjacent to
+istered firms to total number of newly registered firms in the last year,                   a reformed city as the treatment group (labeling as ‘‘Neighboring ’’). We
+and the ratio of the number of initial employees in newly registered                        then estimate the DID specification with this new restricted sample and
+firms to total number of initial employees of firms established in the last                 expect to find an insignificant effect of the new designated treatment
+year. The estimated results are shown in Table 4, where we show our                         variable. The rationale here is, again, that if the anticipation effect
+main results to be immune to the alternative measures of the dependent                      exists, then we may find a more significant drop of firm entry in the
+variables.                                                                                  new designated treated cities. The corresponding estimated results are
+    Furthermore, as entry deregulation may take time to generate policy                     reported in Columns (3) and (4) of Table 5. As shown, the estimated
+responses, we alternatively use a one-month lag of the variable of RCS                      coefficients of Neighboring are statistically insignificant, indicating no
+as the independent variable and re-estimate our baseline specification                      evidence on the anticipation effect.
+(1). Additionally, we aggregate our dataset from year–month-level to
+year-quarter-level and re-estimate our model to further alleviate the
+                                                                                            4.3.5. Addressing the concern of political incentives
+lagged effect issue. As shown in Table A.4 in the Online Appendix, our
+                                                                                                One other possible confounding factor might be the political in-
+baseline results are largely unaffected, with slightly differences in the
+                                                                                            centives of local governments. That is, in recent years, the Chinese
+magnitudes of the estimated coefficients.
+                                                                                            central government has placed much emphasis on encouraging the
+                                                                                            development of small and medium-sized firms, which may incentivize
+4.3.4. Addressing the concern of the anticipation effect
+                                                                                            local governments to meet this political goal by making the local
+    A potential threat to the staggered implementation of the RCS
+                                                                                            economic environment easier for newly registered small and medium-
+reform across cities is that new potential firm entrants, especially those
+                                                                                            sized firms to operate in. While this political factor may be relevant
+with low capital, may learn that the reform is on the horizon, and
+                                                                                            for explaining the overall increase of firm entry in the nation, it should
+hence, strategically delay registration until after the reform is locally
+                                                                                            not be a valid concern for our estimations because political incentives
+implemented. If this occurs, then our baseline estimates are likely to
+                                                                                            are somewhat universal across localities, lowering much of its power in
+be biased.
+                                                                                            explaining the relative differences in policy effect between the treated
+    To rule out this concern of the anticipation effect, we follow Zhang
+(2023) to drop those city samples that are geographically adjacent to                       and control cities.
+                                                                                                Nevertheless, to address this concern more thoroughly, we test
+                                                                                            whether city leaders confronted with a higher level of political in-
+                                                                                            centives may lead to a higher level of firm entry in the cities in the
+time path of firm entry that is correlated with baseline economic character-
+                                                                                            post-deregulation period. We follow the literature to proxy political
+istics and is particularly useful to address the potential concern regarding
+differential policy implementation paces across places. Our estimation results              incentives of city leaders by employing the ages of city secretaries
+show no significant impact of the inclusion of these interaction terms on                   (Yan and Yuan, 2020). Particularly, we split our sample into ‘‘high
+our main estimates, further lessening the selection concern based on local                  political incentive cities’’ and ‘‘low political incentive cities’’ based on
+economic development.                                                                       a dummy variable indicating whether the city’s secretary is below the
+
+                                                                                        7
+H. Cheng et al.                                                                                                                 Journal of Development Economics 170 (2024) 103304
+
+Table 4
+Robustness checks: Alternative definitions of dependent variables.
+                                   Firm Entry                                                                            Employment
+                                   (1)                     (2)                     (3)                                   (4)                     (5)                     (6)
+ RCS                               0.364***                0.006***                0.032***                              0.300***                0.001***                0.021***
+                                   (0.043)                 (0.001)                 (0.005)                               (0.051)                 (0.000)                 (0.005)
+
+ Controls                          Yes                     Yes                     Yes                                   Yes                     Yes                     Yes
+ City fixed                        Yes                     Yes                     Yes                                   Yes                     Yes                     Yes
+ Year–Month fixed                  Yes                     Yes                     Yes                                   Yes                     Yes                     Yes
+ Province-year fixed               Yes                     Yes                     Yes                                   Yes                     Yes                     Yes
+ Cluster                           City                    City                    City                                  City                    City                    City
+ Observations                      21,019                  20,912                  20,977                                20,859                  18,008                  20,824
+ R-squared                         0.961                   0.659                   0.585                                 0.924                   0.756                   0.430
+ Mean of Dep. Var.                 5.605                   0.019                   0.104                                 6.642                   0.004                   0.097
+
+Note: This table presents regression results of specification (1). The dependent variables in Columns (1) and (4) are the logarithm of the total number of newly registered firms
+(FirmEntry_Log) and the logarithm of the total number of initial employees in newly registered firms (Employment_Log), respectively. The dependent variables in Columns (2) and
+(5) are the ratio of the number of newly registered firms to total number of existing firms in the last year and the ratio of the number of initial employees in newly registered
+firms to total number of existing employees in the last year, respectively. It is noted that data on total number of existing employees are obtained from the China City Statistical
+Yearbooks. The dependent variables in Columns (3) and (6) are the ratio of the number of newly registered firms to total number of newly registered firms in the last year and
+the ratio of the number of initial employees in newly registered firms to total number of initial employees of firms established in the last year. ‘‘Mean of Dep. Var.’’ indicates
+the mean value of corresponding dependent variables in Columns (1)-(6). Control variables include real GDP per capita (GDPPC), the share of secondary and tertiary industries in
+total GDP (Share_Secondary and Share_Tertiary), population density (Pop_density), government size (Gov_Size), financial development (Fin_Dev), and a dummy variable capturing
+the pilot in some cities to simplify registration procedures (Simple_Register). Standard errors are clustered at the city level. *** 𝑝 < 0.01.
+
+
+Table 5
+Robustness checks: Addressing the concern of anticipation effect.
+                                     Dropping Adjacent Control Cities                                                     Adjacent VS Non-Adjacent Control Cities
+                                     Firm Entry                     Employment                                            Firm Entry                   Employment
+                                     (1)                            (2)                                                   (3)                          (4)
+ RCS                                 0.410***                       0.348***
+                                     (0.049)                        (0.058)
+ Neighboring                                                                                                              −0.004                       0.003
+                                                                                                                          (0.030)                      (0.038)
+
+ Controls                            Yes                            Yes                                                   Yes                          Yes
+ City fixed                          Yes                            Yes                                                   Yes                          Yes
+ Year–Month fixed                    Yes                            Yes                                                   Yes                          Yes
+ Province-year fixed                 Yes                            Yes                                                   Yes                          Yes
+ Observations                        20,752                         20,572                                                11,541                       11,456
+ R-squared                           0.961                          0.924                                                 0.956                        0.923
+
+Note: Columns (1) and (2) drop those cities that are geographically adjacent to the reformed cities but have not yet implemented the deregulation reform. Columns (3) and (4)
+keep cities that have not yet implemented the RCS reform and designated those cities that are adjacent to a reformed city as the treatment group (labeling as “Neighboring”). The
+dependent variables in Columns (1) and (3) are the IHS function of the number of newly registered firms (FirmEntry_IHS), while the dependent variables in Columns (2) and (4)
+are the IHS function of the number of initial employees in newly registered firms (Employment_IHS). Control variables include real GDP per capita (GDPPC), the share of secondary
+and tertiary industries in total GDP (Share_Secondary and Share_Tertiary), population density (Pop_density), government size (Gov_Size), financial development (Fin_Dev), and a
+dummy variable capturing the pilot in some cities to simplify registration procedures (Simple_Register). Standard errors are clustered at the city level. *** 𝑝 < 0.01.
+
+
+age of 57, and then re-estimate specification (1) for both subsamples.25                      than real firm creation. As we noted previously, our dataset does not
+A statistically significant difference estimate between the two groups of                     allow us to test this possibility formally. Nevertheless, we believe this
+cities would indicate an additional role of political incentives in shaping                   issue may be less of a concern in our research context for the reasons
+the effect of RCS. The corresponding estimation results are reported                          presented below.
+in Table 6, where we find the estimates in both subsamples to be                                  First, previous literature has already documented that informal
+quantitatively similar and the equality test also showing no significant                      firms rarely transition to formality, which supports our argument that
+difference between the two estimates. This further reduces the concern                        the detected firm entry effect of the RCS reform is less likely to be the
+regarding political incentives leading to a bias in our baseline estimates.                   result of firm formalization. Particularly, as summarized by La Porta
+                                                                                              and Shleifer (2014), informal firms are typically unproductive, small,
+4.4. Firm creation or firm formalization?                                                     and run by uneducated entrepreneurs. While access to bank finance is
+                                                                                              expected to be the major benefit of being a formal firm, the lack of hu-
+   While our main results suggest that the RCS largely promotes firm                          man capital diminishes such a benefit. This is because banks may only
+entry, one may be concerned that the observed firm entry effect is                            lend to skilled entrepreneurs, require professional accounting systems,
+driven by the possible formalization of existing informal firms, rather                       and demand a high return on investment that informal firms usually
+                                                                                              cannot provide. Besides, as informal firms typically produce low-quality
+                                                                                              products and sell to low-income consumers, they have little desire to
+  25
+      Since 1982, China has implemented the mandatory retirement system,                      innovate and expand in the market. Thus, becoming formalized is not
+under which city leaders are required to retire at the age of 60 if they are
+                                                                                              attractive enough to the informal firms; instead, evading taxes is far
+not promoted to a higher position; the probability of being promoted usually
+                                                                                              more attractive. According to a World Bank survey, informal firms may
+decreases as age increases. Notably, most city secretaries not promoted by the
+age of 57 are placed in secondary departments. Therefore, city leaders have                   evade as much as 75% of the taxes that they are required to pay.
+little political incentive when they are above the age of 57 (Yan and Yuan,                       Overall, as the benefit of becoming formalized is too small to offset
+2020).                                                                                        its associated costs, such as increased taxes and regulations, it has been
+
+                                                                                         8
+H. Cheng et al.                                                                                                               Journal of Development Economics 170 (2024) 103304
+
+Table 6
+Robustness checks: Addressing the concern of political incentives.
+                                            Firm entry                                                                               Employment
+                                            Age > 57                         Age ≤ 57                                                Age > 57                         Age ≤ 57
+                                            (1)                              (2)                                                     (3)                              (4)
+ RCS                                        0.365***                         0.367***                                                0.244**                          0.299***
+                                            (0.059)                          (0.048)                                                 (0.096)                          (0.055)
+
+ Controls                                   Yes                              Yes                                                     Yes                              Yes
+ City fixed                                 Yes                              Yes                                                     Yes                              Yes
+ Year–Month fixed                           Yes                              Yes                                                     Yes                              Yes
+ Province-year fixed                        Yes                              Yes                                                     Yes                              Yes
+ Difference                                                 0.002 (0.075)                                                                             0.055 (0.108)
+ Observations                               2,287                            18,454                                                  2,238                            18,319
+ R-squared                                  0.980                            0.960                                                   0.957                            0.923
+
+Note: This table presents the regression results of specification (1). The dependent variables in Columns (1) and (2) are the IHS function of the number of newly registered firms
+(FirmEntry_IHS), while the dependent variables in Columns (3) and (4) are the IHS function of the number of initial employees in newly registered firms (Employment_IHS).
+Columns (1) and (3) are regressions for cities with leaders above the age of 57, while Columns (2) and (4) are regressions for cities with leaders below the age of 57. RCS is
+a dummy variable indicating RCS implementation in cities, which equals one for the reforming month and all subsequent months, and zero otherwise. The row of ‘‘Difference’’
+reports the difference between the coefficients of RCS in both subsamples and their corresponding standard errors are displayed in the parentheses. Control variables include real
+GDP per capita (GDPPC), the share of secondary and tertiary industries in total GDP (Share_Secondary and Share_Tertiary), population density (Pop_density), government size
+(Gov_Size), financial development (Fin_Dev), and a dummy variable capturing the pilot in some cities to simplify registration procedures (Simple_Register). Standard errors are
+clustered at the city level. ** 𝑝 < 0.05, *** 𝑝 < 0.01.
+
+
+difficult to convert informal firms into formal ones, even with the assis-                      In sum, for all the above reasons, it seems to be prudent to argue
+tance of subsidies. Despite a decade of reforms and efforts in developing                   that our detected policy effect of entry deregulation is not likely to be
+countries to promote firm formalization, the trend of informality has                       significantly driven by the possible formalization of existing informal
+barely improved. For instance, a field experiment in Belo Horizonte                         firms.
+(a city in the Brazilian state of Minas Gerais) tested what government
+actions promote firm formalization and concluded that most informal                         5. Market dynamics and efficiency
+firms do not formalize unless they are forced to do so (De Andrade
+et al., 2013). Likewise, other empirical studies conducted in Peru, Sri                        As the purpose of the deregulation policy was to remove the MPC
+Lanka, and Mexico indicated no effect on firm formalization when                            requirements as a barrier to firm entry, by its very nature, the policy
+easing the firm registration process and reimbursing the direct costs                       may have a stronger effect on encouraging entrepreneurs who are
+of registration (Jaramillo, 2009; Bruhn, 2013; De Mel et al., 2013).                        more financially constrained and/or risk averse. This points to the
+    Second, while informality is considered to be widespread in emerg-                      importance of exploiting the characteristics of new entrants and the
+ing markets and developing economies (EMDEs), informality in China                          associated industry dynamics that eventually shape the (supply-side)
+is relatively low. Based on the World Bank Informal Economy Database,                       market dynamics and efficiency.
+in 2012, only 4.2% of the total number of firms in China were informal,
+and the estimated informal output was around 11.8% of GDP.26 As                             5.1. New market participants
+shown in Figure A.2 of the Online Appendix, China is among the top
+10 countries with the lowest share of informal output worldwide, and                            To begin, we explore the characteristics of the new start-ups that
+its share is comparable to that of several highly developed countries,
+                                                                                            emerged following the policy reform. First, we calculate the number
+such as Singapore and Japan.
+                                                                                            of newly registered firms by size for each city by year–month, where
+    Lastly, it is noted that firms with 10 or more employees are less
+                                                                                            size is measured by the level of initial employment in newly registered
+likely to remain informal because registering formally will make it
+                                                                                            firms. All firms are categorized into nine groups according to the
+easier for them to run advertisements and secure permanent locations
+                                                                                            US Bureau of Labor Statistics, ranging from 1–4 employees to equal
+for their business (De Mel et al., 2013). Accordingly, if the detected
+                                                                                            and greater than 1000 employees.28 We then estimate the baseline
+firm entry effect of the RCS is mainly driven by firm formalization, we
+                                                                                            specification (1), alternatively using entry of new firms of different
+may expect not to see the salient effects of the RCS on promoting the
+                                                                                            sizes as the dependent variable and graph the corresponding estimates
+entry of relatively large firms. However, we find in Section 5.1 that the
+                                                                                            and associated 95 percent confidence intervals in Fig. 3. Our estimates
+reform exerts significant effects on promoting the entry of relatively
+                                                                                            clearly indicate a downward-sloping effect of entry deregulation—the
+large firms (see Fig. 3), which further lessens the formalization con-
+cern. Additionally, previous literature also suggests that informal firms                   estimated effect is strongest for firms with 1–4 employees and continues
+mostly concentrate in the private service sector, rather than the public                    to decline. Nevertheless, entry deregulation continues to positively
+service sector (Park et al., 2012).27 Nevertheless, our subsequent results                  and statistically significantly stimulate new entry of relatively large
+in Section 5.2 show that the firm entry effect of the RCS is well shared                    firms (i.e., firms with 100–249 employees). Thus, entry deregulation
+across industries, including public service industries, such as research                    in China induces large policy effects that are quite broadly shared
+and public facilities (see Panel A of Fig. 4).                                              across firms of varying sizes, exhibiting substantially stronger effects
+                                                                                            than those found in developed countries like Portugal.29 Prior to the
+                                                                                            reform, many barriers to entry for firms consisted of non-pecuniary
+  26
+     Notably, informal firms and informal employment are not the same                       regulations; therefore, our results suggest that the RCS – by eliminating
+concept for the simple reason that formal firms can also hire a number of
+informal workers without contracts or pension contributions. Therefore, while
+                                                                                              28
+the estimated informal employment in China may be large (e.g., 19.9%–37.2%                       The nine groups are: [1–4], [5–9], [10–19], [20–49], [50–99], [100–249],
+based on Park et al. (2012)), the share of informal firms is much lower in                  [250–499], [500–999], and ≥1000.
+                                                                                              29
+China.                                                                                           In particular, Branstetter et al. (2014) find that entry deregulation in
+  27
+     The private service sector includes transport, information, whole-                     Portugal was only successful in stimulating entry of very small firms (with
+sale/retail, hotel/food, etc. The public service sector includes finance, research,         fewer than five employees) and those owned by poorly educated entrepreneurs
+public facilities, health/social security, education, etc.                                  or operating in low-technology sectors.
+
+
+                                                                                        9
+H. Cheng et al.                                                                                                                Journal of Development Economics 170 (2024) 103304
+
+
+
+
+                                                                                        Fig. 3. Policy effects by firm size.
+                                                                                        Notes: This figure plots the estimated coefficients and 95% confidence intervals
+                                                                                        of 𝛽 from specification (1), alternatively using the IHS function of the number
+                                                                                        of newly registered firms of different sizes as the dependent variable. Each
+                                                                                        point represents an estimate from a separate regression. All newly registered
+                                                                                        firms are categorized into nine groups in terms of their number of employees
+                                                                                        (according to the US Bureau of Labor Statistics). Standard errors are clustered
+                                                                                        at the city level.
+
+
+
+                                                                                        firms (Cong et al., 2019). Foreign firms, in contrast, are endowed with
+                                                                                        both external/overseas financial resources and preferential tax treat-
+                                                                                        ment (e.g., Liu and Martinez-Vazquez, 2014). Thus, by substantially
+                                                                                        lowering the requirements for registered paid-in capital, the examined
+                                                                                        entry deregulation is expected to have the most significant impact on
+                                                                                        private firm entry.
+                                                                                            Panel A of Table 7 documents the deregulation policy’s average
+                                                                                        treatment effect on firm entry categorized by ownership. Column (1)
+                                                                                        clearly shows that the policy significantly promotes creation of private
+Fig. 2. Event-study estimates: Impact of the RCS on firm and job creation.              firms. In contrast, Column (2) suggests a quantitatively much smaller
+Notes: This figure plots the estimated coefficients and 95% confidence intervals
+                                                                                        impact of the deregulation policy on promoting the entry of SOEs
+of 𝛽𝑘 from regressions of specification (2). The dependent variables are the IHS
+function of the number of newly registered firms (FirmEntry_IHS) in Panel A             (and only statistically significant at the margin); the effect on foreign
+and the IHS function of the number of initial employees in newly registered             firms, as indicated in Column (3), is, on average, negative but statis-
+firms (Employment_IHS) in Panel B. The horizontal axis measures the number              tically insignificant. Overall, these results support our conjecture that
+of periods since the RCS, and each period on the graph represents two months.           entry deregulation has the most favorable effect on encouraging the
+The coefficient for the 1–2 months before the RCS (k = −1) is normalized
+                                                                                        development of private firms while mostly leaving SOEs and foreign
+to zero. All estimated coefficients can be interpreted as changes in new firm
+entry/employment compared to the months before the RCS (indicated by                    firms intact. A potential explanation is what we previously highlighted
+the vertical line), conditional on city, year–month, and province-year fixed            regarding SOEs and foreign firms being less likely to be constrained
+effects, and a series of control variables at the city level, including real GDP        by the MPC requirements, so that they tend to benefit less from the
+per capita (GDPPC), the share of secondary and tertiary industries in total             RCS enactment. On the contrary, private firms are more financially
+GDP (Share_Secondary and Share_Tertiary), population density (Pop_density),
+government size (Gov_Size), financial development (Fin_Dev), and a dummy                constrained and would benefit more from the RCS.
+variable capturing the pilot in some cities to simplify registration procedures             Third, another potentially valuable but less discussed area in the
+(Simple_Register). Standard errors are clustered at the city level.                     literature, is entry deregulation’s impact on new firm shareholder com-
+                                                                                        position. We posit that entry deregulation significantly reduces business
+                                                                                        start-up capital, which, in turn, increases the relative risk-taking capac-
+MPC requirements – generates a sizable impact on firm entry, even for                   ity of business owners—lower capital requirements make it more af-
+relatively large firms.                                                                 fordable for all investors to bear the costs associated with the potential
+    Second, we explore the ownership effect of the deregulation policy.                 failure of new business start-ups.
+A key feature of the Chinese market economy is that it originated                           Accordingly, we hypothesize entry deregulation to have a stronger
+in the planned economy, and, for a long time after the onset of the                     effect on promoting the entry of firms with fewer shareholders. To
+marketization reform in 1978, government policies have been designed                    confirm this prediction and identify this novel effect of the policy, we
+to favor state-owned enterprises (SOEs) and foreign enterprises. Con-                   leverage our dataset’s unique features – the shareholder information for
+sequently, private firms – compared to SOEs and foreign enterprises                     each new firm – to calculate the number of new firms with one, two,
+– have, in general, faced the most severe obstacles to development,                     and three or more shareholders for each city by year–month. We thus
+especially regarding access to financial credit and their relatively heavy              re-estimate specifications (1) using all these variables as the dependent
+tax burden. Specifically, SOEs always have a more effective connection                  variables. The estimated results, presented in Panel B of Table 7, show
+with the government and better access to bank credit than other types                   that while the RCS significantly promoted the entry of new firms,
+of firms, as a large number of banks that hold the majority of funds,                   regardless of the types of shareholder composition, the number of new
+are state-owned, and are significantly influenced by various levels of                  firms with single shareholders increases much more than the number
+government. This biases the allocation of credit across different types of              of new firms with two or more shareholders. These results may be
+
+                                                                                   10
+H. Cheng et al.                                                                                                                     Journal of Development Economics 170 (2024) 103304
+
+
+
+
+Fig. 4. Impacts of the RCS on industrial base and dynamics.
+Notes: Panel A plots the estimated coefficients and 95% confidence intervals of 𝛽 from specification (1), alternatively using the IHS function of the number of
+newly registered firms by different sectors as the dependent variable. Each point represents an estimate from a separate regression. All newly registered firms are
+categorized into 18 sectors based on the Chinese Standard Industrial Classification Codes by city by year–month. The horizontal dashed line indicates the average
+treatment effect obtained from Column (3) of Table 2. Panel B plots the correlation coefficients and the corresponding 95% confidence intervals between the
+estimated coefficients for each of the 31 two-digit manufacturing industries and the corresponding industry average total assets. Each point represents a two-digit
+manufacturing industry. The estimated coefficients are obtained from alternative regressions of specification (1), using the IHS function of the number of newly
+registered firms by two-digit manufacturing industries. The average assets of the manufacturing industries are calculated based on the 2008 National Economic
+Census. Panels C and D plot the estimated coefficients and 95% confidence intervals of 𝛽𝑘 from regressions of specification (2). The horizontal axis measures the
+number of periods since the RCS, and each period on the graphs of Panels C and D represents two months. The coefficient for the 1–2 months before the RCS (k
+= −1) is normalized to zero. The dependent variables are the logarithm of the number of distinct two-digit industries with new entrants (Num_Industries, Panel
+C) and the averaged Herfindahl–Hirschman Index across two-digit industries (HHI_Industries, Panel D).
+
+
+
+
+Table 7
+Ownership and Shareholder Effects.
+                                 Panel A                                                                                  Panel B
+                                 (1)                       (2)                     (3)                                    (4)                      (5)                    (6)
+                                                                                                                          Entry_Single             Entry_Two              Entry_Three
+                                 Entry_Private             Entry_SOE               Entry_Foreign                          Owner                    Owner                  Owner
+ RCS                             0.354***                  0.082                   −0.002                                 0.337***                 0.165***               0.208***
+                                 (0.045)                   (0.064)                 (0.065)                                (0.066)                  (0.041)                (0.040)
+
+ Controls                        Yes                       Yes                     Yes                                    Yes                      Yes                    Yes
+ City fixed                      Yes                       Yes                     Yes                                    Yes                      Yes                    Yes
+ Year–Month fixed                Yes                       Yes                     Yes                                    Yes                      Yes                    Yes
+ Province-year fixed             Yes                       Yes                     Yes                                    Yes                      Yes                    Yes
+ Observations                    20,874                    21,072                  21,085                                 20,892                   20,864                 20,053
+ R-squared                       0.958                     0.340                   0.815                                  0.923                    0.956                  0.935
+
+Note: This table presents the regression results of specification (1). The dependent variables in Panel A are the IHS function of the number of newly registered private firms
+(Entry_Private), state-owned firms (Entry_SOE), and foreign firms (Entry_Foreign), respectively. The dependent variables in Panel B are the IHS function of the number of newly
+registered firms with one (Entry_SingleOwner), two (Entry_TwoOwner), and three or more shareholders(Entry_ThreeOwner), respectively. RCS is a dummy variable indicating RCS
+implementation in cities, which equals one for the reforming month and all subsequent months, and zero otherwise. Control variables include real GDP per capita (GDPPC), the
+share of secondary and tertiary industries in total GDP (Share_Secondary and Share_Tertiary), population density (Pop_density), government size (Gov_Size), financial development
+(Fin_Dev), and a dummy variable capturing the pilot in some cities to simplify registration procedures (Simple_Register). Standard errors are clustered at the city level. *** 𝑝 < 0.01.
+
+
+
+
+                                                                                             11
+H. Cheng et al.                                                                                                            Journal of Development Economics 170 (2024) 103304
+
+
+interpreted as evidence of the increase in risk-taking capacity of en-                     dependent variable. Panels C and D of Fig. 4 display the correspond-
+trepreneurs, and hence, encouraging single shareholdership.30 Overall,                     ing dynamic estimation results, where we find that the deregulation
+our analyses imply that the RCS reform – beyond its effectiveness in                       policy significantly increases the number of distinct industries with
+stimulating the economy by encouraging new firm entry – substantially                      new entrants and reduces the concentration of economic activity. These
+shapes the market dynamics in terms of its participants.                                   results suggest the deregulation policy’s positive effect in diversifying
+                                                                                           industrial bases, which has been viewed as an important source of
+5.2. Industrial base and dynamics                                                          economic development (e.g., Hausmann and Rodrik, 2003; Imbs and
+                                                                                           Wacziarg, 2003; Fonseca and Matray, 2022).
+    At the industry level, we first explore the entry pattern across broad
+sectors by categorizing the number of newly registered firms into 18                       5.3. Efficiency implications
+sectors based on the Chinese Standard Industrial Classification (SIC)
+Codes for each city by year–month. We obtain the sectoral effects of                           The ultimate objective of entry deregulation is to improve economic
+entry deregulation by re-estimating model (1) using the number of                          efficiency by encouraging new firm entry and the resulting intensified
+newly registered firms in different sectors as the dependent variable.                     market competition.33 For this reason, it would be particularly relevant
+The results, as presented in Panel A of Fig. 4, indicate that the policy                   and important to uncover the efficiency implications of the RCS re-
+effects on traditional monopolistic industries (including mining, utility                  form. Nevertheless, an in-depth analysis on this point is challenging
+services, finance, education, and health/social security) are quantita-                    because it would require detailed balance sheet data for both the
+tively smaller. Additionally, our estimates display the greatest policy                    newly registered and incumbent firms at the city–year–month level,
+impact on the construction industry (0.439), supporting Branstetter                        which, unfortunately, are not available.34 Our previous analyses have
+et al.’s (2014) findings for a case in Portugal.31 The estimated magni-                    somewhat indicated the potential efficiency-improvement effect of the
+tude of the policy effect on the manufacturing sector is modest (0.318),                   deregulation policy by showing the increased facilitation of the entry
+which may generally reflect the relatively high entry cost for start-ups                   of small and single-owner private firms and the diversification of
+in this sector.                                                                            industrial bases. In this subsection, we continue to add evidence on the
+    To elucidate this last point, we calculate the number of new firms                     potential efficiency-improvement effect of the RCS by exploiting data
+in each of the 31 two-digit manufacturing industries and estimate                          from nighttime lights intensity, which appears to be the only variable
+the corresponding policy effects of the RCS on promoting firm entry                        with data available at the city–year–month level and one that is related
+in each of the manufacturing industries. We then link the estimates                        to local economic development.
+to the average assets of each two-digit manufacturing industry (in                             Particularly, as GDP data are not available at the city–year–month
+logarithm form).32 As presented in Panel B of Fig. 4, the scatter plot of                  level, we adopt the city–year–month level nighttime lights data as
+the two variables indicates a strong and negative correlation between                      a proxy for economic growth (and hence economic efficiency). As
+them, with a linear estimated coefficient of −0.054 that is statistically                  explicitly argued by Henderson et al. (2012), a region with higher
+significant at the 5% level. This suggests that the business start-up effect               nighttime lights intensity observed by the sensor implies a higher level
+of entry deregulation tends to be larger for industries requiring fewer                    of human activities, and therefore, suggests a higher level of economic
+assets and thus facing lower entry costs.                                                  development. This method of using nighttime lights data as a proxy
+    Despite the relatively different strengths of the deregulation policy                  of economic growth has been widely used in many previous studies,
+in stimulating firm entry in various industries, it is clear from Panels                   such as Henderson et al. (2012), Gennaioli et al. (2013), and Fiorini
+A and B of Fig. 4 that the policy’s stimulating effect is well shared                      et al. (2021). The nighttime lights data are obtained from the Visible
+across almost all industries, which, in turn, has significant implications                 Infrared Imaging Radiometer Suite (VIIRS) Day/Night Band (DNB),
+for diversifying industrial bases in cities. To further explore this point,                which produces monthly average radiance composite images from the
+we follow Fonseca and Matray (2022) and calculate for each city                            VIIRS satellite launched by the National Oceanic and Atmospheric Ad-
+and year–month the number of distinct two-digit industries with new                        ministration (NOAA).35 The VIIRS-DNB sensor captures various sources
+entrants and the averaged Herfindahl–Hirschman Index across two-                           of low-light emissions from Earth, such as city lights, which reflects
+digit industries (HHI-industries). We then use these alternatively as the                  several aspects of human activities.
+                                                                                               Using the city–year–month level of nighttime lights intensity as
+                                                                                           the dependent variable, we re-estimate specifications (1) and (2). The
+  30
+     Notably, since the RCS reform significantly lowered the costs for en-
+                                                                                           corresponding results for the average treatment effect and the dynamic
+trepreneurs to start up a company, it should mechanically lead to an increase
+                                                                                           effect are displayed in Table A.5 of the Online Appendix and Fig. 5,
+for the entry of single-owner firms. Specifically, before the reform, there
+                                                                                           respectively. As shown, the RCS reform significantly increased the
+presumably were some entrepreneurs who did not have the necessary capital
+to meet the registration requirements, and who were unable to secure the                   nighttime lights intensity of the treated cities, relative to the control
+necessary capital from other potential partners. After the reform, some of these           cities, after the implementation of the deregulation policy. On average,
+entrepreneurs were able to enter the market. Such entry could be risky because             the reform led to a 5.87% increase in the nighttime lights intensity
+of the absence of partners to share the risk. However, it is also reasonable
+to think that these entries would have been efficiency-enhancing because
+                                                                                             33
+entrepreneurs would otherwise not have taken the risk. Therefore, it would                      Fernandes et al. (2018) find that entry deregulation in Portugal in 2005
+be quite interesting to investigate the performance of these single-owner firms            significantly boosted market competition, consequently leading to better firm
+in the future research when relevant data become available.                                performance. Similarly, by examining compulsory industrial licensing deregu-
+  31
+     Panel A of Fig. 4 also suggests that the average treatment effect is mainly           lation in India, Alfaro and Chari (2014) find that the deregulation significantly
+driven by the policy effects on sectors with largest shares of newly registered            increased the number of small firms and productivity in industries with easier
+firms. For sectors of Agriculture, Manufacturing, Construction, Transport,                 start-up rules.
+                                                                                             34
+Leasing, and Residential Service, they take up 76.9% of all newly registered                    The most detailed firm-level database in China is the ASIF, which only
+firms in the market and they also exhibit relatively large policy effects (with            contains yearly rather than monthly data and is available up to 2013.
+                                                                                             35
+estimated coefficients ranging from 0.292 to 0.439). Particularly, sectors of                   Compared to the widely-used DMSP nighttime lights yearly data in eco-
+construction and transport account for 42.5% of all newly registered firms,                nomic research, the VIIRS nighttime lights data are shown to be more accurate
+and they exhibit the greatest policy effects (i.e., 0.439 and 0.402, respectively),        and considered to be a better proxy for local economic activity (Gibson et al.,
+which largely dominate the average treatment effect.                                       2021). It is also noted that the monthly nighttime lights data are only available
+  32
+     The average industry assets are calculated based on the 2008 National                 from January 2013; thus, the sample used in the regressions for Table A.5 and
+Economic Census, the latest census that we could access.                                   Fig. 5 is from January 2013 to December 2016.
+
+
+                                                                                      12
+H. Cheng et al.                                                                                                          Journal of Development Economics 170 (2024) 103304
+
+
+                                                                                         of the Online Appendix suggest no significant effect of the RCS on
+                                                                                         the survival rates of new firms, regardless of the use of alternative
+                                                                                         measures of survival rates as the dependent variable. This result differs
+                                                                                         from the aforementioned conjecture and the finding in Branstetter et al.
+                                                                                         (2014) for the case in Portugal where deregulation tended to reduce
+                                                                                         the survival rates of new entrants. A possible explanation for this
+                                                                                         is related to institutional differences, that is, entrepreneurs are more
+                                                                                         severely constrained by the entry obstacles in developing countries,
+                                                                                         such as China, and hence, the release of these obstacles is more likely
+                                                                                         to improve overall market efficiency, rather than resulting in the entry
+                                                                                         of low qualified entrepreneurs.
+
+
+                                                                                         6. Conclusions
+
+
+                                                                                             Over the past decades, entry deregulation has been a worldwide
+                                                                                         trend, aimed at promoting economic development. Accordingly, this
+Fig. 5. Event-study estimates: Night lights intensity.
+                                                                                         study examines the causal effect of a novel entry deregulation reform,
+Notes: This figure displays the dynamic effects of the RCS on economic growth
+proxied by the night lights intensity. It shows the estimated coefficients and           in the form of eliminating MPC requirements in China, on firm and job
+95% confidence intervals of 𝛽𝑘 from regressions of specification (2). The                creation. By employing nationwide administrative data on firm regis-
+dependent variable is the night lights intensity (Night_Light) measured by               tration and a quasi-experimental approach, we document substantially
+the radiance values captured by the VIIRS-DNB sensor in each city in each
+                                                                                         stronger effects by eliminating MPC requirements than those reported
+year–month. The horizontal axis measures the number of periods since the
+RCS, and each period on the graph represents two months. The coefficient                 by other deregulation policies explored in prior studies based on prac-
+for the 1–2 months before the RCS (k = −1) is normalized to zero. All                    tices in other countries. Moreover, we find that while eliminating MPC
+estimated coefficients can be interpreted as changes in dependent variables              requirements in China appears to promote new firm entry of (almost)
+compared to the months before the RCS (indicated by the vertical line),
+conditional on city, year–month, and province-year fixed effects, and a series of        all sizes and industries, the policy effects are heterogeneous across these
+control variables at the city level, including real GDP per capita (GDPPC), the          important dimensions. We establish that this deregulation strongly
+share of secondary and tertiary industries in total GDP (Share_Secondary and             shapes market participants and industrial bases with significant im-
+Share_Tertiary), population density (Pop_density), government size (Gov_Size),
+                                                                                         plications for market dynamics and efficiency. Particularly, we show
+financial development (Fin_Dev), and a dummy variable capturing the pilot
+in some cities to simplify registration procedures (Simple_Register). Standard           that the deregulation exerts a pro-competitive effect by encouraging
+errors are clustered at the city level.                                                  entry of small and medium-sized, private, and single-shareholder firms;
+                                                                                         diversifying industrial bases; and reducing industrial concentrations of
+                                                                                         economic activity. As proxies for market efficiency, we also show that
+                                                                                         the deregulation results in a relatively higher level of economic growth
+                                                                                         while not significantly reducing the survival rates of the new entrants
+in the treated cities, which might be approximately translated into a
+                                                                                         in the deregulated cities.
+1.63% increase in the GDP of a city.36 Moreover, this increase only
+occurred in the months immediately following the RCS implementation                          The current study is significant not only because it explores dereg-
+in the cities (Fig. 5). Thus, these results provide further evidence on                  ulation’s policy effect in the world’s largest developing economy, but
+the efficiency-improvement effect of the RCS by showing its role in                      also because the targeted deregulation involves eliminating MPC re-
+potentially promoting local economic growth.                                             quirements, an important policy action in many countries that has
+    At the firm level, a related aspect to market efficiency and one that                not yet been subjected to rigorous empirical examination. From 2004
+we have full tractable information is the termination of all firms avail-                to 2019, 58 economies eliminated the MPC requirements to start a
+able from the SAIC. We follow Branstetter et al. (2014) and measure                      business, while 48 have reduced the required amounts. This study is
+the one-year, two-year, and three-year survival rates by calculating the                 among the first to analyze entry deregulation’s policy effect in this
+percentage of newly registered firms that are still in operation after                   way. The immediate policy implication from our findings is that such
+one year, two years, and three years, respectively.37 As the deregu-                     deregulation is highly effective; hence, it may prove quite rewarding in
+lation is likely to pull the new firms into the market at the margin,                    the future for other economies to deepen such reforms.
+and the intensified market competition brought about by the entry                            Nevertheless, it is also worth mentioning that eliminating MPC may
+of many new firms may also cut profit margins, it is thus expected                       have an important trade-off. That is, it may potentially lead to reduced
+that the survival rates of the new entrants may decline in the post-                     economic stability. This is because the purpose of MPC is to ensure that
+deregulation period. Nevertheless, our estimation results in Table A.6                   new entrants have a certain level of financial stability and credibility,
+                                                                                         that is, they have a minimum amount of capital at their disposal to
+  36
+                                                                                         cover any liabilities that may arise during operations, thus protecting
+      In our preferred specification in Column (3) of Table A.5, the coefficient
+of the RCS is 0.104. Evaluated at the average of nighttime lights intensity
+                                                                                         the interests of creditors and other stakeholders. For this reason, the
+in January 2013 (i.e., 1.771), this translates into a 5.87% (i.e., 0.104/1.771)          elimination of MPC would somehow imply an increase in firms’ lever-
+increase in the nighttime lights intensity in the treated cities. According              age, which, in turn, incentivizes them to engage more in risk-taking
+to Henderson et al. (2012), the estimated GDP-lights elasticity is about                 activities.38 This concern is particularly relevant for financial industries,
+0.277; thus, a 5.87% increase in the nighttime lights intensity in treated               especially the banking industry, in which asset risk is not fairly priced
+cities approximately corresponds to a 1.63% increase in the GDP of a city
+(i.e., 5.87% × 0.277 = 1.63%). Nevertheless, this estimate should be interpreted
+with caution because of the potential confounding factors such as the imprecise
+                                                                                          38
+measures of nighttime lights intensity and its elasticity with respect to GDP.               The rationale behind this is that if a risky investment pays off, the
+  37
+      We can only retrieve the firm termination information up to April 2017;            shareholders keep the profits; however, owing to limited liability, the creditors
+thus, the sample used in the firm survival analysis ends in April 2016.                  bear most of the losses in the event of failure (e.g. Harris and Raviv, 1991).
+
+
+                                                                                    13
+H. Cheng et al.                                                                                                                     Journal of Development Economics 170 (2024) 103304
+
+
+by depositors, and hence, banks do not internalize losses completely.39                         Ciccone, A., Papaioannou, E., 2007. Red tape and delayed entry. J. Eur. Econom. Assoc.
+These caveats suggest that one potential way forward is to investigate                               5 (2–3), 444–458.
+the deregulation policy’s impacts on the risk-taking behaviors of the                           Commander, S., Svejnar, J., 2011. Business environment, exports, ownership, and firm
+                                                                                                     performance. Rev. Econ. Stat. 93 (1), 309–337.
+new entrants and its associated implications on economic stability.
+                                                                                                Cong, L.W., Gao, H., Ponticelli, J., Yang, X., 2019. Credit allocation under economic
+We leave this for future endeavors when more detailed data become                                    stimulus: Evidence from China. Rev. Financ. Stud. 32 (9), 3412–3460.
+available.                                                                                      De Andrade, G.H., Bruhn, M., McKenzie, D.J., 2013. A helping hand or the long arm of
+                                                                                                     the law? Experimental evidence on what governments can do to formalize firms.
+CRediT authorship contribution statement                                                             World Bank Policy Research Working Paper (6435).
+                                                                                                De Mel, S., McKenzie, D., Woodruff, C., 2013. The demand for, and consequences of,
+   Hua Cheng: Writing – review & editing, Validation, Investigation,                                 formalization among informal firms in Sri Lanka. Amer. Econom. J.: Appl. Econom.
+                                                                                                     5 (2), 122–150.
+Formal analysis, Data curation, Conceptualization. Siying Ding: Writ-
+                                                                                                Dinc, I.S., Gupta, N., 2011. The decision to privatize: Finance and politics. J. Finance
+ing – review & editing, Validation, Methodology, Investigation, Formal                               66 (1), 241–269.
+analysis, Data curation, Conceptualization. Yongzheng Liu: Writing                              Djankov, S., La Porta, R., Lopez-de Silanes, F., Shleifer, A., 2002. The regulation of
+– review & editing, Writing – original draft, Validation, Supervision,                               entry. Q. J. Econ. 117 (1), 1–37.
+Methodology, Investigation, Funding acquisition, Formal analysis, Data                          Dreher, A., Gassebner, M., 2013. Greasing the wheels? The impact of regulations and
+curation, Conceptualization.                                                                         corruption on firm entry. Publ. Choice 155 (3), 413–432.
+                                                                                                Duranton, G., Puga, D., 2020. The economics of urban density. J. Econ. Perspect. 34
+                                                                                                     (3), 3–26.
+Data availability
+                                                                                                Eesley, C., 2016. Institutional barriers to growth: Entrepreneurship, human capital and
+                                                                                                     institutional change. Organ. Sci. 27 (5), 1290–1306.
+    Data will be made available on request.                                                     Fernandes, A.P., Ferreira, P., Winters, L.A., 2018. The effect of competition on executive
+                                                                                                     compensation and incentives evidence from a quasi-natural experiment. J. Hum.
+Appendix A. Supplementary data                                                                       Resour. 53 (3), 783–824.
+                                                                                                Fiorini, M., Sanfilippo, M., Sundaram, A., 2021. Trade liberalization, roads and firm
+    Supplementary material related to this article can be found online                               productivity. J. Dev. Econ. 153, 102712.
+                                                                                                Fisman, R., Allende, V.S., 2010. Regulation of entry and the distortion of industrial
+at https://doi.org/10.1016/j.jdeveco.2024.103304.
+                                                                                                     organization. J. Appl. Econom. 13 (1), 91–111.
+                                                                                                Fonseca, J., Matray, A., 2022. The real effects of banking the poor: Evidence from
+References                                                                                           Brazil. National Bureau of Economic Research.
+                                                                                                Gennaioli, N., La Porta, R., Lopez-de Silanes, F., Shleifer, A., 2013. Human capital and
+Aghion, P., Burgess, R., Redding, S.J., Zilibotti, F., 2008. The unequal effects of                  regional development. Q. J. Econ. 128 (1), 105–164.
+    liberalization: Evidence from dismantling the License Raj in India. Amer. Econ.             Gibson, J., Olivia, S., Boe-Gibson, G., Li, C., 2021. Which night lights data should we
+    Rev. 98 (4), 1397–1412.                                                                          use in economics, and where? J. Dev. Econ. 149, 102602.
+Alfaro, L., Chari, A., 2014. Deregulation, misallocation, and size: Evidence from India.        Goodman-Bacon, A., 2021. Difference-in-differences with variation in treatment timing.
+    J. Law Econom. 57 (4), 897–936.                                                                  J. Econometrics 225 (2), 254–277.
+Bailey, J.B., Thomas, D.W., 2017. Regulating away competition: The effect of regulation         Harris, M., Raviv, A., 1991. The theory of capital structure. J. Finance 46 (1), 297–355.
+    on entrepreneurship and employment. J. Regul. Econom. 52 (3), 237–254.                      Hause, J.C., Du Rietz, G., 1984. Entry, industry growth, and the microdynamics of
+Beck, T., Demirguc-Kunt, A., 2006. Small and medium-size enterprises: Access to finance              industry supply. J. Polit. Econ. 92 (4), 733–757.
+    as a growth constraint. J. Bank. Financ. 30 (11), 2931–2943.                                Hausmann, R., Rodrik, D., 2003. Economic development as self-discovery. J. Dev. Econ.
+Bertrand, M., Kramarz, F., 2002. Does entry regulation hinder job creation? Evidence                 72 (2), 603–633.
+    from the French retail industry. Q. J. Econ. 117 (4), 1369–1413.                            Henderson, J.V., Storeygard, A., Weil, D.N., 2012. Measuring economic growth from
+Bjørnskov, C., Foss, N.J., 2008. Economic freedom and entrepreneurial activity: Some                 outer space. Amer. Econ. Rev. 102 (2), 994–1028.
+    cross-country evidence. Publ. Choice 134 (3), 307–328.
+                                                                                                Hombert, J., Schoar, A., Sraer, D., Thesmar, D., 2020. Can unemployment insurance
+Borusyak, K., Jaravel, X., Spiess, J., 2024. Revisiting event study designs: Robust and
+                                                                                                     spur entrepreneurial activity? Evidence from France. J. Finance 75 (3), 1247–1285.
+    efficient estimation. Rev. Econ. Stud. rdae007.
+                                                                                                Imbs, J., Wacziarg, R., 2003. Stages of diversification. Amer. Econ. Rev. 93 (1), 63–86.
+Branstetter, L., Lima, F., Taylor, L.J., Venâncio, A., 2014. Do entry regulations deter
+                                                                                                Jaramillo, M., 2009. Is there demand for formality among informal firms: Evidence from
+    entrepreneurship and job creation? evidence from recent reforms in Portugal. Econ.
+                                                                                                     microfirms in downtown Lima. Number 12/2009. German Development Institute
+    J. 124 (577), 805–832.
+                                                                                                     Discussion Paper.
+Bripi, F., 2016. The role of regulation on entry: Evidence from the Italian provinces.
+                                                                                                Kaplan, D.S., Piedra, E., Seira, E., 2011. Entry regulation and business start-ups:
+    World Bank Econom. Rev. 30 (2), 383–411.
+                                                                                                     Evidence from Mexico. J. Publ. Econom. 95 (11–12), 1501–1515.
+Bruhn, M., 2011. License to sell: The effect of business registration reform on
+                                                                                                Klapper, L., Laeven, L., Rajan, R., 2006. Entry regulation as a barrier to
+    entrepreneurial activity in Mexico. Rev. Econ. Stat. 93 (1), 382–386.
+                                                                                                     entrepreneurship. J. Financ. Econ. 82 (3), 591–629.
+Bruhn, M., 2013. A tale of two species: Revisiting the effect of registration reform on
+                                                                                                Klapper, L., Love, I., 2011. The impact of the financial crisis on new firm registration.
+    informal business owners in Mexico. J. Dev. Econ. 103, 275–283.
+                                                                                                     Econom. Lett. 113 (1), 1–4.
+Callaway, B., Sant’Anna, P.H., 2021. Difference-in-differences with multiple time
+                                                                                                Kong, D., Qin, N., 2021. China’s anticorruption campaign and entrepreneurship. J. Law
+    periods. J. Econometrics 225 (2), 200–230.
+                                                                                                     Econom. 64 (1), 153–180.
+Caprio Jr., G., Summers, L.H., 1996. Finance and its reform: Beyond laissez-faire. In:
+                                                                                                La Porta, R., Shleifer, A., 2014. Informality and development. J. Econ. Perspect. 28 (3),
+    Stability in the Financial System. Springer, pp. 400–421.
+                                                                                                     109–126.
+Cengiz, D., Dube, A., Lindner, A., Zipperer, B., 2019. The effect of minimum wages on
+                                                                                                Liu, Y., Martinez-Vazquez, J., 2014. Interjurisdictional tax competition in China. J. Reg.
+    low-wage jobs. Q. J. Econ. 134 (3), 1405–1454.
+                                                                                                     Sci. 54 (4), 606–628.
+Chari, A., Liu, E.M., Wang, S.-Y., Wang, Y., 2021. Property rights, land misallocation,
+                                                                                                Monteiro, J.C., Assunção, J.J., 2012. Coming out of the shadows? Estimating the impact
+    and agricultural efficiency in China. Rev. Econ. Stud. 88 (4), 1831–1862.
+                                                                                                     of bureaucracy simplification and tax cut on formality in Brazilian microenterprises.
+                                                                                                     J. Dev. Econ. 99 (1), 105–115.
+                                                                                                Park, A., Wu, Y., Du, Y., 2012. Informal employment in urban China: Measurement
+  39
+     As the overarching objective of policy makers is to foster a more stable                        and implications. World Bank.
+financial system, the relative benefits and costs of lower (or higher) capital                  Pigou, A., 1938. The Economics of Welfare. Macmillan and Co., London.
+requirements for financial industries are still the subject of ongoing debate.                  Piotroski, J.D., Zhang, T., 2014. Politicians and the IPO decision: The impact of
+In reality, financial industries are still required to post sufficient capital by                    impending political promotions on IPO activity in China. J. Financ. Econ. 111
+regulatory agencies. As these firms are often quite highly leveraged, there is a                     (1), 111–136.
+high likelihood of moral hazard. In addition, the liabilities of banks are mainly               Schmalz, M.C., Sraer, D.A., Thesmar, D., 2017. Housing collateral and entrepreneurship.
+in the form of deposits, whose owners usually have little incentive and capacity                     J. Finance 72 (1), 99–132.
+to monitor banks (Caprio Jr. and Summers, 1996). Therefore, some traditional                    Schumpeter, J.A., 1911. The Theory of Economic Development. Harvard University
+wisdom in minimum capital requirements still apply to these industries.                              Press., Cambridge.
+
+
+                                                                                           14
+H. Cheng et al.                                                                                                                  Journal of Development Economics 170 (2024) 103304
+
+
+Sine, W.D., Haveman, H.A., Tolbert, P.S., 2005. Risky business? Entrepreneurship in           World Bank, 2020. Doing business. Washington, DC: World Bank.
+     the new independent-power sector. Admin. Sci. Quart. 50 (2), 200–232.                    Yan, Y., Yuan, C., 2020. City administrative level and municipal party secretaries’
+Stigler, G., 1971. The theory of economic regulation. Bell J. Econom. Manage. Sci. 2,             promotion: understanding the logic of shaping political elites in China. J. Contemp.
+     3–21.                                                                                        China 29 (122), 266–285.
+Sun, L., Abraham, S., 2021. Estimating dynamic treatment effects in event studies with        Zhang, P., 2023. Anti-corruption campaign, political connections, and court bias:
+     heterogeneous treatment effects. J. Econometrics 225 (2), 175–199.                           Evidence from Chinese corporate lawsuits. J. Publ. Econom. 222, 104861.
+Wang, S., Yang, D.Y., 2021. Policy experimentation in China: The political economy of
+     policy learning. National Bureau of Economic Research.
+
+
+
+
+                                                                                         15
+

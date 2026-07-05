@@ -1,0 +1,2 @@
+﻿city,district,role,year_month,month_id,sw_all_new,sw_opc_new,opc_share,placebo_nonai_opc_new,flag_opc_gt_all,flag_nonpositive_all,flag_sparse_placebo_le5
+深圳,龙华区,treated,25-Nov,2025-11,417.0,585.0,1.4028776978417266,663.0,True,False,False

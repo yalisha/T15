@@ -1,0 +1,260 @@
+{
+  "source": "/Users/mac/.codex/attachments/f42cb1d8-7e04-4723-aaca-1846799fda20/pasted-text.txt",
+  "main": "/Users/mac/computerscience/23实证选题探索/T15/data_fill/OPC暴露强度DID_空取数模板.csv",
+  "deleted_industries": [
+    "影视节目制作",
+    "数字内容服务"
+  ],
+  "deleted_rows": 910,
+  "deleted_rows_by_industry": {
+    "数字内容服务": 455,
+    "影视节目制作": 455
+  },
+  "source_records": 38,
+  "stats": {
+    "skip_missing_main_row": 2,
+    "already_same_opc_new": 3,
+    "filled_opc_new": 13,
+    "filled_all_llc_new": 16,
+    "already_same_all_llc_new": 4
+  },
+  "changed_count": 29,
+  "changed_by_industry_column": {
+    "批发业|opc_new": 1,
+    "技能培训、教育辅助及其他教育|all_llc_new": 12,
+    "租赁业|all_llc_new": 4,
+    "租赁业|opc_new": 1,
+    "道路运输业|opc_new": 11
+  },
+  "changed": [
+    {
+      "city": "深圳",
+      "industry": "批发业",
+      "year_month": "2022-08",
+      "column": "opc_new",
+      "value": "2439"
+    },
+    {
+      "city": "深圳",
+      "industry": "技能培训、教育辅助及其他教育",
+      "year_month": "2021-01",
+      "column": "all_llc_new",
+      "value": "300"
+    },
+    {
+      "city": "深圳",
+      "industry": "技能培训、教育辅助及其他教育",
+      "year_month": "2021-02",
+      "column": "all_llc_new",
+      "value": "163"
+    },
+    {
+      "city": "深圳",
+      "industry": "技能培训、教育辅助及其他教育",
+      "year_month": "2021-03",
+      "column": "all_llc_new",
+      "value": "359"
+    },
+    {
+      "city": "深圳",
+      "industry": "技能培训、教育辅助及其他教育",
+      "year_month": "2021-04",
+      "column": "all_llc_new",
+      "value": "364"
+    },
+    {
+      "city": "深圳",
+      "industry": "技能培训、教育辅助及其他教育",
+      "year_month": "2021-05",
+      "column": "all_llc_new",
+      "value": "344"
+    },
+    {
+      "city": "深圳",
+      "industry": "技能培训、教育辅助及其他教育",
+      "year_month": "2021-06",
+      "column": "all_llc_new",
+      "value": "377"
+    },
+    {
+      "city": "深圳",
+      "industry": "技能培训、教育辅助及其他教育",
+      "year_month": "2021-07",
+      "column": "all_llc_new",
+      "value": "347"
+    },
+    {
+      "city": "深圳",
+      "industry": "技能培训、教育辅助及其他教育",
+      "year_month": "2021-08",
+      "column": "all_llc_new",
+      "value": "275"
+    },
+    {
+      "city": "深圳",
+      "industry": "技能培训、教育辅助及其他教育",
+      "year_month": "2021-09",
+      "column": "all_llc_new",
+      "value": "129"
+    },
+    {
+      "city": "深圳",
+      "industry": "技能培训、教育辅助及其他教育",
+      "year_month": "2021-10",
+      "column": "all_llc_new",
+      "value": "70"
+    },
+    {
+      "city": "深圳",
+      "industry": "技能培训、教育辅助及其他教育",
+      "year_month": "2021-11",
+      "column": "all_llc_new",
+      "value": "116"
+    },
+    {
+      "city": "深圳",
+      "industry": "技能培训、教育辅助及其他教育",
+      "year_month": "2025-06",
+      "column": "all_llc_new",
+      "value": "135"
+    },
+    {
+      "city": "深圳",
+      "industry": "租赁业",
+      "year_month": "2022-06",
+      "column": "all_llc_new",
+      "value": "137"
+    },
+    {
+      "city": "深圳",
+      "industry": "租赁业",
+      "year_month": "2022-07",
+      "column": "opc_new",
+      "value": "60"
+    },
+    {
+      "city": "深圳",
+      "industry": "租赁业",
+      "year_month": "2023-12",
+      "column": "all_llc_new",
+      "value": "182"
+    },
+    {
+      "city": "深圳",
+      "industry": "租赁业",
+      "year_month": "2025-01",
+      "column": "all_llc_new",
+      "value": "109"
+    },
+    {
+      "city": "深圳",
+      "industry": "租赁业",
+      "year_month": "2026-03",
+      "column": "all_llc_new",
+      "value": "169"
+    },
+    {
+      "city": "深圳",
+      "industry": "道路运输业",
+      "year_month": "2021-02",
+      "column": "opc_new",
+      "value": "31"
+    },
+    {
+      "city": "深圳",
+      "industry": "道路运输业",
+      "year_month": "2021-03",
+      "column": "opc_new",
+      "value": "168"
+    },
+    {
+      "city": "深圳",
+      "industry": "道路运输业",
+      "year_month": "2021-04",
+      "column": "opc_new",
+      "value": "128"
+    },
+    {
+      "city": "深圳",
+      "industry": "道路运输业",
+      "year_month": "2021-05",
+      "column": "opc_new",
+      "value": "108"
+    },
+    {
+      "city": "深圳",
+      "industry": "道路运输业",
+      "year_month": "2021-06",
+      "column": "opc_new",
+      "value": "111"
+    },
+    {
+      "city": "深圳",
+      "industry": "道路运输业",
+      "year_month": "2021-07",
+      "column": "opc_new",
+      "value": "110"
+    },
+    {
+      "city": "深圳",
+      "industry": "道路运输业",
+      "year_month": "2021-08",
+      "column": "opc_new",
+      "value": "100"
+    },
+    {
+      "city": "深圳",
+      "industry": "道路运输业",
+      "year_month": "2021-09",
+      "column": "opc_new",
+      "value": "86"
+    },
+    {
+      "city": "深圳",
+      "industry": "道路运输业",
+      "year_month": "2021-10",
+      "column": "opc_new",
+      "value": "72"
+    },
+    {
+      "city": "深圳",
+      "industry": "道路运输业",
+      "year_month": "2021-11",
+      "column": "opc_new",
+      "value": "105"
+    },
+    {
+      "city": "深圳",
+      "industry": "道路运输业",
+      "year_month": "2021-12",
+      "column": "opc_new",
+      "value": "109"
+    }
+  ],
+  "skipped": [
+    {
+      "reason": "missing_main_row",
+      "key": [
+        "深圳",
+        "",
+        "2025-06",
+        "all_llc_new"
+      ],
+      "value": "29315"
+    },
+    {
+      "reason": "missing_main_row",
+      "key": [
+        "深圳",
+        "批发和零售业",
+        "2022-08",
+        "opc_new"
+      ],
+      "value": "4617"
+    }
+  ],
+  "conflicts": [],
+  "main_rows_after": 7800,
+  "industry_count_after": 15,
+  "missing_csv": "/Users/mac/computerscience/23实证选题探索/T15/data_fill/data_orgin/current_missing_cells_深圳_opc_all_after_f42cb1d8_20260630.csv"
+}

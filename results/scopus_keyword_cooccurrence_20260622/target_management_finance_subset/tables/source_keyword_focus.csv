@@ -1,0 +1,213 @@
+source_title,source_records,rank_in_source,keyword,keyword_count_in_source,share_within_source
+Finance Research Letters,3196,1,financing constraints,155,0.048498
+Finance Research Letters,3196,2,digital transformation,135,0.04224
+Finance Research Letters,3196,3,green innovation,95,0.029725
+Finance Research Letters,3196,4,digital finance,94,0.029412
+Finance Research Letters,3196,5,corporate governance,79,0.024718
+Finance Research Letters,3196,6,esg performance,79,0.024718
+Finance Research Letters,3196,7,esg,72,0.022528
+Finance Research Letters,3196,8,artificial intelligence,68,0.021277
+Finance Research Letters,3196,9,digital economy,57,0.017835
+Finance Research Letters,3196,10,green finance,54,0.016896
+Finance Research Letters,3196,11,fintech,50,0.015645
+Finance Research Letters,3196,12,information asymmetry,45,0.01408
+Finance Research Letters,3196,13,machine learning,45,0.01408
+Finance Research Letters,3196,14,geopolitical risk,44,0.013767
+Finance Research Letters,3196,15,china,42,0.013141
+International Review of Economics and Finance,1673,1,financing constraints,72,0.043036
+International Review of Economics and Finance,1673,2,green innovation,65,0.038852
+International Review of Economics and Finance,1673,3,digital transformation,63,0.037657
+International Review of Economics and Finance,1673,4,artificial intelligence,47,0.028093
+International Review of Economics and Finance,1673,5,esg,44,0.0263
+International Review of Economics and Finance,1673,6,esg performance,41,0.024507
+International Review of Economics and Finance,1673,7,china,40,0.023909
+International Review of Economics and Finance,1673,8,digital economy,37,0.022116
+International Review of Economics and Finance,1673,9,corporate governance,29,0.017334
+International Review of Economics and Finance,1673,10,total factor productivity,28,0.016736
+International Review of Economics and Finance,1673,11,climate change,26,0.015541
+International Review of Economics and Finance,1673,12,green finance,26,0.015541
+International Review of Economics and Finance,1673,13,information asymmetry,23,0.013748
+International Review of Economics and Finance,1673,14,sustainable development,22,0.01315
+International Review of Economics and Finance,1673,15,corporate social responsibility,20,0.011955
+International Review of Financial Analysis,1053,1,financing constraints,48,0.045584
+International Review of Financial Analysis,1053,2,esg,36,0.034188
+International Review of Financial Analysis,1053,3,digital transformation,34,0.032289
+International Review of Financial Analysis,1053,4,corporate governance,33,0.031339
+International Review of Financial Analysis,1053,5,esg performance,32,0.030389
+International Review of Financial Analysis,1053,6,green innovation,31,0.02944
+International Review of Financial Analysis,1053,7,china,25,0.023742
+International Review of Financial Analysis,1053,8,information asymmetry,25,0.023742
+International Review of Financial Analysis,1053,9,climate risk,22,0.020893
+International Review of Financial Analysis,1053,10,artificial intelligence,21,0.019943
+International Review of Financial Analysis,1053,11,green finance,21,0.019943
+International Review of Financial Analysis,1053,12,digital finance,19,0.018044
+International Review of Financial Analysis,1053,13,climate change,15,0.014245
+International Review of Financial Analysis,1053,14,fintech,14,0.013295
+International Review of Financial Analysis,1053,15,machine learning,14,0.013295
+Technological Forecasting and Social Change,768,1,innovation,219,0.285156
+Technological Forecasting and Social Change,768,2,artificial intelligence,181,0.235677
+Technological Forecasting and Social Change,768,3,china,132,0.171875
+Technological Forecasting and Social Change,768,4,technology adoption,123,0.160156
+Technological Forecasting and Social Change,768,5,sustainable development,114,0.148438
+Technological Forecasting and Social Change,768,6,technological development,88,0.114583
+Technological Forecasting and Social Change,768,7,sustainability,83,0.108073
+Technological Forecasting and Social Change,768,8,investments,56,0.072917
+Technological Forecasting and Social Change,768,9,digitization,54,0.070312
+Technological Forecasting and Social Change,768,10,digital transformation,49,0.063802
+Technological Forecasting and Social Change,768,11,economic and social effects,47,0.061198
+Technological Forecasting and Social Change,768,12,supply chain management,46,0.059896
+Technological Forecasting and Social Change,768,13,manufacturing,45,0.058594
+Technological Forecasting and Social Change,768,14,commerce,39,0.050781
+Technological Forecasting and Social Change,768,15,competition,39,0.050781
+Emerging Markets Finance and Trade,699,1,digital transformation,28,0.040057
+Emerging Markets Finance and Trade,699,2,green innovation,26,0.037196
+Emerging Markets Finance and Trade,699,3,financing constraints,24,0.034335
+Emerging Markets Finance and Trade,699,4,corporate governance,23,0.032904
+Emerging Markets Finance and Trade,699,5,china,22,0.031474
+Emerging Markets Finance and Trade,699,6,esg performance,16,0.02289
+Emerging Markets Finance and Trade,699,7,climate change,13,0.018598
+Emerging Markets Finance and Trade,699,8,artificial intelligence,12,0.017167
+Emerging Markets Finance and Trade,699,9,carbon emissions,12,0.017167
+Emerging Markets Finance and Trade,699,10,digital economy,12,0.017167
+Emerging Markets Finance and Trade,699,11,emerging markets,12,0.017167
+Emerging Markets Finance and Trade,699,12,climate risk,11,0.015737
+Emerging Markets Finance and Trade,699,13,covid-19,11,0.015737
+Emerging Markets Finance and Trade,699,14,environmental regulation,11,0.015737
+Emerging Markets Finance and Trade,699,15,information asymmetry,11,0.015737
+Technovation,352,1,artificial intelligence,57,0.161932
+Technovation,352,2,sustainable development,43,0.122159
+Technovation,352,3,investments,33,0.09375
+Technovation,352,4,digital transformation,31,0.088068
+Technovation,352,5,knowledge management,29,0.082386
+Technovation,352,6,commerce,24,0.068182
+Technovation,352,7,innovation,24,0.068182
+Technovation,352,8,competition,23,0.065341
+Technovation,352,9,engineering research,23,0.065341
+Technovation,352,10,patents and inventions,22,0.0625
+Technovation,352,11,digital technologies,21,0.059659
+Technovation,352,12,economics,21,0.059659
+Technovation,352,13,performance,21,0.059659
+Technovation,352,14,dynamic capabilities,20,0.056818
+Technovation,352,15,economic and social effects,19,0.053977
+Internet Research,248,1,social media,25,0.100806
+Internet Research,248,2,artificial intelligence,8,0.032258
+Internet Research,248,3,digital transformation,8,0.032258
+Internet Research,248,4,e-commerce,5,0.020161
+Internet Research,248,5,corporate social responsibility,2,0.008065
+Internet Research,248,6,digital economy,2,0.008065
+Internet Research,248,7,digitalization,2,0.008065
+Internet Research,248,8,generative artificial intelligence,2,0.008065
+Internet Research,248,9,machine learning,2,0.008065
+Internet Research,248,10,technology adoption,2,0.008065
+Internet Research,248,11,blockchain,1,0.004032
+Internet Research,248,12,climate change,1,0.004032
+Internet Research,248,13,competition,1,0.004032
+Internet Research,248,14,difference-in-differences,1,0.004032
+Internet Research,248,15,digital finance,1,0.004032
+Asia Pacific Journal of Management,221,1,china,11,0.049774
+Asia Pacific Journal of Management,221,2,corporate social responsibility,9,0.040724
+Asia Pacific Journal of Management,221,3,artificial intelligence,5,0.022624
+Asia Pacific Journal of Management,221,4,corporate governance,4,0.0181
+Asia Pacific Journal of Management,221,5,digital transformation,4,0.0181
+Asia Pacific Journal of Management,221,6,digitalization,3,0.013575
+Asia Pacific Journal of Management,221,7,emerging markets,3,0.013575
+Asia Pacific Journal of Management,221,8,innovation,3,0.013575
+Asia Pacific Journal of Management,221,9,green innovation,2,0.00905
+Asia Pacific Journal of Management,221,10,sustainable development goals,2,0.00905
+Asia Pacific Journal of Management,221,11,carbon emissions,1,0.004525
+Asia Pacific Journal of Management,221,12,corporate innovation,1,0.004525
+Asia Pacific Journal of Management,221,13,esg,1,0.004525
+Asia Pacific Journal of Management,221,14,financing constraints,1,0.004525
+Asia Pacific Journal of Management,221,15,knowledge management,1,0.004525
+Information and Management,220,1,performance,24,0.109091
+Information and Management,220,2,social media,21,0.095455
+Information and Management,220,3,sales,17,0.077273
+Information and Management,220,4,artificial intelligence,14,0.063636
+Information and Management,220,5,learning systems,14,0.063636
+Information and Management,220,6,e-commerce,10,0.045455
+Information and Management,220,7,deep learning,9,0.040909
+Information and Management,220,8,knowledge management,9,0.040909
+Information and Management,220,9,machine learning,9,0.040909
+Information and Management,220,10,economics,8,0.036364
+Information and Management,220,11,investments,8,0.036364
+Information and Management,220,12,digital transformation,7,0.031818
+Information and Management,220,13,commerce,6,0.027273
+Information and Management,220,14,competition,6,0.027273
+Information and Management,220,15,difference-in-differences,5,0.022727
+Decision Support Systems,211,1,artificial intelligence,50,0.236967
+Decision Support Systems,211,2,deep learning,24,0.113744
+Decision Support Systems,211,3,large language models,19,0.090047
+Decision Support Systems,211,4,sales,19,0.090047
+Decision Support Systems,211,5,learning systems,18,0.085308
+Decision Support Systems,211,6,commerce,13,0.061611
+Decision Support Systems,211,7,e-commerce,12,0.056872
+Decision Support Systems,211,8,investments,11,0.052133
+Decision Support Systems,211,9,machine learning,11,0.052133
+Decision Support Systems,211,10,generative artificial intelligence,9,0.042654
+Decision Support Systems,211,11,difference-in-differences,7,0.033175
+Decision Support Systems,211,12,performance,7,0.033175
+Decision Support Systems,211,13,risk management,7,0.033175
+Decision Support Systems,211,14,economic and social effects,6,0.028436
+Decision Support Systems,211,15,social media,6,0.028436
+International Business Review,170,1,dynamic capabilities,11,0.064706
+International Business Review,170,2,china,9,0.052941
+International Business Review,170,3,emerging markets,7,0.041176
+International Business Review,170,4,innovation,6,0.035294
+International Business Review,170,5,performance,6,0.035294
+International Business Review,170,6,corporate governance,4,0.023529
+International Business Review,170,7,artificial intelligence,3,0.017647
+International Business Review,170,8,corporate social responsibility,2,0.011765
+International Business Review,170,9,digitalization,2,0.011765
+International Business Review,170,10,geopolitical risk,2,0.011765
+International Business Review,170,11,green innovation,2,0.011765
+International Business Review,170,12,sustainability,2,0.011765
+International Business Review,170,13,difference-in-differences,1,0.005882
+International Business Review,170,14,digital transformation,1,0.005882
+International Business Review,170,15,e-commerce,1,0.005882
+Industry and Innovation,120,1,innovation,48,0.4
+Industry and Innovation,120,2,china,13,0.108333
+Industry and Innovation,120,3,manufacturing,7,0.058333
+Industry and Innovation,120,4,sustainability,7,0.058333
+Industry and Innovation,120,5,technology adoption,7,0.058333
+Industry and Innovation,120,6,technological development,6,0.05
+Industry and Innovation,120,7,green innovation,5,0.041667
+Industry and Innovation,120,8,human capital,4,0.033333
+Industry and Innovation,120,9,artificial intelligence,3,0.025
+Industry and Innovation,120,10,digital technologies,3,0.025
+Industry and Innovation,120,11,economic growth,3,0.025
+Industry and Innovation,120,12,carbon emissions,2,0.016667
+Industry and Innovation,120,13,corporate social responsibility,2,0.016667
+Industry and Innovation,120,14,dynamic capabilities,2,0.016667
+Industry and Innovation,120,15,competition,1,0.008333
+Government Information Quarterly,114,1,artificial intelligence,24,0.210526
+Government Information Quarterly,114,2,digital transformation,6,0.052632
+Government Information Quarterly,114,3,social media,3,0.026316
+Government Information Quarterly,114,4,china,2,0.017544
+Government Information Quarterly,114,5,difference-in-differences,2,0.017544
+Government Information Quarterly,114,6,generative artificial intelligence,2,0.017544
+Government Information Quarterly,114,7,machine learning,2,0.017544
+Government Information Quarterly,114,8,technology adoption,2,0.017544
+Government Information Quarterly,114,9,blockchain,1,0.008772
+Government Information Quarterly,114,10,digital technologies,1,0.008772
+Government Information Quarterly,114,11,digitalization,1,0.008772
+Government Information Quarterly,114,12,digitization,1,0.008772
+Government Information Quarterly,114,13,dynamic capabilities,1,0.008772
+Government Information Quarterly,114,14,human capital,1,0.008772
+Government Information Quarterly,114,15,large language models,1,0.008772
+Information and Organization,43,1,artificial intelligence,6,0.139535
+Information and Organization,43,2,blockchain,2,0.046512
+Information and Organization,43,3,digital technologies,2,0.046512
+Information and Organization,43,4,digital transformation,2,0.046512
+Information and Organization,43,5,generative artificial intelligence,2,0.046512
+Information and Organization,43,6,machine learning,2,0.046512
+Information and Organization,43,7,covid-19,1,0.023256
+Information and Organization,43,8,digitalization,1,0.023256
+Information and Organization,43,9,human capital,1,0.023256
+Information and Organization,43,10,sustainability,1,0.023256
+International Journal of Electronic Commerce,31,1,social media,4,0.129032
+International Journal of Electronic Commerce,31,2,cryptocurrency,2,0.064516
+International Journal of Electronic Commerce,31,3,information asymmetry,2,0.064516
+International Journal of Electronic Commerce,31,4,machine learning,2,0.064516
+International Journal of Electronic Commerce,31,5,deep learning,1,0.032258
+International Journal of Electronic Commerce,31,6,difference-in-differences,1,0.032258
+International Journal of Electronic Commerce,31,7,e-commerce,1,0.032258

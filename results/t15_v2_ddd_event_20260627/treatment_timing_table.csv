@@ -1,0 +1,59 @@
+﻿city,district,csv_role,assigned_status,post_start_month,evidence,confidence,source_url,note,complete_months,first_month,last_month
+上海,嘉定区,control,control,,note列标记待核：扩省新增;dose policy pending;重点核徐汇/浦东/杨浦/闵行/张江,pending_low,,扩省新增;dose policy pending;重点核徐汇/浦东/杨浦/闵行/张江,0,2024-01,2026-05
+上海,奉贤区,control,control,,note列标记待核：扩省新增;dose policy pending;重点核徐汇/浦东/杨浦/闵行/张江,pending_low,,扩省新增;dose policy pending;重点核徐汇/浦东/杨浦/闵行/张江,0,2024-01,2026-05
+上海,宝山区,control,control,,note列标记待核：扩省新增;dose policy pending;重点核徐汇/浦东/杨浦/闵行/张江,pending_low,,扩省新增;dose policy pending;重点核徐汇/浦东/杨浦/闵行/张江,0,2024-01,2026-05
+上海,崇明区,control,control,,note列标记待核：扩省新增;dose policy pending;重点核徐汇/浦东/杨浦/闵行/张江,pending_low,,扩省新增;dose policy pending;重点核徐汇/浦东/杨浦/闵行/张江,0,2024-01,2026-05
+上海,徐汇区,control,control,,note列标记待核：扩省新增;dose policy pending;重点核徐汇/浦东/杨浦/闵行/张江,pending_low,,扩省新增;dose policy pending;重点核徐汇/浦东/杨浦/闵行/张江,0,2024-01,2026-05
+上海,普陀区,control,control,,note列标记待核：扩省新增;dose policy pending;重点核徐汇/浦东/杨浦/闵行/张江,pending_low,,扩省新增;dose policy pending;重点核徐汇/浦东/杨浦/闵行/张江,0,2024-01,2026-05
+上海,杨浦区,control,control,,note列标记待核：扩省新增;dose policy pending;重点核徐汇/浦东/杨浦/闵行/张江,pending_low,,扩省新增;dose policy pending;重点核徐汇/浦东/杨浦/闵行/张江,0,2024-01,2026-05
+上海,松江区,control,control,,note列标记待核：扩省新增;dose policy pending;重点核徐汇/浦东/杨浦/闵行/张江,pending_low,,扩省新增;dose policy pending;重点核徐汇/浦东/杨浦/闵行/张江,0,2024-01,2026-05
+上海,浦东新区,control,control,,note列标记待核：扩省新增;dose policy pending;重点核徐汇/浦东/杨浦/闵行/张江,pending_low,,扩省新增;dose policy pending;重点核徐汇/浦东/杨浦/闵行/张江,0,2024-01,2026-05
+上海,虹口区,control,control,,note列标记待核：扩省新增;dose policy pending;重点核徐汇/浦东/杨浦/闵行/张江,pending_low,,扩省新增;dose policy pending;重点核徐汇/浦东/杨浦/闵行/张江,0,2024-01,2026-05
+上海,金山区,control,control,,note列标记待核：扩省新增;dose policy pending;重点核徐汇/浦东/杨浦/闵行/张江,pending_low,,扩省新增;dose policy pending;重点核徐汇/浦东/杨浦/闵行/张江,0,2024-01,2026-05
+上海,长宁区,control,control,,note列标记待核：扩省新增;dose policy pending;重点核徐汇/浦东/杨浦/闵行/张江,pending_low,,扩省新增;dose policy pending;重点核徐汇/浦东/杨浦/闵行/张江,0,2024-01,2026-05
+上海,闵行区,control,control,,note列标记待核：扩省新增;dose policy pending;重点核徐汇/浦东/杨浦/闵行/张江,pending_low,,扩省新增;dose policy pending;重点核徐汇/浦东/杨浦/闵行/张江,0,2024-01,2026-05
+上海,青浦区,control,control,,note列标记待核：扩省新增;dose policy pending;重点核徐汇/浦东/杨浦/闵行/张江,pending_low,,扩省新增;dose policy pending;重点核徐汇/浦东/杨浦/闵行/张江,0,2024-01,2026-05
+上海,静安区,control,control,,note列标记待核：扩省新增;dose policy pending;重点核徐汇/浦东/杨浦/闵行/张江,pending_low,,扩省新增;dose policy pending;重点核徐汇/浦东/杨浦/闵行/张江,0,2024-01,2026-05
+上海,黄浦区,control,control,,note列标记待核：扩省新增;dose policy pending;重点核徐汇/浦东/杨浦/闵行/张江,pending_low,,扩省新增;dose policy pending;重点核徐汇/浦东/杨浦/闵行/张江,0,2024-01,2026-05
+东莞,东莞市,control,control,,note列为市级/聚合控制，若后续发现区县clean event需拆分：扩市新增;无常规区县;先用市级聚合;松山湖/滨海湾/镇街线索待核,low_note_only,,扩市新增;无常规区县;先用市级聚合;松山湖/滨海湾/镇街线索待核,0,2024-01,2026-05
+佛山,佛山市合计,control,control,,note列标记：v2市级聚合控制组;成员=禅城区+南海区+顺德区+三水区+高明区;无early strict clean;如发现区县clean event再拆分,low_note_only,,v2市级聚合控制组;成员=禅城区+南海区+顺德区+三水区+高明区;无early strict clean;如发现区县clean event再拆分,0,2024-01,2026-05
+广州,南沙区,control,control,,"note列未给出可编码区级正式AI清单：全集补全;自贸区可能有AI动作,抓数时重点核清单",uncertain,,"全集补全;自贸区可能有AI动作,抓数时重点核清单",0,2024-01,2026-05
+广州,天河区,treated,treated,2025-04,note为AI揭榜挂帅；本地政策库记为2025-04-25天河区AI应用场景揭榜挂帅线索，2025全国AI冲击污染。,medium_low_local,https://www.thnet.gov.cn/thdt/mtjj/content/post_10234557.html,AI揭榜挂帅,0,2024-01,2026-05
+广州,广州其他弱软件区合计,control,control,,note列标记：v2合并控制组;成员=荔湾区+花都区+增城区+从化区;无early strict clean;抓数用多区筛选或完整成员加总;partial不填,low_note_only,,v2合并控制组;成员=荔湾区+花都区+增城区+从化区;无early strict clean;抓数用多区筛选或完整成员加总;partial不填,0,2024-01,2026-05
+广州,海珠区,treated,treated,2026-03,本地政策库记为2026-03-31海珠区政府侧人工智能场景机会清单第一批，post窗口很短。,medium_high_local,https://www.haizhu.gov.cn/gzhzpzhlw/gkmlpt/content/10/10722/post_10722913.html,2026政府侧AI清单,0,2024-01,2026-05
+广州,番禺区,control,control,,"note列标记：软件活跃,无AI场景清单",low_note_only,,"软件活跃,无AI场景清单",0,2024-01,2026-05
+广州,白云区,control,control,,"note列标记：软件活跃,无AI场景清单",low_note_only,,"软件活跃,无AI场景清单",0,2024-01,2026-05
+广州,越秀区,control,control,,"note列标记：中心城区,无AI场景清单",low_note_only,,"中心城区,无AI场景清单",0,2024-01,2026-05
+广州,黄埔区,treated,treated,2024-03,本地strict-clean审查表已核为2024-03-05黄埔/广州开发区首批人工智能赋能新型工业化应用场景清单。,high_local_verified,https://www.hp.gov.cn/xwzx/tzgg/qtgg/content/post_9523559.html,工业AI两批(含2024早期clean),0,2024-01,2026-05
+惠州,惠州市合计,control,control,,note列标记：v2市级聚合控制组;成员=惠城区+惠阳区+博罗县+惠东县+龙门县;无early strict clean;如发现区县clean event再拆分,low_note_only,,v2市级聚合控制组;成员=惠城区+惠阳区+博罗县+惠东县+龙门县;无early strict clean;如发现区县clean event再拆分,0,2024-01,2026-05
+杭州,上城区,control,control,,note列标记待核：扩省新增;dose policy pending;重点核滨江/余杭/西湖,pending_low,,扩省新增;dose policy pending;重点核滨江/余杭/西湖,0,2024-01,2026-05
+杭州,临安区,control,control,,note列标记待核：扩省新增;dose policy pending;重点核滨江/余杭/西湖,pending_low,,扩省新增;dose policy pending;重点核滨江/余杭/西湖,0,2024-01,2026-05
+杭州,临平区,control,control,,note列标记待核：扩省新增;dose policy pending;重点核滨江/余杭/西湖,pending_low,,扩省新增;dose policy pending;重点核滨江/余杭/西湖,0,2024-01,2026-05
+杭州,余杭区,control,control,,note列标记待核：扩省新增;dose policy pending;重点核滨江/余杭/西湖,pending_low,,扩省新增;dose policy pending;重点核滨江/余杭/西湖,0,2024-01,2026-05
+杭州,富阳区,control,control,,note列标记待核：扩省新增;dose policy pending;重点核滨江/余杭/西湖,pending_low,,扩省新增;dose policy pending;重点核滨江/余杭/西湖,0,2024-01,2026-05
+杭州,建德市,control,control,,note列标记待核：扩省新增;dose policy pending;重点核滨江/余杭/西湖,pending_low,,扩省新增;dose policy pending;重点核滨江/余杭/西湖,0,2024-01,2026-05
+杭州,拱墅区,control,control,,note列标记待核：扩省新增;dose policy pending;重点核滨江/余杭/西湖,pending_low,,扩省新增;dose policy pending;重点核滨江/余杭/西湖,0,2024-01,2026-05
+杭州,桐庐县,control,control,,note列标记待核：扩省新增;dose policy pending;重点核滨江/余杭/西湖,pending_low,,扩省新增;dose policy pending;重点核滨江/余杭/西湖,0,2024-01,2026-05
+杭州,淳安县,control,control,,note列标记待核：扩省新增;dose policy pending;重点核滨江/余杭/西湖,pending_low,,扩省新增;dose policy pending;重点核滨江/余杭/西湖,0,2024-01,2026-05
+杭州,滨江区,control,control,,note列标记待核：扩省新增;dose policy pending;重点核滨江/余杭/西湖,pending_low,,扩省新增;dose policy pending;重点核滨江/余杭/西湖,0,2024-01,2026-05
+杭州,萧山区,control,control,,note列标记待核：扩省新增;dose policy pending;重点核滨江/余杭/西湖,pending_low,,扩省新增;dose policy pending;重点核滨江/余杭/西湖,0,2024-01,2026-05
+杭州,西湖区,control,control,,note列标记待核：扩省新增;dose policy pending;重点核滨江/余杭/西湖,pending_low,,扩省新增;dose policy pending;重点核滨江/余杭/西湖,0,2024-01,2026-05
+杭州,钱塘区,control,control,,note列标记待核：扩省新增;dose policy pending;重点核滨江/余杭/西湖,pending_low,,扩省新增;dose policy pending;重点核滨江/余杭/西湖,0,2024-01,2026-05
+深圳,南山区,treated,treated,2025-03,2024-06只是人工智能场景应用“揭榜挂帅”项目建议征集和25个征集方向；正式2025年人工智能场景应用示范“揭榜挂帅”项目榜单首批于2025-03-26发布，10项榜单需求。,medium_high,https://www.szns.gov.cn/xxgk/qzfxxgkml/tzgg/content/post_12089320.html,揭榜挂帅多批；②列可搬Day1已有数据,29,2024-01,2026-05
+深圳,宝安区,control,control,,2025-11-30前海-宝安“宝景创享”发布机会/能力清单，超500项，但为混合场景且非纯AI区级清单；主回归按control。,medium,https://fgw.sz.gov.cn/ztzl/qtztzl/szscjmyjjfzzhfwpt/xwdt/cyfz/content/post_12549920.html,"宝景创享混合口径,区级正式AI清单弱",29,2024-01,2026-05
+深圳,深圳其他弱软件区合计,control,control,,note列标记：v2合并控制组;成员=盐田区+坪山区+光明区+大鹏新区;无early strict clean;抓数用多区筛选或完整成员加总;partial不填,low_note_only,,v2合并控制组;成员=盐田区+坪山区+光明区+大鹏新区;无early strict clean;抓数用多区筛选或完整成员加总;partial不填,0,2024-01,2026-05
+深圳,福田区,control,control,,2025-02-26发布的是梅林街道首批24个“AI+城市治理”场景，属于街道/平台试点，不是全区正式AI清单；主回归按control，敏感性需留意2025后污染。,medium,https://www.szft.gov.cn/ftxx/xwdt/tpxw/content/post_12049147.html,"仅街道级,无区县正式清单;软件活跃",29,2024-01,2026-05
+深圳,罗湖区,control,control,,2024年计划执行报告提及发布49类“AI+”大模型应用场景，但目前缺首次正式发布页、完整清单和精确月份；主回归暂按control，另跑no_luohu敏感性。,low,https://www.szlh.gov.cn/zwfw/yshj/cyghhbj/content/post_12063509.html,"仅工作总结提及,无首批正式清单",29,2024-01,2026-05
+深圳,龙华区,treated,treated,2026-01,龙华区2026年第一批应用场景项目清单于2026-01-29发布，需求清单90项、能力清单60项；但口径是混合应用场景，不是纯AI，且样本只剩2026-01至2026-05短post。,medium_low,https://www.szlhq.gov.cn/lhtztgqyfwzx/gkmlpt/content/12/12623/post_12623917.html,2026应用场景清单,29,2024-01,2026-05
+深圳,龙岗区,treated,treated,2024-07,区政府2024-07-03落款行动方案附件发布首批龙岗区“城市+AI”应用场景推进清单，40个场景；网页发布时间2024-07-11，月度处理按落款/清单月2024-07。,high,https://www.lg.gov.cn/xxgk/zwgk/tzgg/content/post_11419824.html,城市+AI两批,29,2024-01,2026-05
+珠海,珠海市合计,control,control,,note列标记：v2市级聚合控制组;成员=香洲区+斗门区+金湾区;无early strict clean;如发现区县clean event再拆分,low_note_only,,v2市级聚合控制组;成员=香洲区+斗门区+金湾区;无early strict clean;如发现区县clean event再拆分,0,2024-01,2026-05
+苏州,吴中区,control,control,,note列标记待核：扩省新增;dose policy pending;重点核苏州工业园区/吴中/相城,pending_low,,扩省新增;dose policy pending;重点核苏州工业园区/吴中/相城,0,2024-01,2026-05
+苏州,吴江区,control,control,,note列标记待核：扩省新增;dose policy pending;重点核苏州工业园区/吴中/相城,pending_low,,扩省新增;dose policy pending;重点核苏州工业园区/吴中/相城,0,2024-01,2026-05
+苏州,太仓市,control,control,,note列标记待核：扩省新增;dose policy pending;重点核苏州工业园区/吴中/相城,pending_low,,扩省新增;dose policy pending;重点核苏州工业园区/吴中/相城,0,2024-01,2026-05
+苏州,姑苏区,control,control,,note列标记待核：扩省新增;dose policy pending;重点核苏州工业园区/吴中/相城,pending_low,,扩省新增;dose policy pending;重点核苏州工业园区/吴中/相城,0,2024-01,2026-05
+苏州,常熟市,control,control,,note列标记待核：扩省新增;dose policy pending;重点核苏州工业园区/吴中/相城,pending_low,,扩省新增;dose policy pending;重点核苏州工业园区/吴中/相城,0,2024-01,2026-05
+苏州,张家港市,control,control,,note列标记待核：扩省新增;dose policy pending;重点核苏州工业园区/吴中/相城,pending_low,,扩省新增;dose policy pending;重点核苏州工业园区/吴中/相城,0,2024-01,2026-05
+苏州,昆山市,control,control,,note列标记待核：扩省新增;dose policy pending;重点核苏州工业园区/吴中/相城,pending_low,,扩省新增;dose policy pending;重点核苏州工业园区/吴中/相城,0,2024-01,2026-05
+苏州,相城区,control,control,,note列标记待核：扩省新增;dose policy pending;重点核苏州工业园区/吴中/相城,pending_low,,扩省新增;dose policy pending;重点核苏州工业园区/吴中/相城,0,2024-01,2026-05
+苏州,苏州工业园区,control,control,,note列标记待核：扩省新增;dose policy pending;重点核苏州工业园区/吴中/相城,pending_low,,扩省新增;dose policy pending;重点核苏州工业园区/吴中/相城,0,2024-01,2026-05
+苏州,虎丘区,control,control,,note列标记待核：扩省新增;dose policy pending;重点核苏州工业园区/吴中/相城,pending_low,,扩省新增;dose policy pending;重点核苏州工业园区/吴中/相城,0,2024-01,2026-05

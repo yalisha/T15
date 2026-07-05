@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:link="http://purl.org/rss/1.0/modules/link/"
+  xmlns:z="http://www.zotero.org/namespaces/export#"
+>
+  <rdf:Description rdf:about="urn:t15:paper:tian_li_liao_xu_2025">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>国家新一代人工智能创新发展试验区对未来产业企业进入的影响</dc:title>
+    <dc:creator>田彩红</dc:creator>
+    <dc:creator>李琳</dc:creator>
+    <dc:creator>廖斌</dc:creator>
+    <dc:creator>徐洁</dc:creator>
+    <dc:date>2025</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>01 AI政策对创业与企业进入</dc:subject>
+    <z:abstractNote>国家新一代人工智能创新发展试验区政策是否促进未来产业企业进入？ 试验区政策显著促进未来产业企业进入，并通过突破式技术集聚、风险投资流入和人才集聚发挥作用；还讨论了政策辐射范围和地区异质性。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/06_china_ai_policy/Tian_Li_Liao_Xu_AI_Pilot_Future_Industry_Entry_Geog_2025.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:tian_li_liao_xu_2025"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:tian_li_liao_xu_2025">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - 国家新一代人工智能创新发展试验区对未来产业企业进入的影响</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/06_china_ai_policy/Tian_Li_Liao_Xu_AI_Pilot_Future_Industry_Entry_Geog_2025.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:zhong_ding_lin_wei_2025">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>人工智能应用与企业客户配置多元化：基于人工智能创新应用先导区的准自然实验</dc:title>
+    <dc:creator>钟娟</dc:creator>
+    <dc:creator>丁怡帆</dc:creator>
+    <dc:creator>林子昂</dc:creator>
+    <dc:creator>魏彦杰</dc:creator>
+    <dc:date>2025</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>01 AI政策对创业与企业进入</dc:subject>
+    <z:abstractNote>人工智能创新应用先导区是否改善企业客户配置结构？ AI 应用先导区提升企业客户配置多元化，机制涉及产品质量优势提升和信息约束缓解；对中小企业、竞争激烈行业等更明显。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/06_china_ai_policy/Zhong_Ding_Lin_Wei_AI_Pilot_Customer_Diversification_FEM_2025.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:zhong_ding_lin_wei_2025"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:zhong_ding_lin_wei_2025">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - 人工智能应用与企业客户配置多元化：基于人工智能创新应用先导区的准自然实验</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/06_china_ai_policy/Zhong_Ding_Lin_Wei_AI_Pilot_Customer_Diversification_FEM_2025.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:zhou_wang_shi_2025">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>人工智能创新应用先导区设立对产业链韧性提升的影响</dc:title>
+    <dc:creator>周十同</dc:creator>
+    <dc:creator>王晓丹</dc:creator>
+    <dc:creator>石玉堂</dc:creator>
+    <dc:date>2025</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>01 AI政策对创业与企业进入</dc:subject>
+    <z:abstractNote>人工智能创新应用先导区是否提升产业链韧性？ 文章研究 AI 先导区对产业链韧性的影响，结论方向是先导区能提升产业链韧性。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/06_china_ai_policy/ZhouShitong_WangXiaodan_ShiYutang_AI_Pilot_Industrial_Chain_Resilience_KJJB_2025.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:zhou_wang_shi_2025"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:zhou_wang_shi_2025">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - 人工智能创新应用先导区设立对产业链韧性提升的影响</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/06_china_ai_policy/ZhouShitong_WangXiaodan_ShiYutang_AI_Pilot_Industrial_Chain_Resilience_KJJB_2025.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:xie_luo_tan_2025">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>AI Pilot Zones and ESG</dc:title>
+    <dc:creator>Xie</dc:creator>
+    <dc:creator>Luo</dc:creator>
+    <dc:creator>Tan</dc:creator>
+    <dc:date>2025</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>01 AI政策对创业与企业进入</dc:subject>
+    <z:abstractNote>AI pilot zones 是否影响企业 ESG 表现或相关企业行为？ 该文把 AI 试验区政策和企业 ESG/治理类结果联系起来，说明 AI 政策文献已不局限于技术创新或企业进入。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/06_china_ai_policy/Xie_Luo_Tan_AI_Pilot_Zones_ESG_2025.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:xie_luo_tan_2025"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:xie_luo_tan_2025">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - AI Pilot Zones and ESG</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/06_china_ai_policy/Xie_Luo_Tan_AI_Pilot_Zones_ESG_2025.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:guerzoni_raiteri_2015">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>Demand-Side vs. Supply-Side Technology Policies: Hidden Treatment and New Empirical Evidence on the Policy Mix</dc:title>
+    <dc:creator>Guerzoni</dc:creator>
+    <dc:creator>Raiteri</dc:creator>
+    <dc:date>2015</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>01 AI政策对创业与企业进入</dc:subject>
+    <z:abstractNote>需求侧技术政策与供给侧技术政策在创新促进上有何不同？ 需求侧政策，尤其创新性公共采购等工具，可以显著影响创新，不应被视为供给侧补贴的附属物。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/05_demand_side_scenario_policy/Guerzoni_Raiteri_Demand_vs_Supply_Side_Technology_Policies_2015.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:guerzoni_raiteri_2015"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:guerzoni_raiteri_2015">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - Demand-Side vs. Supply-Side Technology Policies: Hidden Treatment and New Empirical Evidence on the Policy Mix</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/05_demand_side_scenario_policy/Guerzoni_Raiteri_Demand_vs_Supply_Side_Technology_Policies_2015.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:monteiro_hlacs_boechat_oecd_2024">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>Public Procurement and Public Sector Innovation</dc:title>
+    <dc:creator>Monteiro</dc:creator>
+    <dc:creator>Hlacs</dc:creator>
+    <dc:creator>Boechat</dc:creator>
+    <dc:creator>OECD</dc:creator>
+    <dc:date>2024</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>01 AI政策对创业与企业进入</dc:subject>
+    <z:abstractNote>公共采购如何促进公共部门创新？ 公共采购可以通过需求定义、试点、采购设计和政府客户角色促进创新扩散。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/05_demand_side_scenario_policy/Monteiro_Hlacs_Boechat_Public_Procurement_Public_Sector_Innovation_OECD_2024.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:monteiro_hlacs_boechat_oecd_2024"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:monteiro_hlacs_boechat_oecd_2024">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - Public Procurement and Public Sector Innovation</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/05_demand_side_scenario_policy/Monteiro_Hlacs_Boechat_Public_Procurement_Public_Sector_Innovation_OECD_2024.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:raiteri_2015">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>A Time to Nourish? Evaluating the Impact of Public Procurement on Technological Generality through Patent Data</dc:title>
+    <dc:creator>Raiteri</dc:creator>
+    <dc:date>2015</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>01 AI政策对创业与企业进入</dc:subject>
+    <z:abstractNote>公共采购是否通过需求拉动和认证效应影响技术创新？ 公共采购不仅提供需求，也可能通过认证和背书机制影响创新方向和技术通用性。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/05_demand_side_scenario_policy/Raiteri_A_Time_To_Nourish_Public_Procurement_Technological_Generality_2015WP.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:raiteri_2015"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:raiteri_2015">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - A Time to Nourish? Evaluating the Impact of Public Procurement on Technological Generality through Patent Data</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/05_demand_side_scenario_policy/Raiteri_A_Time_To_Nourish_Public_Procurement_Technological_Generality_2015WP.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:westermann_klassen_2025">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>Breaking Tech Monopolies: Public Procurement and SME Innovation</dc:title>
+    <dc:creator>Westermann</dc:creator>
+    <dc:creator>Klassen</dc:creator>
+    <dc:date>2025</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>01 AI政策对创业与企业进入</dc:subject>
+    <z:abstractNote>公共采购能否帮助中小企业创新并突破大企业技术垄断？ 该文关注公共采购设计与中小企业创新机会，适合理解小企业如何响应政府需求。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/05_demand_side_scenario_policy/Westermann_Klassen_Breaking_Tech_Monopolies_Public_Procurement_SME_Innovation_2025.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:westermann_klassen_2025"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:westermann_klassen_2025">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - Breaking Tech Monopolies: Public Procurement and SME Innovation</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/05_demand_side_scenario_policy/Westermann_Klassen_Breaking_Tech_Monopolies_Public_Procurement_SME_Innovation_2025.pdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:paper:vanwinden_carvalho_2019">
+    <z:itemType>journalArticle</z:itemType>
+    <dc:title>Intermediation in Public Procurement of Innovation: Startup-in-Residence</dc:title>
+    <dc:creator>van Winden</dc:creator>
+    <dc:creator>Carvalho</dc:creator>
+    <dc:date>2019</dc:date>
+    <dc:subject>T15文献梳理</dc:subject>
+    <dc:subject>01 AI政策对创业与企业进入</dc:subject>
+    <z:abstractNote>Startup-in-Residence 如何连接城市挑战和初创企业？ 中介机制能把政府需求翻译为创业机会，并通过信任、匹配、试点和采购转换连接初创企业。</z:abstractNote>
+    <z:extra>Local PDF: /Users/mac/computerscience/23实证选题探索/T15/bib/当前主线_文献库_20260702/05_demand_side_scenario_policy/vanWinden_Carvalho_Startup_in_Residence_Intermediation_2019.pdf</z:extra>
+    <link:link rdf:resource="urn:t15:attachment:vanwinden_carvalho_2019"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:t15:attachment:vanwinden_carvalho_2019">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <dc:title>Full Text PDF - Intermediation in Public Procurement of Innovation: Startup-in-Residence</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path rdf:resource="file:///Users/mac/computerscience/23%E5%AE%9E%E8%AF%81%E9%80%89%E9%A2%98%E6%8E%A2%E7%B4%A2/T15/bib/%E5%BD%93%E5%89%8D%E4%B8%BB%E7%BA%BF_%E6%96%87%E7%8C%AE%E5%BA%93_20260702/05_demand_side_scenario_policy/vanWinden_Carvalho_Startup_in_Residence_Intermediation_2019.pdf"/>
+  </rdf:Description>
+</rdf:RDF>

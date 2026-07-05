@@ -1,0 +1,901 @@
+keyword_1,keyword_2,weight,community_1,community_2
+innovation,china,59,4,1
+sustainability,sustainable development,50,3,3
+artificial intelligence,sustainable development,41,2,3
+innovation,technological development,40,4,4
+artificial intelligence,innovation,39,2,4
+artificial intelligence,china,38,2,1
+innovation,sustainable development,37,4,3
+sustainability,innovation,37,3,4
+artificial intelligence,generative artificial intelligence,35,2,2
+artificial intelligence,technology adoption,35,2,5
+technology adoption,innovation,35,5,4
+machine learning,learning systems,33,2,2
+supply chain management,supply chain,32,5,5
+sustainable development goals,sustainable development,31,3,3
+social networking online,social media,29,2,2
+artificial intelligence,investments,28,2,3
+green innovation,financing constraints,28,1,1
+innovation,digital transformation,28,4,1
+financing constraints,digital transformation,27,1,1
+artificial intelligence,decision support systems,26,2,2
+economic and social effects,sustainable development,26,3,3
+knowledge management,knowledge transfer,26,4,4
+patents and inventions,innovation,26,4,4
+green development,green economy,25,1,1
+innovation,manufacturing,25,4,5
+investments,sustainable development,25,3,3
+artificial intelligence,digital transformation,24,2,1
+artificial intelligence,sustainability,24,2,3
+china,sustainable development,24,1,3
+innovation,green economy,24,4,1
+innovation,engineering research,23,4,4
+sustainable development goals,sustainability,23,3,3
+economics,investments,22,3,3
+green innovation,digital transformation,22,1,1
+economics,sustainable development,21,3,3
+green development,green innovation,21,1,1
+innovation,competition,21,4,4
+supply chain,sustainable development,21,5,3
+artificial intelligence,large language models,20,2,2
+china,carbon emissions,20,1,1
+circular economy,sustainability,20,3,3
+e-commerce,sales,20,5,5
+artificial intelligence,data mining,19,2,2
+artificial intelligence,technological development,19,2,4
+green innovation,china,19,1,1
+artificial intelligence,learning systems,18,2,2
+circular economy,innovation,18,3,4
+digital technologies,innovation,18,5,4
+digitization,digital transformation,18,5,1
+green development,innovation,18,1,4
+performance,artificial intelligence,18,3,2
+supply chain management,innovation,18,5,4
+supply chain management,supply chain resilience,18,5,5
+sustainable development,digital transformation,18,3,1
+artificial intelligence,decision theory,17,2,2
+circular economy,sustainable development,17,3,3
+innovation,investments,17,4,3
+investments,competition,17,3,4
+machine learning,artificial intelligence,17,2,2
+technology adoption,china,17,5,1
+artificial intelligence,health care,16,2,2
+artificial intelligence,supply chain,16,2,5
+artificial intelligence,sustainable development goals,16,2,3
+china,manufacturing,16,1,5
+deep learning,learning systems,16,2,2
+digitization,china,16,5,1
+entrepreneur,innovation,16,4,4
+esg performance,financing constraints,16,1,1
+green development,sustainable development,16,1,3
+innovation,green innovation,16,4,1
+innovation,small and medium-sized enterprise,16,4,4
+innovation,technological innovation,16,4,4
+knowledge,innovation,16,4,4
+supply chain,supply chain resilience,16,5,5
+technology adoption,digitization,16,5,5
+artificial intelligence,automation,15,2,2
+artificial intelligence,green innovation,15,2,1
+artificial intelligence,public policy,15,2,3
+commerce,investments,15,3,3
+digital technologies,digitization,15,5,5
+green innovation,sustainable development,15,1,3
+information and communication technology,innovation,15,5,4
+innovation,supply chain,15,4,5
+supply chain management,technology adoption,15,5,5
+technology adoption,sustainable development,15,5,3
+artificial intelligence,commerce,14,2,3
+artificial intelligence,economic and social effects,14,2,3
+artificial intelligence,information systems,14,2,2
+artificial intelligence,supply chain management,14,2,5
+china,digital transformation,14,1,1
+china,technological development,14,1,4
+commerce,sustainable development,14,3,3
+corporates,china,14,1,1
+dynamic capabilities,digital transformation,14,5,1
+environmental economics,sustainable development,14,1,3
+esg performance,green innovation,14,1,1
+green innovation,green economy,14,1,1
+investments,china,14,3,1
+performance,sustainable development,14,3,3
+sales,consumption behavior,14,5,5
+supply chain,digital transformation,14,5,1
+supply chain management,sustainable development,14,5,3
+artificial intelligence,employment,13,2,2
+artificial intelligence,sales,13,2,5
+china,green economy,13,1,1
+decentralized finance,innovation,13,4,4
+economic and social effects,innovation,13,3,4
+ecosystems,sustainable development,13,3,3
+information and communication technology,technology adoption,13,5,5
+innovation,corporate strategy,13,4,1
+innovation,industrial technology,13,4,5
+innovation,technological forecasting,13,4,4
+investment,investments,13,4,3
+machine learning,deep learning,13,2,2
+panel data,china,13,1,1
+sustainability,china,13,3,1
+sustainability,digital transformation,13,3,1
+sustainability,environmental economics,13,3,1
+sustainability,green economy,13,3,1
+sustainability,green innovation,13,3,1
+sustainable development,green economy,13,3,1
+technological development,digital transformation,13,4,1
+technology adoption,manufacturing,13,5,5
+technology adoption,technological development,13,5,4
+artificial intelligence,competition,12,2,4
+artificial intelligence,economics,12,2,3
+artificial intelligence,patents and inventions,12,2,4
+artificial intelligence,technological forecasting,12,2,4
+artificial intelligence,uncertainty,12,2,2
+china,corporate strategy,12,1,1
+china,public policy,12,1,3
+commerce,innovation,12,3,4
+data mining,decision support systems,12,2,2
+digital technologies,digital transformation,12,5,1
+dynamic capabilities,innovation,12,5,4
+green development,china,12,1,1
+innovation,digitization,12,4,5
+innovation,panel data,12,4,1
+knowledge,knowledge management,12,4,4
+learning systems,decision support systems,12,2,2
+sustainable development,public policy,12,3,3
+technology adoption,digital transformation,12,5,1
+artificial intelligence,social media,11,2,2
+artificial intelligence,stakeholder,11,2,3
+climate change,sustainable development,11,1,3
+decision theory,decision support systems,11,2,2
+digital technologies,china,11,5,1
+digitalization,innovation,11,5,4
+economic and social effects,investments,11,3,3
+esg performance,digital transformation,11,1,1
+fsqca,fuzzy set qualitative comparative analysis,11,4,4
+generative artificial intelligence,large language models,11,2,2
+innovation,environmental economics,11,4,1
+innovation,public policy,11,4,3
+machine learning,innovation,11,2,4
+metaverse,virtual reality,11,5,5
+patents and inventions,technological forecasting,11,4,4
+small and medium-sized enterprises,small and medium-sized enterprise,11,4,4
+sustainability,crowdfunding,11,3,3
+sustainable development,manufacturing,11,3,5
+united states,innovation,11,4,4
+artificial intelligence,ecosystems,10,2,3
+artificial intelligence,knowledge management,10,2,4
+artificial intelligence,regression analysis,10,2,2
+artificial intelligence,risk assessment,10,2,2
+artificial intelligence,supply chain resilience,10,2,5
+artificial intelligence,trust,10,2,2
+china,environmental economics,10,1,1
+commerce,china,10,3,1
+consumption behavior,consumer behavior,10,5,5
+digital technologies,technological development,10,5,4
+dynamic capabilities,china,10,5,1
+dynamic capabilities,supply chain,10,5,5
+economic and social effects,economics,10,3,3
+economics,public policy,10,3,3
+engineering research,sustainable development,10,4,3
+financial markets,investments,10,3,3
+financing constraints,agency costs,10,1,1
+financing constraints,risk-taking,10,1,1
+financing constraints,technological innovation,10,1,4
+green finance,green innovation,10,1,1
+industrial technology,china,10,5,1
+information asymmetry,financing constraints,10,1,1
+innovation,ecosystems,10,4,3
+innovation,small and medium-sized enterprises,10,4,4
+patents and inventions,china,10,4,1
+patents and inventions,competition,10,4,4
+performance,investments,10,3,3
+risk assessment,china,10,2,1
+risk assessment,risk management,10,2,2
+stakeholder,innovation,10,3,4
+supply chain management,blockchain,10,5,5
+supply chain management,digital technologies,10,5,5
+supply chain management,dynamic capabilities,10,5,5
+sustainability,manufacturing,10,3,5
+sustainability,technology adoption,10,3,5
+sustainable development,technological development,10,3,4
+sustainable development goals,innovation,10,3,4
+technological development,technological innovation,10,4,4
+technological forecasting,investments,10,4,3
+technology adoption,digital technologies,10,5,5
+topic modeling,artificial intelligence,10,2,2
+total factor productivity,financing constraints,10,1,1
+artificial intelligence,digitization,9,2,5
+artificial intelligence,dynamic capabilities,9,2,5
+artificial intelligence,efficiency,9,2,5
+artificial intelligence,green economy,9,2,1
+artificial intelligence,industrial technology,9,2,5
+artificial intelligence,manufacturing,9,2,5
+artificial intelligence,mixed method,9,2,4
+china,risk management,9,1,2
+climate change,china,9,1,1
+climate risk,financing constraints,9,1,1
+commerce,financial markets,9,3,3
+competition,digital transformation,9,4,1
+corporate governance,digital transformation,9,1,1
+difference-in-differences,china,9,1,1
+economic analysis,china,9,3,1
+economic analysis,economic and social effects,9,3,3
+engineering research,china,9,4,1
+entrepreneurship,innovation,9,4,4
+esg,financing constraints,9,1,1
+finance,sustainable development,9,4,3
+green innovation,digital economy,9,1,1
+green innovation,esg,9,1,1
+information and communication technology,artificial intelligence,9,5,2
+information and communication technology,china,9,5,1
+information and communication technology,digitization,9,5,5
+innovation,blockchain,9,4,5
+innovation,economics,9,4,3
+investment,innovation,9,4,4
+investment efficiency,financing constraints,9,1,1
+knowledge,artificial intelligence,9,4,2
+knowledge,knowledge transfer,9,4,4
+manufacturing,green economy,9,5,1
+manufacturing firms,manufacturing,9,5,5
+patents and inventions,commerce,9,4,3
+performance,innovation,9,3,4
+performance,sustainability,9,3,3
+social networking online,artificial intelligence,9,2,2
+stakeholder,sustainability,9,3,3
+supply chain,china,9,5,1
+supply chain management,china,9,5,1
+supply chain management,digitization,9,5,5
+supply chain management,sustainability,9,5,3
+sustainability,supply chain,9,3,5
+technological development,blockchain,9,4,5
+artificial intelligence,'current,8,2,4
+artificial intelligence,carbon emissions,8,2,1
+artificial intelligence,digital technologies,8,2,5
+artificial intelligence,knowledge transfer,8,2,4
+artificial intelligence,panel data,8,2,1
+artificial intelligence,risk management,8,2,2
+artificial intelligence,total factor productivity,8,2,1
+china,competition,8,1,4
+commerce,emerging markets,8,3,3
+commerce,supply chain,8,3,5
+corporate governance,esg performance,8,1,1
+corporate governance,information asymmetry,8,1,1
+corporate innovation,financing constraints,8,1,1
+corporate social responsibility,green innovation,8,1,1
+corporate social responsibility,sustainable development,8,1,3
+corporates,corporate strategy,8,1,1
+corporates,digital transformation,8,1,1
+corporates,green innovation,8,1,1
+corporates,innovation,8,1,4
+corporates,investments,8,1,3
+corporates,sustainable development,8,1,3
+digital economy,digital transformation,8,1,1
+digital finance,financing constraints,8,1,1
+digital technologies,sustainable development,8,5,3
+digitalization,digitization,8,5,5
+digitization,sustainable development,8,5,3
+dynamic capabilities,sustainable development,8,5,3
+e-commerce,information and communication technology,8,5,5
+economic and social effects,knowledge management,8,3,4
+economic and social effects,public policy,8,3,3
+employment,china,8,2,1
+engineering research,green innovation,8,4,1
+entrepreneur,sustainable development,8,4,3
+environmental regulation,green innovation,8,1,1
+financial inclusion,fintech,8,1,1
+green innovation,environmental information disclosure,8,1,1
+heterogeneity,china,8,1,1
+information and communication technology,digital technologies,8,5,5
+information asymmetry,digital transformation,8,1,1
+innovation,knowledge management,8,4,4
+innovation,profitability,8,4,3
+innovation,uncertainty,8,4,2
+manufacturing,digital transformation,8,5,1
+manufacturing firms,innovation,8,5,4
+panel data,sustainable development,8,1,3
+public policy,governance,8,3,3
+sales,technology adoption,8,5,5
+supply chain,blockchain,8,5,5
+supply chain,competition,8,5,4
+supply chain,investments,8,5,3
+supply chain management,digital transformation,8,5,1
+supply chain management,manufacturing,8,5,5
+sustainability,digitization,8,3,5
+sustainability,green development,8,3,1
+sustainable development,blockchain,8,3,5
+sustainable development,competition,8,3,4
+technological forecasting,engineering research,8,4,4
+technological innovation,digital transformation,8,4,1
+technology adoption,blockchain,8,5,5
+technology adoption,consumption behavior,8,5,5
+technology adoption,economic and social effects,8,5,3
+transparency,artificial intelligence,8,2,2
+united states,technological development,8,4,4
+artificial intelligence,climate change,7,2,1
+artificial intelligence,corporates,7,2,1
+artificial intelligence,engineering research,7,2,4
+artificial intelligence,esg performance,7,2,1
+artificial intelligence,green development,7,2,1
+artificial intelligence,information management,7,2,3
+artificial intelligence,manufacturing firms,7,2,5
+artificial intelligence,technological innovation,7,2,4
+artificial intelligence,united states,7,2,4
+case-studies,artificial intelligence,7,2,2
+china,financing constraints,7,1,1
+circular economy,digital transformation,7,3,1
+circular economy,economic and social effects,7,3,3
+circular economy,green economy,7,3,1
+corporate governance,financing constraints,7,1,1
+corporate innovation,china,7,1,1
+corporate social responsibility,sustainability,7,1,3
+corporate strategy,sustainable development,7,1,3
+corporates,green development,7,1,1
+data mining,large language models,7,2,2
+decentralized finance,china,7,4,1
+decentralized finance,technological development,7,4,4
+deep learning,decision support systems,7,2,2
+digital technologies,ecosystems,7,5,3
+digital technologies,small and medium-sized enterprise,7,5,4
+digitization,manufacturing,7,5,5
+digitization,small and medium-sized enterprise,7,5,4
+digitization,technological development,7,5,4
+dynamic capabilities,supply chain resilience,7,5,5
+e-commerce,technology adoption,7,5,5
+engineering research,investments,7,4,3
+entrepreneurship,sustainable development,7,4,3
+environmental economics,green economy,7,1,1
+esg,sustainable development,7,1,3
+financing constraints,corporate financialization,7,1,1
+financing constraints,fintech,7,1,1
+fintech,sustainable development,7,1,3
+fsqca,innovation,7,4,4
+generative artificial intelligence,sustainable development,7,2,3
+green development,environmental economics,7,1,1
+green development,manufacturing,7,1,5
+green development,technological development,7,1,4
+green innovation,manufacturing,7,1,5
+human capital,digital transformation,7,1,1
+information transparency,financing constraints,7,1,1
+innovation,'current,7,4,4
+innovation,carbon emissions,7,4,1
+innovation,economic growth,7,4,3
+innovation,health care,7,4,2
+innovation,human capital,7,4,1
+innovation,knowledge transfer,7,4,4
+innovation,spillover effect,7,4,4
+investment efficiency,corporate governance,7,1,1
+investments,learning systems,7,3,2
+investments,profitability,7,3,3
+investments,public policy,7,3,3
+knowledge management,competition,7,4,4
+knowledge management,sustainable development,7,4,3
+machine learning,asset pricing,7,2,2
+machine learning,forecasting,7,2,2
+machine learning,investments,7,2,3
+machine learning,patents and inventions,7,2,4
+media attention,green innovation,7,1,1
+metaverse,technology adoption,7,5,5
+patents and inventions,engineering research,7,4,4
+patents and inventions,investments,7,4,3
+patents and inventions,sustainable development,7,4,3
+performance,economic and social effects,7,3,3
+sales,commerce,7,5,3
+sales,consumer behavior,7,5,5
+sales,metaverse,7,5,5
+stakeholder,sustainable development,7,3,3
+supply chain finance,financing constraints,7,1,1
+supply chain management,investments,7,5,3
+sustainability,economic and social effects,7,3,3
+sustainability,investments,7,3,3
+sustainability,technological development,7,3,4
+sustainable development,crowdfunding,7,3,3
+sustainable development,small and medium-sized enterprise,7,3,4
+sustainable development,supply chain resilience,7,3,5
+sustainable development,technological innovation,7,3,4
+technology adoption,industrial technology,7,5,5
+technology adoption,supply chain,7,5,5
+total factor productivity,china,7,1,1
+'current,technological development,6,4,4
+artificial intelligence,blockchain,6,2,5
+artificial intelligence,circular economy,6,2,3
+artificial intelligence,condition,6,2,2
+artificial intelligence,corporate strategy,6,2,1
+artificial intelligence,forecasting,6,2,2
+business models,innovation,6,3,4
+business models,sustainable development,6,3,3
+case-studies,innovation,6,2,4
+china,emerging markets,6,1,3
+china,esg,6,1,1
+china,human capital,6,1,1
+china,small and medium-sized enterprise,6,1,4
+china,technological innovation,6,1,4
+climate change,climate risk,6,1,1
+commerce,carbon emissions,6,3,1
+commerce,ecosystems,6,3,3
+commerce,employment,6,3,2
+competition,public policy,6,4,3
+competition,technological development,6,4,4
+corporate innovation,digital transformation,6,1,1
+corporate social responsibility,information asymmetry,6,1,1
+corporate social responsibility,innovation,6,1,4
+corporates,panel data,6,1,1
+cryptocurrency,blockchain,6,5,5
+decision theory,learning systems,6,2,2
+decision theory,sustainable development,6,2,3
+deep learning,forecasting,6,2,2
+digital economy,green economy,6,1,1
+digital finance,digital transformation,6,1,1
+digital finance,financial inclusion,6,1,1
+digital finance,fintech,6,1,1
+digital government,digital transformation,6,1,1
+digital technologies,engineering research,6,5,4
+digitalization,digital transformation,6,5,1
+dynamic capabilities,investments,6,5,3
+dynamic capabilities,manufacturing,6,5,5
+e-commerce,artificial intelligence,6,5,2
+e-commerce,blockchain,6,5,5
+economic analysis,sustainable development,6,3,3
+economic and social effects,china,6,3,1
+economic and social effects,digital transformation,6,3,1
+economic and social effects,ecosystems,6,3,3
+economic and social effects,supply chain,6,3,5
+economic growth,sustainable development,6,3,3
+ecosystems,engineering research,6,3,4
+ecosystems,investments,6,3,3
+efficiency,investments,6,5,3
+efficiency,sustainable development,6,5,3
+employment,financing constraints,6,2,1
+energy efficiency,carbon emissions,6,1,1
+engineering research,competition,6,4,4
+engineering research,knowledge management,6,4,4
+engineering research,public policy,6,4,3
+entrepreneur,entrepreneurship,6,4,4
+esg,sustainable finance,6,1,6
+finance,small and medium-sized enterprise,6,4,4
+financing constraints,digital inclusive finance,6,1,1
+firm value,esg performance,6,1,1
+fuzzy set qualitative comparative analysis,mixed method,6,4,4
+government subsidies,financing constraints,6,1,1
+green finance,carbon emissions,6,1,1
+green finance,climate change,6,1,1
+green finance,green technological innovation,6,1,1
+green innovation,carbon emissions,6,1,1
+green innovation,fintech,6,1,1
+green total factor productivity,green innovation,6,1,1
+greenwashing,esg,6,1,1
+health care,sustainable development,6,2,3
+health care,technological development,6,2,4
+heterogeneity,digital transformation,6,1,1
+information asymmetry,agency costs,6,1,1
+information asymmetry,china,6,1,1
+information management,investments,6,3,3
+information management,sustainability,6,3,3
+information management,sustainable development,6,3,3
+innovation,financing constraints,6,4,1
+innovation,human resource management,6,4,3
+innovation,regression analysis,6,4,2
+investment,artificial intelligence,6,4,2
+investment,china,6,4,1
+investments,digital transformation,6,3,1
+investments,technological innovation,6,3,4
+knowledge,china,6,4,1
+knowledge management,learning systems,6,4,2
+learning systems,large language models,6,2,2
+machine learning,decision support systems,6,2,2
+manufacturing firms,digital transformation,6,5,1
+media attention,digital transformation,6,1,1
+panel data,digital transformation,6,1,1
+patents and inventions,technological development,6,4,4
+performance,competition,6,3,4
+performance,economics,6,3,3
+risk assessment,climate change,6,2,1
+risk assessment,sustainable development,6,2,3
+small and medium-sized enterprise,digital transformation,6,4,1
+small and medium-sized enterprises,digital transformation,6,4,1
+social networking online,economic and social effects,6,2,3
+social networking online,learning systems,6,2,2
+spillover effect,china,6,4,1
+supply chain,green innovation,6,5,1
+supply chain,manufacturing,6,5,5
+supply chain finance,digital transformation,6,1,1
+sustainability,blockchain,6,3,5
+sustainability,competition,6,3,4
+sustainability,digital technologies,6,3,5
+sustainability,economics,6,3,3
+sustainability,esg,6,3,1
+sustainable development,carbon emissions,6,3,1
+sustainable development,fuzzy set qualitative comparative analysis,6,3,4
+sustainable development goals,china,6,3,1
+technological development,green economy,6,4,1
+technological forecasting,china,6,4,1
+technological forecasting,competition,6,4,4
+technology adoption,health care,6,5,2
+total factor productivity,digital transformation,6,1,1
+total factor productivity,green innovation,6,1,1
+total factor productivity,innovation,6,1,4
+artificial intelligence,corporate governance,5,2,1
+artificial intelligence,digital government,5,2,1
+artificial intelligence,energy efficiency,5,2,1
+artificial intelligence,environmental economics,5,2,1
+artificial intelligence,financing constraints,5,2,1
+artificial intelligence,fuzzy set qualitative comparative analysis,5,2,4
+artificial intelligence,governance,5,2,3
+artificial intelligence,human capital,5,2,1
+artificial intelligence,small and medium-sized enterprise,5,2,4
+asset pricing,esg,5,2,1
+business models,investments,5,3,3
+china,digital economy,5,1,1
+china,supply chain resilience,5,1,5
+circular economy,public policy,5,3,3
+circular economy,supply chain,5,3,5
+climate risk,esg,5,1,1
+commerce,competition,5,3,4
+commerce,digital platforms,5,3,3
+commerce,knowledge management,5,3,4
+competition,technological innovation,5,4,4
+consumption behavior,china,5,5,1
+corporate governance,earnings management,5,1,1
+corporate innovation,innovation,5,1,4
+corporate social responsibility,artificial intelligence,5,1,2
+corporate social responsibility,corporate governance,5,1,1
+corporate social responsibility,environmental economics,5,1,1
+corporates,commerce,5,1,3
+corporates,engineering research,5,1,4
+corporates,green economy,5,1,1
+data mining,deep learning,5,2,2
+decentralized finance,green development,5,4,1
+decentralized finance,green economy,5,4,1
+decision theory,economic and social effects,5,2,3
+deep learning,large language models,5,2,2
+digital economy,financing constraints,5,1,1
+digital platforms,digital transformation,5,3,1
+digital platforms,manufacturing,5,3,5
+digital technologies,competition,5,5,4
+digital technologies,supply chain,5,5,5
+digitalization,information and communication technology,5,5,5
+digitalization,sustainability,5,5,3
+digitization,blockchain,5,5,5
+digitization,environmental economics,5,5,1
+dynamic capabilities,commerce,5,5,3
+dynamic capabilities,competition,5,5,4
+dynamic capabilities,organizational resilience,5,5,5
+e-commerce,digitization,5,5,5
+e-commerce,innovation,5,5,4
+economic analysis,economic growth,5,3,3
+economic analysis,innovation,5,3,4
+economics,digital transformation,5,3,1
+ecosystems,digital transformation,5,3,1
+ecosystems,economics,5,3,3
+efficiency,china,5,5,1
+efficiency,digital transformation,5,5,1
+efficiency,innovation,5,5,4
+efficiency,supply chain,5,5,5
+energy efficiency,sustainable development,5,1,3
+entrepreneur,china,5,4,1
+environmental economics,carbon emissions,5,1,1
+environmental economics,corporate strategy,5,1,1
+environmental performance,green bonds,5,6,6
+environmental performance,sustainable development,5,6,3
+esg,digital transformation,5,1,1
+esg,emerging markets,5,1,3
+esg performance,china,5,1,1
+esg performance,sustainable development,5,1,3
+finance,china,5,4,1
+finance,innovation,5,4,4
+financial markets,cryptocurrency,5,3,5
+financing constraints,supply chain resilience,5,1,5
+financing constraints,trade credit,5,1,1
+firm performance,digital transformation,5,1,1
+generative artificial intelligence,learning systems,5,2,2
+government subsidies,china,5,1,1
+government subsidies,digital transformation,5,1,1
+green bonds,sustainable finance,5,6,6
+green development,engineering research,5,1,4
+green development,technological innovation,5,1,4
+green finance,digital transformation,5,1,1
+green finance,financing constraints,5,1,1
+green innovation,climate risk,5,1,1
+green innovation,environmental economics,5,1,1
+green innovation,panel data,5,1,1
+green technological innovation,sustainable development,5,1,3
+greenwashing,green innovation,5,1,1
+human resource management,investments,5,3,3
+india,technology adoption,5,5,5
+information and communication technology,heterogeneity,5,5,1
+information and communication technology,industrial technology,5,5,5
+information and communication technology,supply chain management,5,5,5
+information management,commerce,5,3,3
+information management,human resource management,5,3,3
+information management,supply chain management,5,3,5
+information systems,digital platforms,5,2,3
+information systems,economics,5,2,3
+innovation,climate change,5,4,1
+innovation,fintech,5,4,1
+innovation,fuzzy set qualitative comparative analysis,5,4,4
+innovation,supply chain resilience,5,4,5
+internal control,digital transformation,5,1,1
+investment,decentralized finance,5,4,4
+investment,panel data,5,4,1
+investments,decision support systems,5,3,2
+investments,panel data,5,3,1
+investments,regression analysis,5,3,2
+investments,technological development,5,3,4
+investments,uncertainty,5,3,2
+investor attention,investor sentiment,5,7,7
+knowledge,sustainability,5,4,3
+large language models,decision support systems,5,2,2
+learning systems,competition,5,2,4
+machine learning,cryptocurrency,5,2,5
+machine learning,sales,5,2,5
+machine learning,social media,5,2,2
+machine learning,technological forecasting,5,2,4
+manufacturing,supply chain resilience,5,5,5
+media attention,financing constraints,5,1,1
+metaverse,consumption behavior,5,5,5
+panel data,corporate strategy,5,1,1
+panel data,manufacturing,5,1,5
+panel data,regression analysis,5,1,2
+patents and inventions,green innovation,5,4,1
+patents and inventions,knowledge management,5,4,4
+patents and inventions,public policy,5,4,3
+performance,commerce,5,3,3
+performance,crowdfunding,5,3,3
+performance,decentralized finance,5,3,4
+performance,learning systems,5,3,2
+performance,sustainable development goals,5,3,3
+public policy,digital transformation,5,3,1
+risk-taking,digital transformation,5,1,1
+sales,blockchain,5,5,5
+sales,data mining,5,5,2
+sales,investments,5,5,3
+small and medium-sized enterprises,financing constraints,5,4,1
+social media,china,5,2,1
+social media,deep learning,5,2,2
+social media,learning systems,5,2,2
+social networking online,sustainable development,5,2,3
+stakeholder,supply chain management,5,3,5
+supply chain,digitization,5,5,5
+supply chain,generative artificial intelligence,5,5,2
+supply chain management,engineering research,5,5,4
+sustainability,dynamic capabilities,5,3,5
+sustainability,fintech,5,3,1
+sustainability,governance,5,3,3
+sustainability,public policy,5,3,3
+sustainable development,mixed method,5,3,4
+sustainable development goals,circular economy,5,3,3
+sustainable development goals,digital transformation,5,3,1
+sustainable development goals,economic and social effects,5,3,3
+sustainable development goals,economics,5,3,3
+sustainable development goals,green development,5,3,1
+systemic risk,financial stability,5,1,1
+technological forecasting,technological development,5,4,4
+technology adoption,competition,5,5,4
+technology adoption,engineering research,5,5,4
+technology adoption,generative artificial intelligence,5,5,2
+technology adoption,green economy,5,5,1
+technology adoption,mixed method,5,5,4
+technology adoption,patents and inventions,5,5,4
+technology adoption,supply chain resilience,5,5,5
+technology adoption,technological innovation,5,5,4
+technology adoption,virtual reality,5,5,5
+textual analysis,artificial intelligence,5,2,2
+topic modeling,machine learning,5,2,2
+total factor productivity,manufacturing,5,1,5
+transparency,corporate governance,5,2,1
+trust,blockchain,5,2,5
+united states,technology adoption,5,4,5
+'current,digital transformation,4,4,1
+'current,large language models,4,4,2
+agency costs,digital transformation,4,1,1
+artificial intelligence,deep learning,4,2,2
+artificial intelligence,difference-in-differences,4,2,1
+artificial intelligence,emerging markets,4,2,3
+artificial intelligence,environmental performance,4,2,6
+artificial intelligence,finance,4,2,4
+artificial intelligence,fintech,4,2,1
+artificial intelligence,human resource management,4,2,3
+artificial intelligence,moderating effect,4,2,2
+artificial intelligence,organizational resilience,4,2,5
+artificial intelligence,signaling theory,4,2,2
+artificial intelligence,virtual reality,4,2,5
+business models,digital platforms,4,3,3
+business models,digital technologies,4,3,5
+business models,digital transformation,4,3,1
+case-studies,digital transformation,4,2,1
+case-studies,ecosystems,4,2,3
+case-studies,information systems,4,2,2
+case-studies,sustainable development,4,2,3
+china,fintech,4,1,1
+china,fuzzy set qualitative comparative analysis,4,1,4
+china,uncertainty,4,1,2
+circular economy,digitization,4,3,5
+circular economy,economics,4,3,3
+circular economy,investments,4,3,3
+circular economy,manufacturing,4,3,5
+circular economy,supply chain management,4,3,5
+circular economy,technology adoption,4,3,5
+climate change,carbon emissions,4,1,1
+climate change,financial stability,4,1,1
+commerce,digital transformation,4,3,1
+commerce,economic and social effects,4,3,3
+commerce,profitability,4,3,3
+commerce,public policy,4,3,3
+competition,knowledge transfer,4,4,4
+competition,small and medium-sized enterprise,4,4,4
+consumption behavior,blockchain,4,5,5
+consumption behavior,technological development,4,5,4
+corporate governance,agency costs,4,1,1
+corporate governance,china,4,1,1
+corporate governance,firm performance,4,1,1
+corporate governance,stock price crash risk,4,1,1
+corporate social responsibility,china,4,1,1
+corporate social responsibility,corporate innovation,4,1,1
+corporate social responsibility,corporates,4,1,1
+corporate social responsibility,digital transformation,4,1,1
+corporate social responsibility,esg,4,1,1
+corporate social responsibility,financial performance,4,1,1
+corporate social responsibility,financing constraints,4,1,1
+corporate social responsibility,firm value,4,1,1
+corporate social responsibility,panel data,4,1,1
+corporate social responsibility,sustainable development goals,4,1,3
+corporate strategy,competition,4,1,4
+corporate strategy,digital transformation,4,1,1
+corporate strategy,manufacturing,4,1,5
+corporates,carbon emissions,4,1,1
+corporates,digitization,4,1,5
+corporates,sustainable development goals,4,1,3
+corporates,technological development,4,1,4
+corporates,technological forecasting,4,1,4
+covid-19,emerging markets,4,3,3
+crowdfunding,emerging markets,4,3,3
+data mining,forecasting,4,2,2
+data mining,learning systems,4,2,2
+decentralized finance,blockchain,4,4,5
+decentralized finance,digitization,4,4,5
+decentralized finance,sustainable development,4,4,3
+decision support systems,forecasting,4,2,2
+decision theory,commerce,4,2,3
+decision theory,ecosystems,4,2,3
+decision theory,generative artificial intelligence,4,2,2
+decision theory,health care,4,2,2
+difference-in-differences,green innovation,4,1,1
+digital finance,technological innovation,4,1,4
+digital government,china,4,1,1
+digital technologies,economic growth,4,5,3
+digital technologies,industrial technology,4,5,5
+digitalization,digital technologies,4,5,5
+digitalization,financing constraints,4,5,1
+digitalization,sustainable development,4,5,3
+digitization,corporate strategy,4,5,1
+dynamic capabilities,digitization,4,5,5
+dynamic capabilities,engineering research,4,5,4
+dynamic capabilities,firm performance,4,5,1
+dynamic capabilities,knowledge management,4,5,4
+dynamic capabilities,small and medium-sized enterprises,4,5,4
+e-commerce,china,4,5,1
+e-commerce,consumption behavior,4,5,5
+e-commerce,corporate strategy,4,5,1
+e-commerce,supply chain management,4,5,5
+economic analysis,commerce,4,3,3
+economic analysis,investments,4,3,3
+economic analysis,public policy,4,3,3
+economic and social effects,decision support systems,4,3,2
+economic and social effects,digitization,4,3,5
+economic and social effects,health care,4,3,2
+economics,china,4,3,1
+economics,panel data,4,3,1
+ecosystems,competition,4,3,4
+ecosystems,public policy,4,3,3
+ecosystems,technological development,4,3,4
+efficiency,competition,4,5,4
+efficiency,digital technologies,4,5,5
+efficiency,supply chain management,4,5,5
+efficiency,technological forecasting,4,5,4
+employment,automation,4,2,2
+energy efficiency,china,4,1,1
+engineering research,employment,4,4,2
+engineering research,fuzzy set qualitative comparative analysis,4,4,4
+engineering research,learning systems,4,4,2
+engineering research,technological development,4,4,4
+engineering research,technological innovation,4,4,4
+entrepreneur,investments,4,4,3
+entrepreneur,small and medium-sized enterprise,4,4,4
+environmental economics,manufacturing,4,1,5
+environmental performance,digital transformation,4,6,1
+environmental performance,innovation,4,6,4
+environmental regulation,digital economy,4,1,1
+environmental regulation,environmental information disclosure,4,1,1
+environmental regulation,green technological innovation,4,1,1
+environmental regulation,sustainable development,4,1,3
+esg,covid-19,4,1,3
+esg,fintech,4,1,1
+finance,competition,4,4,4
+financial development,carbon emissions,4,1,1
+financial development,china,4,1,1
+financial development,digital economy,4,1,1
+financial development,economic growth,4,1,3
+financial markets,china,4,3,1
+financing constraints,corporate risk-taking,4,1,1
+fintech,blockchain,4,1,5
+fintech,carbon emissions,4,1,1
+firm value,digital economy,4,1,1
+generative artificial intelligence,condition,4,2,2
+green finance,china,4,1,1
+green finance,climate risk,4,1,1
+green finance,energy efficiency,4,1,1
+green finance,environmental regulation,4,1,1
+green innovation,climate change,4,1,1
+green innovation,digital finance,4,1,1
+green innovation,digital inclusive finance,4,1,1
+green innovation,energy efficiency,4,1,1
+green total factor productivity,digital transformation,4,1,1
+health care,digital transformation,4,2,1
+heterogeneity,corporate strategy,4,1,1
+heterogeneity,digitization,4,1,5
+human capital,digital economy,4,1,1
+human resource management,digital transformation,4,3,1
+human resource management,employment,4,3,2
+industrial technology,digitization,4,5,5
+information and communication technology,corporate strategy,4,5,1
+information and communication technology,digital platforms,4,5,3
+information and communication technology,digital transformation,4,5,1
+information and communication technology,employment,4,5,2
+information and communication technology,engineering research,4,5,4
+information management,china,4,3,1
+information management,competition,4,3,4
+information management,digital platforms,4,3,3
+information management,digital technologies,4,3,5
+information management,economics,4,3,3
+information systems,business models,4,2,3
+information systems,data mining,4,2,2
+information transparency,esg performance,4,1,1
+innovation,condition,4,4,2
+innovation,digital platforms,4,4,3
+innovation,employment,4,4,2
+innovation,esg,4,4,1
+investment,competition,4,4,4
+investment,corporates,4,4,1
+investments,corporate strategy,4,3,1
+investments,crowdfunding,4,3,3
+knowledge management,condition,4,4,2
+knowledge management,digital transformation,4,4,1
+machine learning,automation,4,2,2
+machine learning,china,4,2,1
+machine learning,competition,4,2,4
+machine learning,esg,4,2,1
+market competition,digital transformation,4,1,1
+metaverse,blockchain,4,5,5
+organizational resilience,digital transformation,4,5,1
+patents and inventions,ecosystems,4,4,3
+performance,corporate social responsibility,4,3,1
+performance,digital transformation,4,3,1
+performance,dynamic capabilities,4,3,5
+performance,efficiency,4,3,5
+performance,employment,4,3,2
+performance,engineering research,4,3,4
+risk assessment,decision support systems,4,2,2
+sales,china,4,5,1
+small and medium-sized enterprises,china,4,4,1
+small and medium-sized enterprises,competition,4,4,4
+small and medium-sized enterprises,emerging markets,4,4,3
+social media,consumption behavior,4,2,5
+social networking online,data mining,4,2,2
+social networking online,deep learning,4,2,2
+spillover effect,economics,4,4,3
+supply chain management,competition,4,5,4
+supply chain resilience,digital transformation,4,5,1
+sustainability,business models,4,3,3
+sustainability,corporate governance,4,3,1
+sustainability,digital platforms,4,3,3
+sustainability,ecosystems,4,3,3
+sustainable development,emerging markets,4,3,3
+sustainable development goals,digital technologies,4,3,5
+sustainable development goals,digitization,4,3,5
+sustainable development goals,environmental economics,4,3,1
+technological forecasting,digital transformation,4,4,1
+technology adoption,'current,4,5,4
+technology adoption,automation,4,5,2
+technology adoption,consumer behavior,4,5,5
+technology adoption,dynamic capabilities,4,5,5
+technology adoption,environmental economics,4,5,1
+trade credit,digital transformation,4,1,1
+transparency,blockchain,4,2,5
+united states,china,4,4,1

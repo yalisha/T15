@@ -1,0 +1,15 @@
+.DS_Store
+*/.DS_Store
+
+__pycache__/
+*.py[cod]
+
+.claude/
+browser_data/
+
+*.crdownload
+*.tmp
+*.log
+
+# Large exported bibliography snapshot; keep curated literature folders instead.
+bib/export_*.csv

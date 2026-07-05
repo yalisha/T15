@@ -1,0 +1,895 @@
+{
+  "input_path": "/Users/mac/computerscience/23实证选题探索/T15/bib/export_e98d0c62-d3ba-4d58-8745-d9940c4e4dca_2026-06-21T225808.975439675.csv",
+  "output_dir": "/Users/mac/computerscience/23实证选题探索/T15/results/scopus_keyword_cooccurrence_20260622",
+  "source_filter": "all",
+  "raw_records": 12027,
+  "excluded_by_source": 0,
+  "total_records": 12027,
+  "records_with_author_keywords": 11730,
+  "records_with_index_keywords": 4058,
+  "unique_sources": 30,
+  "unique_document_types": 12,
+  "unique_author_keywords": 28810,
+  "unique_index_keywords": 18757,
+  "unique_combined_keywords": 39543,
+  "min_year": 2025,
+  "max_year": 2026,
+  "avg_author_keywords": 5.152656522823647,
+  "median_author_keywords": 5,
+  "avg_index_keywords": 6.79105346304149,
+  "median_index_keywords": 0,
+  "avg_combined_keywords": 9.705994844932237,
+  "median_combined_keywords": 5,
+  "combined_graph_nodes": 154,
+  "combined_graph_edges": 900,
+  "author_graph_nodes": 170,
+  "author_graph_edges": 900,
+  "top_sources": [
+    {
+      "source_title": "Finance Research Letters",
+      "count": 3196,
+      "share_of_records": 0.265735
+    },
+    {
+      "source_title": "Journal of Medical Internet Research",
+      "count": 2188,
+      "share_of_records": 0.181924
+    },
+    {
+      "source_title": "International Review of Economics and Finance",
+      "count": 1673,
+      "share_of_records": 0.139104
+    },
+    {
+      "source_title": "International Review of Financial Analysis",
+      "count": 1053,
+      "share_of_records": 0.087553
+    },
+    {
+      "source_title": "Technological Forecasting and Social Change",
+      "count": 768,
+      "share_of_records": 0.063856
+    },
+    {
+      "source_title": "Emerging Markets Finance and Trade",
+      "count": 699,
+      "share_of_records": 0.058119
+    },
+    {
+      "source_title": "Technovation",
+      "count": 352,
+      "share_of_records": 0.029267
+    },
+    {
+      "source_title": "Internet Research",
+      "count": 248,
+      "share_of_records": 0.02062
+    },
+    {
+      "source_title": "Asia Pacific Journal of Management",
+      "count": 221,
+      "share_of_records": 0.018375
+    },
+    {
+      "source_title": "Information and Management",
+      "count": 220,
+      "share_of_records": 0.018292
+    },
+    {
+      "source_title": "Decision Support Systems",
+      "count": 211,
+      "share_of_records": 0.017544
+    },
+    {
+      "source_title": "Thunderbird International Business Review",
+      "count": 177,
+      "share_of_records": 0.014717
+    },
+    {
+      "source_title": "International Research Journal of Multidisciplinary Technovation",
+      "count": 177,
+      "share_of_records": 0.014717
+    },
+    {
+      "source_title": "International Business Review",
+      "count": 170,
+      "share_of_records": 0.014135
+    },
+    {
+      "source_title": "Industry and Innovation",
+      "count": 120,
+      "share_of_records": 0.009978
+    },
+    {
+      "source_title": "Government Information Quarterly",
+      "count": 114,
+      "share_of_records": 0.009479
+    },
+    {
+      "source_title": "Journal of medical Internet research",
+      "count": 107,
+      "share_of_records": 0.008897
+    },
+    {
+      "source_title": "ICECI 2026 - 2nd International Conference on Emerging Computational Intelligence: Bridging Research, Industry and Innovation in Computational Intelligence",
+      "count": 69,
+      "share_of_records": 0.005737
+    },
+    {
+      "source_title": "Information and Organization",
+      "count": 43,
+      "share_of_records": 0.003575
+    },
+    {
+      "source_title": "International Journal of Decision Support System Technology",
+      "count": 40,
+      "share_of_records": 0.003326
+    }
+  ],
+  "top_author_keywords": [
+    {
+      "keyword": "artificial intelligence",
+      "count": 789,
+      "share_of_records": 0.065602
+    },
+    {
+      "keyword": "digital transformation",
+      "count": 360,
+      "share_of_records": 0.029933
+    },
+    {
+      "keyword": "machine learning",
+      "count": 344,
+      "share_of_records": 0.028602
+    },
+    {
+      "keyword": "digital health",
+      "count": 325,
+      "share_of_records": 0.027023
+    },
+    {
+      "keyword": "financing constraints",
+      "count": 310,
+      "share_of_records": 0.025775
+    },
+    {
+      "keyword": "green innovation",
+      "count": 248,
+      "share_of_records": 0.02062
+    },
+    {
+      "keyword": "large language models",
+      "count": 234,
+      "share_of_records": 0.019456
+    },
+    {
+      "keyword": "social media",
+      "count": 211,
+      "share_of_records": 0.017544
+    },
+    {
+      "keyword": "china",
+      "count": 205,
+      "share_of_records": 0.017045
+    },
+    {
+      "keyword": "corporate governance",
+      "count": 176,
+      "share_of_records": 0.014634
+    },
+    {
+      "keyword": "esg performance",
+      "count": 175,
+      "share_of_records": 0.014551
+    },
+    {
+      "keyword": "mhealth",
+      "count": 170,
+      "share_of_records": 0.014135
+    },
+    {
+      "keyword": "esg",
+      "count": 166,
+      "share_of_records": 0.013802
+    },
+    {
+      "keyword": "innovation",
+      "count": 156,
+      "share_of_records": 0.012971
+    },
+    {
+      "keyword": "digital finance",
+      "count": 142,
+      "share_of_records": 0.011807
+    },
+    {
+      "keyword": "mental health",
+      "count": 132,
+      "share_of_records": 0.010975
+    },
+    {
+      "keyword": "mobile health",
+      "count": 132,
+      "share_of_records": 0.010975
+    },
+    {
+      "keyword": "deep learning",
+      "count": 130,
+      "share_of_records": 0.010809
+    },
+    {
+      "keyword": "covid-19",
+      "count": 129,
+      "share_of_records": 0.010726
+    },
+    {
+      "keyword": "digital economy",
+      "count": 126,
+      "share_of_records": 0.010476
+    },
+    {
+      "keyword": "telemedicine",
+      "count": 122,
+      "share_of_records": 0.010144
+    },
+    {
+      "keyword": "mobile phone",
+      "count": 120,
+      "share_of_records": 0.009978
+    },
+    {
+      "keyword": "sustainability",
+      "count": 113,
+      "share_of_records": 0.009396
+    },
+    {
+      "keyword": "green finance",
+      "count": 113,
+      "share_of_records": 0.009396
+    },
+    {
+      "keyword": "information asymmetry",
+      "count": 110,
+      "share_of_records": 0.009146
+    },
+    {
+      "keyword": "generative artificial intelligence",
+      "count": 109,
+      "share_of_records": 0.009063
+    },
+    {
+      "keyword": "telehealth",
+      "count": 104,
+      "share_of_records": 0.008647
+    },
+    {
+      "keyword": "fintech",
+      "count": 102,
+      "share_of_records": 0.008481
+    },
+    {
+      "keyword": "ehealth",
+      "count": 102,
+      "share_of_records": 0.008481
+    },
+    {
+      "keyword": "climate change",
+      "count": 96,
+      "share_of_records": 0.007982
+    },
+    {
+      "keyword": "corporate social responsibility",
+      "count": 92,
+      "share_of_records": 0.007649
+    },
+    {
+      "keyword": "climate risk",
+      "count": 91,
+      "share_of_records": 0.007566
+    },
+    {
+      "keyword": "sustainable development",
+      "count": 91,
+      "share_of_records": 0.007566
+    },
+    {
+      "keyword": "randomized controlled trial",
+      "count": 89,
+      "share_of_records": 0.0074
+    },
+    {
+      "keyword": "total factor productivity",
+      "count": 87,
+      "share_of_records": 0.007234
+    },
+    {
+      "keyword": "natural language processing",
+      "count": 84,
+      "share_of_records": 0.006984
+    },
+    {
+      "keyword": "corporate innovation",
+      "count": 82,
+      "share_of_records": 0.006818
+    },
+    {
+      "keyword": "geopolitical risk",
+      "count": 78,
+      "share_of_records": 0.006485
+    },
+    {
+      "keyword": "scoping review",
+      "count": 76,
+      "share_of_records": 0.006319
+    },
+    {
+      "keyword": "environmental regulation",
+      "count": 75,
+      "share_of_records": 0.006236
+    }
+  ],
+  "top_combined_keywords": [
+    {
+      "keyword": "artificial intelligence",
+      "count": 1100,
+      "share_of_records": 0.091461
+    },
+    {
+      "keyword": "digital health",
+      "count": 540,
+      "share_of_records": 0.044899
+    },
+    {
+      "keyword": "china",
+      "count": 531,
+      "share_of_records": 0.044151
+    },
+    {
+      "keyword": "machine learning",
+      "count": 454,
+      "share_of_records": 0.037748
+    },
+    {
+      "keyword": "telemedicine",
+      "count": 449,
+      "share_of_records": 0.037333
+    },
+    {
+      "keyword": "digital transformation",
+      "count": 408,
+      "share_of_records": 0.033924
+    },
+    {
+      "keyword": "innovation",
+      "count": 377,
+      "share_of_records": 0.031346
+    },
+    {
+      "keyword": "social media",
+      "count": 370,
+      "share_of_records": 0.030764
+    },
+    {
+      "keyword": "internet",
+      "count": 338,
+      "share_of_records": 0.028103
+    },
+    {
+      "keyword": "financing constraints",
+      "count": 313,
+      "share_of_records": 0.026025
+    },
+    {
+      "keyword": "large language models",
+      "count": 278,
+      "share_of_records": 0.023115
+    },
+    {
+      "keyword": "covid-19",
+      "count": 277,
+      "share_of_records": 0.023032
+    },
+    {
+      "keyword": "green innovation",
+      "count": 264,
+      "share_of_records": 0.021951
+    },
+    {
+      "keyword": "sustainable development",
+      "count": 257,
+      "share_of_records": 0.021369
+    },
+    {
+      "keyword": "qualitative research",
+      "count": 239,
+      "share_of_records": 0.019872
+    },
+    {
+      "keyword": "mental health",
+      "count": 237,
+      "share_of_records": 0.019706
+    },
+    {
+      "keyword": "deep learning",
+      "count": 222,
+      "share_of_records": 0.018458
+    },
+    {
+      "keyword": "depression",
+      "count": 219,
+      "share_of_records": 0.018209
+    },
+    {
+      "keyword": "united states",
+      "count": 192,
+      "share_of_records": 0.015964
+    },
+    {
+      "keyword": "mobile applications",
+      "count": 192,
+      "share_of_records": 0.015964
+    },
+    {
+      "keyword": "randomized controlled trial",
+      "count": 186,
+      "share_of_records": 0.015465
+    },
+    {
+      "keyword": "health care",
+      "count": 184,
+      "share_of_records": 0.015299
+    },
+    {
+      "keyword": "mhealth",
+      "count": 179,
+      "share_of_records": 0.014883
+    },
+    {
+      "keyword": "generative artificial intelligence",
+      "count": 177,
+      "share_of_records": 0.014717
+    },
+    {
+      "keyword": "corporate governance",
+      "count": 177,
+      "share_of_records": 0.014717
+    },
+    {
+      "keyword": "digital technology",
+      "count": 177,
+      "share_of_records": 0.014717
+    },
+    {
+      "keyword": "esg performance",
+      "count": 175,
+      "share_of_records": 0.014551
+    },
+    {
+      "keyword": "telehealth",
+      "count": 174,
+      "share_of_records": 0.014467
+    },
+    {
+      "keyword": "sustainability",
+      "count": 171,
+      "share_of_records": 0.014218
+    },
+    {
+      "keyword": "esg",
+      "count": 166,
+      "share_of_records": 0.013802
+    },
+    {
+      "keyword": "technology adoption",
+      "count": 162,
+      "share_of_records": 0.01347
+    },
+    {
+      "keyword": "quality of life",
+      "count": 151,
+      "share_of_records": 0.012555
+    },
+    {
+      "keyword": "sars-cov-2",
+      "count": 150,
+      "share_of_records": 0.012472
+    },
+    {
+      "keyword": "electronic health record",
+      "count": 149,
+      "share_of_records": 0.012389
+    },
+    {
+      "keyword": "psychology",
+      "count": 149,
+      "share_of_records": 0.012389
+    },
+    {
+      "keyword": "digital finance",
+      "count": 142,
+      "share_of_records": 0.011807
+    },
+    {
+      "keyword": "anxiety",
+      "count": 141,
+      "share_of_records": 0.011724
+    },
+    {
+      "keyword": "scoping review",
+      "count": 136,
+      "share_of_records": 0.011308
+    },
+    {
+      "keyword": "language",
+      "count": 135,
+      "share_of_records": 0.011225
+    },
+    {
+      "keyword": "digital economy",
+      "count": 134,
+      "share_of_records": 0.011142
+    }
+  ],
+  "top_combined_edges": [
+    {
+      "keyword_1": "digital health",
+      "keyword_2": "telemedicine",
+      "cooccurrence_count": 190,
+      "freq_1": 540,
+      "freq_2": 449,
+      "jaccard": 0.237797,
+      "cosine_association": 0.385863
+    },
+    {
+      "keyword_1": "artificial intelligence",
+      "keyword_2": "large language models",
+      "cooccurrence_count": 165,
+      "freq_1": 1100,
+      "freq_2": 278,
+      "jaccard": 0.136026,
+      "cosine_association": 0.298377
+    },
+    {
+      "keyword_1": "covid-19",
+      "keyword_2": "sars-cov-2",
+      "cooccurrence_count": 150,
+      "freq_1": 277,
+      "freq_2": 150,
+      "jaccard": 0.541516,
+      "cosine_association": 0.735878
+    },
+    {
+      "keyword_1": "artificial intelligence",
+      "keyword_2": "machine learning",
+      "cooccurrence_count": 139,
+      "freq_1": 1100,
+      "freq_2": 454,
+      "jaccard": 0.098233,
+      "cosine_association": 0.196694
+    },
+    {
+      "keyword_1": "telehealth",
+      "keyword_2": "telemedicine",
+      "cooccurrence_count": 130,
+      "freq_1": 174,
+      "freq_2": 449,
+      "jaccard": 0.263692,
+      "cosine_association": 0.465099
+    },
+    {
+      "keyword_1": "artificial intelligence",
+      "keyword_2": "generative artificial intelligence",
+      "cooccurrence_count": 116,
+      "freq_1": 1100,
+      "freq_2": 177,
+      "jaccard": 0.099914,
+      "cosine_association": 0.262891
+    },
+    {
+      "keyword_1": "language",
+      "keyword_2": "large language models",
+      "cooccurrence_count": 104,
+      "freq_1": 135,
+      "freq_2": 278,
+      "jaccard": 0.33657,
+      "cosine_association": 0.536839
+    },
+    {
+      "keyword_1": "artificial intelligence",
+      "keyword_2": "digital health",
+      "cooccurrence_count": 99,
+      "freq_1": 1100,
+      "freq_2": 540,
+      "jaccard": 0.064244,
+      "cosine_association": 0.128452
+    },
+    {
+      "keyword_1": "depression",
+      "keyword_2": "mental health",
+      "cooccurrence_count": 98,
+      "freq_1": 219,
+      "freq_2": 237,
+      "jaccard": 0.273743,
+      "cosine_association": 0.43016
+    },
+    {
+      "keyword_1": "anxiety",
+      "keyword_2": "depression",
+      "cooccurrence_count": 94,
+      "freq_1": 141,
+      "freq_2": 219,
+      "jaccard": 0.353383,
+      "cosine_association": 0.534929
+    },
+    {
+      "keyword_1": "mhealth",
+      "keyword_2": "mobile health",
+      "cooccurrence_count": 92,
+      "freq_1": 179,
+      "freq_2": 132,
+      "jaccard": 0.420091,
+      "cosine_association": 0.598514
+    },
+    {
+      "keyword_1": "covid-19",
+      "keyword_2": "pandemics",
+      "cooccurrence_count": 90,
+      "freq_1": 277,
+      "freq_2": 93,
+      "jaccard": 0.321429,
+      "cosine_association": 0.56074
+    },
+    {
+      "keyword_1": "deep learning",
+      "keyword_2": "machine learning",
+      "cooccurrence_count": 89,
+      "freq_1": 222,
+      "freq_2": 454,
+      "jaccard": 0.151618,
+      "cosine_association": 0.28034
+    },
+    {
+      "keyword_1": "mhealth",
+      "keyword_2": "telemedicine",
+      "cooccurrence_count": 86,
+      "freq_1": 179,
+      "freq_2": 449,
+      "jaccard": 0.158672,
+      "cosine_association": 0.303353
+    },
+    {
+      "keyword_1": "pandemics",
+      "keyword_2": "sars-cov-2",
+      "cooccurrence_count": 85,
+      "freq_1": 93,
+      "freq_2": 150,
+      "jaccard": 0.537975,
+      "cosine_association": 0.719667
+    },
+    {
+      "keyword_1": "electronic health record",
+      "keyword_2": "electronic health records",
+      "cooccurrence_count": 85,
+      "freq_1": 149,
+      "freq_2": 123,
+      "jaccard": 0.454545,
+      "cosine_association": 0.627875
+    },
+    {
+      "keyword_1": "covid-19",
+      "keyword_2": "telemedicine",
+      "cooccurrence_count": 84,
+      "freq_1": 277,
+      "freq_2": 449,
+      "jaccard": 0.130841,
+      "cosine_association": 0.238186
+    },
+    {
+      "keyword_1": "mhealth",
+      "keyword_2": "mobile applications",
+      "cooccurrence_count": 84,
+      "freq_1": 179,
+      "freq_2": 192,
+      "jaccard": 0.292683,
+      "cosine_association": 0.453108
+    },
+    {
+      "keyword_1": "artificial intelligence",
+      "keyword_2": "health care",
+      "cooccurrence_count": 83,
+      "freq_1": 1100,
+      "freq_2": 184,
+      "jaccard": 0.069109,
+      "cosine_association": 0.18449
+    },
+    {
+      "keyword_1": "artificial intelligence",
+      "keyword_2": "chatgpt",
+      "cooccurrence_count": 83,
+      "freq_1": 1100,
+      "freq_2": 115,
+      "jaccard": 0.073322,
+      "cosine_association": 0.233363
+    },
+    {
+      "keyword_1": "artificial intelligence",
+      "keyword_2": "language",
+      "cooccurrence_count": 81,
+      "freq_1": 1100,
+      "freq_2": 135,
+      "jaccard": 0.070191,
+      "cosine_association": 0.210195
+    },
+    {
+      "keyword_1": "mobile applications",
+      "keyword_2": "telemedicine",
+      "cooccurrence_count": 79,
+      "freq_1": 192,
+      "freq_2": 449,
+      "jaccard": 0.140569,
+      "cosine_association": 0.269063
+    },
+    {
+      "keyword_1": "digital health",
+      "keyword_2": "mhealth",
+      "cooccurrence_count": 77,
+      "freq_1": 540,
+      "freq_2": 179,
+      "jaccard": 0.119938,
+      "cosine_association": 0.247667
+    },
+    {
+      "keyword_1": "digital health",
+      "keyword_2": "digital technology",
+      "cooccurrence_count": 76,
+      "freq_1": 540,
+      "freq_2": 177,
+      "jaccard": 0.118565,
+      "cosine_association": 0.245827
+    },
+    {
+      "keyword_1": "artificial intelligence",
+      "keyword_2": "china",
+      "cooccurrence_count": 75,
+      "freq_1": 1100,
+      "freq_2": 531,
+      "jaccard": 0.048201,
+      "cosine_association": 0.098134
+    },
+    {
+      "keyword_1": "digital health",
+      "keyword_2": "telehealth",
+      "cooccurrence_count": 74,
+      "freq_1": 540,
+      "freq_2": 174,
+      "jaccard": 0.115625,
+      "cosine_association": 0.241413
+    },
+    {
+      "keyword_1": "digital health",
+      "keyword_2": "mobile applications",
+      "cooccurrence_count": 74,
+      "freq_1": 540,
+      "freq_2": 192,
+      "jaccard": 0.112462,
+      "cosine_association": 0.229818
+    },
+    {
+      "keyword_1": "chatgpt",
+      "keyword_2": "large language models",
+      "cooccurrence_count": 74,
+      "freq_1": 115,
+      "freq_2": 278,
+      "jaccard": 0.231975,
+      "cosine_association": 0.413867
+    },
+    {
+      "keyword_1": "covid-19",
+      "keyword_2": "pandemic",
+      "cooccurrence_count": 73,
+      "freq_1": 277,
+      "freq_2": 77,
+      "jaccard": 0.259786,
+      "cosine_association": 0.499848
+    },
+    {
+      "keyword_1": "artificial intelligence",
+      "keyword_2": "deep learning",
+      "cooccurrence_count": 71,
+      "freq_1": 1100,
+      "freq_2": 222,
+      "jaccard": 0.056755,
+      "cosine_association": 0.143676
+    },
+    {
+      "keyword_1": "embase",
+      "keyword_2": "medline",
+      "cooccurrence_count": 70,
+      "freq_1": 102,
+      "freq_2": 102,
+      "jaccard": 0.522388,
+      "cosine_association": 0.686275
+    },
+    {
+      "keyword_1": "learning systems",
+      "keyword_2": "machine learning",
+      "cooccurrence_count": 68,
+      "freq_1": 122,
+      "freq_2": 454,
+      "jaccard": 0.133858,
+      "cosine_association": 0.288936
+    },
+    {
+      "keyword_1": "digital health",
+      "keyword_2": "internet",
+      "cooccurrence_count": 68,
+      "freq_1": 540,
+      "freq_2": 338,
+      "jaccard": 0.083951,
+      "cosine_association": 0.159167
+    },
+    {
+      "keyword_1": "sars-cov-2",
+      "keyword_2": "telemedicine",
+      "cooccurrence_count": 68,
+      "freq_1": 150,
+      "freq_2": 449,
+      "jaccard": 0.12806,
+      "cosine_association": 0.262023
+    },
+    {
+      "keyword_1": "digital health",
+      "keyword_2": "qualitative research",
+      "cooccurrence_count": 67,
+      "freq_1": 540,
+      "freq_2": 239,
+      "jaccard": 0.094101,
+      "cosine_association": 0.1865
+    },
+    {
+      "keyword_1": "delivery of health care",
+      "keyword_2": "health care delivery",
+      "cooccurrence_count": 65,
+      "freq_1": 92,
+      "freq_2": 119,
+      "jaccard": 0.445205,
+      "cosine_association": 0.621221
+    },
+    {
+      "keyword_1": "mobile health",
+      "keyword_2": "telemedicine",
+      "cooccurrence_count": 64,
+      "freq_1": 132,
+      "freq_2": 449,
+      "jaccard": 0.123791,
+      "cosine_association": 0.262887
+    },
+    {
+      "keyword_1": "mobile applications",
+      "keyword_2": "mobile health",
+      "cooccurrence_count": 64,
+      "freq_1": 192,
+      "freq_2": 132,
+      "jaccard": 0.246154,
+      "cosine_association": 0.402015
+    },
+    {
+      "keyword_1": "digital health",
+      "keyword_2": "mental health",
+      "cooccurrence_count": 63,
+      "freq_1": 540,
+      "freq_2": 237,
+      "jaccard": 0.088235,
+      "cosine_association": 0.176104
+    },
+    {
+      "keyword_1": "anxiety disorder",
+      "keyword_2": "depression",
+      "cooccurrence_count": 63,
+      "freq_1": 81,
+      "freq_2": 219,
+      "jaccard": 0.265823,
+      "cosine_association": 0.473016
+    }
+  ]
+}

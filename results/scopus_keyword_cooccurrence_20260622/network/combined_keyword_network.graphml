@@ -1,0 +1,3479 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d3" for="edge" attr.name="weight" attr.type="long" />
+  <key id="d2" for="node" attr.name="weighted_degree" attr.type="long" />
+  <key id="d1" for="node" attr.name="community" attr.type="long" />
+  <key id="d0" for="node" attr.name="frequency" attr.type="long" />
+  <graph edgedefault="undirected">
+    <node id="learning systems">
+      <data key="d0">122</data>
+      <data key="d1">1</data>
+      <data key="d2">158</data>
+    </node>
+    <node id="ehealth">
+      <data key="d0">106</data>
+      <data key="d1">2</data>
+      <data key="d2">263</data>
+    </node>
+    <node id="mobile phone">
+      <data key="d0">127</data>
+      <data key="d1">2</data>
+      <data key="d2">389</data>
+    </node>
+    <node id="data privacy">
+      <data key="d0">74</data>
+      <data key="d1">1</data>
+      <data key="d2">99</data>
+    </node>
+    <node id="medline">
+      <data key="d0">102</data>
+      <data key="d1">5</data>
+      <data key="d2">393</data>
+    </node>
+    <node id="united states">
+      <data key="d0">192</data>
+      <data key="d1">4</data>
+      <data key="d2">449</data>
+    </node>
+    <node id="mobile applications">
+      <data key="d0">192</data>
+      <data key="d1">2</data>
+      <data key="d2">788</data>
+    </node>
+    <node id="randomized controlled trial">
+      <data key="d0">186</data>
+      <data key="d1">2</data>
+      <data key="d2">556</data>
+    </node>
+    <node id="preferred reporting items for systematic reviews and meta-analyses">
+      <data key="d0">61</data>
+      <data key="d1">5</data>
+      <data key="d2">143</data>
+    </node>
+    <node id="clinical practice guideline">
+      <data key="d0">77</data>
+      <data key="d1">1</data>
+      <data key="d2">109</data>
+    </node>
+    <node id="automation">
+      <data key="d0">63</data>
+      <data key="d1">1</data>
+      <data key="d2">34</data>
+    </node>
+    <node id="digital technology">
+      <data key="d0">177</data>
+      <data key="d1">2</data>
+      <data key="d2">468</data>
+    </node>
+    <node id="benchmarking">
+      <data key="d0">60</data>
+      <data key="d1">1</data>
+      <data key="d2">55</data>
+    </node>
+    <node id="mobile health">
+      <data key="d0">132</data>
+      <data key="d1">2</data>
+      <data key="d2">506</data>
+    </node>
+    <node id="self-management">
+      <data key="d0">60</data>
+      <data key="d1">2</data>
+      <data key="d2">123</data>
+    </node>
+    <node id="scoping review">
+      <data key="d0">136</data>
+      <data key="d1">5</data>
+      <data key="d2">394</data>
+    </node>
+    <node id="aged 80 and over">
+      <data key="d0">102</data>
+      <data key="d1">3</data>
+      <data key="d2">264</data>
+    </node>
+    <node id="health education">
+      <data key="d0">60</data>
+      <data key="d1">3</data>
+      <data key="d2">66</data>
+    </node>
+    <node id="dynamic capabilities">
+      <data key="d0">84</data>
+      <data key="d1">3</data>
+      <data key="d2">14</data>
+    </node>
+    <node id="financing constraints">
+      <data key="d0">313</data>
+      <data key="d1">3</data>
+      <data key="d2">71</data>
+    </node>
+    <node id="digital technologies">
+      <data key="d0">79</data>
+      <data key="d1">3</data>
+      <data key="d2">51</data>
+    </node>
+    <node id="social media">
+      <data key="d0">370</data>
+      <data key="d1">4</data>
+      <data key="d2">1006</data>
+    </node>
+    <node id="electronic health records">
+      <data key="d0">123</data>
+      <data key="d1">1</data>
+      <data key="d2">254</data>
+    </node>
+    <node id="anxiety">
+      <data key="d0">141</data>
+      <data key="d1">2</data>
+      <data key="d2">523</data>
+    </node>
+    <node id="longitudinal study">
+      <data key="d0">74</data>
+      <data key="d1">3</data>
+      <data key="d2">114</data>
+    </node>
+    <node id="efficiency">
+      <data key="d0">61</data>
+      <data key="d1">1</data>
+      <data key="d2">19</data>
+    </node>
+    <node id="sustainable development">
+      <data key="d0">257</data>
+      <data key="d1">3</data>
+      <data key="d2">377</data>
+    </node>
+    <node id="data mining">
+      <data key="d0">86</data>
+      <data key="d1">1</data>
+      <data key="d2">98</data>
+    </node>
+    <node id="psychology">
+      <data key="d0">149</data>
+      <data key="d1">4</data>
+      <data key="d2">319</data>
+    </node>
+    <node id="chatgpt">
+      <data key="d0">115</data>
+      <data key="d1">1</data>
+      <data key="d2">323</data>
+    </node>
+    <node id="knowledge">
+      <data key="d0">94</data>
+      <data key="d1">3</data>
+      <data key="d2">50</data>
+    </node>
+    <node id="health survey">
+      <data key="d0">78</data>
+      <data key="d1">4</data>
+      <data key="d2">153</data>
+    </node>
+    <node id="diabetes mellitus">
+      <data key="d0">71</data>
+      <data key="d1">2</data>
+      <data key="d2">73</data>
+    </node>
+    <node id="digitization">
+      <data key="d0">63</data>
+      <data key="d1">3</data>
+      <data key="d2">67</data>
+    </node>
+    <node id="telehealth">
+      <data key="d0">174</data>
+      <data key="d1">2</data>
+      <data key="d2">714</data>
+    </node>
+    <node id="telemedicine">
+      <data key="d0">449</data>
+      <data key="d1">2</data>
+      <data key="d2">2695</data>
+    </node>
+    <node id="digital health technology">
+      <data key="d0">97</data>
+      <data key="d1">2</data>
+      <data key="d2">190</data>
+    </node>
+    <node id="qualitative analysis">
+      <data key="d0">83</data>
+      <data key="d1">4</data>
+      <data key="d2">106</data>
+    </node>
+    <node id="internet">
+      <data key="d0">338</data>
+      <data key="d1">4</data>
+      <data key="d2">1170</data>
+    </node>
+    <node id="behavior change">
+      <data key="d0">104</data>
+      <data key="d1">2</data>
+      <data key="d2">350</data>
+    </node>
+    <node id="clinical decision making">
+      <data key="d0">75</data>
+      <data key="d1">1</data>
+      <data key="d2">88</data>
+    </node>
+    <node id="health care">
+      <data key="d0">184</data>
+      <data key="d1">1</data>
+      <data key="d2">398</data>
+    </node>
+    <node id="longitudinal studies">
+      <data key="d0">78</data>
+      <data key="d1">3</data>
+      <data key="d2">151</data>
+    </node>
+    <node id="diagnostic accuracy">
+      <data key="d0">82</data>
+      <data key="d1">1</data>
+      <data key="d2">140</data>
+    </node>
+    <node id="technological development">
+      <data key="d0">98</data>
+      <data key="d1">3</data>
+      <data key="d2">99</data>
+    </node>
+    <node id="digital transformation">
+      <data key="d0">408</data>
+      <data key="d1">3</data>
+      <data key="d2">255</data>
+    </node>
+    <node id="quality of life">
+      <data key="d0">151</data>
+      <data key="d1">2</data>
+      <data key="d2">503</data>
+    </node>
+    <node id="clinical decision support system">
+      <data key="d0">69</data>
+      <data key="d1">1</data>
+      <data key="d2">71</data>
+    </node>
+    <node id="green innovation">
+      <data key="d0">264</data>
+      <data key="d1">3</data>
+      <data key="d2">143</data>
+    </node>
+    <node id="cognition">
+      <data key="d0">122</data>
+      <data key="d1">3</data>
+      <data key="d2">163</data>
+    </node>
+    <node id="information processing">
+      <data key="d0">94</data>
+      <data key="d1">4</data>
+      <data key="d2">81</data>
+    </node>
+    <node id="supply chain">
+      <data key="d0">101</data>
+      <data key="d1">3</data>
+      <data key="d2">114</data>
+    </node>
+    <node id="primary health care">
+      <data key="d0">64</data>
+      <data key="d1">2</data>
+      <data key="d2">94</data>
+    </node>
+    <node id="mhealth">
+      <data key="d0">179</data>
+      <data key="d1">2</data>
+      <data key="d2">795</data>
+    </node>
+    <node id="evidence based practice">
+      <data key="d0">86</data>
+      <data key="d1">1</data>
+      <data key="d2">98</data>
+    </node>
+    <node id="social support">
+      <data key="d0">74</data>
+      <data key="d1">4</data>
+      <data key="d2">75</data>
+    </node>
+    <node id="interpersonal communication">
+      <data key="d0">112</data>
+      <data key="d1">4</data>
+      <data key="d2">271</data>
+    </node>
+    <node id="conceptual framework">
+      <data key="d0">103</data>
+      <data key="d1">2</data>
+      <data key="d2">82</data>
+    </node>
+    <node id="esg performance">
+      <data key="d0">175</data>
+      <data key="d1">3</data>
+      <data key="d2">30</data>
+    </node>
+    <node id="manufacturing">
+      <data key="d0">69</data>
+      <data key="d1">3</data>
+      <data key="d2">55</data>
+    </node>
+    <node id="delivery of health care">
+      <data key="d0">92</data>
+      <data key="d1">1</data>
+      <data key="d2">253</data>
+    </node>
+    <node id="physical activity">
+      <data key="d0">87</data>
+      <data key="d1">2</data>
+      <data key="d2">200</data>
+    </node>
+    <node id="cochrane library">
+      <data key="d0">83</data>
+      <data key="d1">5</data>
+      <data key="d2">293</data>
+    </node>
+    <node id="sentiment analysis">
+      <data key="d0">61</data>
+      <data key="d1">4</data>
+      <data key="d2">68</data>
+    </node>
+    <node id="health behavior">
+      <data key="d0">74</data>
+      <data key="d1">2</data>
+      <data key="d2">151</data>
+    </node>
+    <node id="cognitive behavioral therapy">
+      <data key="d0">83</data>
+      <data key="d1">2</data>
+      <data key="d2">288</data>
+    </node>
+    <node id="chronic disease">
+      <data key="d0">89</data>
+      <data key="d1">4</data>
+      <data key="d2">176</data>
+    </node>
+    <node id="mental health">
+      <data key="d0">237</data>
+      <data key="d1">2</data>
+      <data key="d2">977</data>
+    </node>
+    <node id="older adults">
+      <data key="d0">76</data>
+      <data key="d1">3</data>
+      <data key="d2">90</data>
+    </node>
+    <node id="patient care">
+      <data key="d0">66</data>
+      <data key="d1">1</data>
+      <data key="d2">69</data>
+    </node>
+    <node id="pandemic">
+      <data key="d0">77</data>
+      <data key="d1">4</data>
+      <data key="d2">272</data>
+    </node>
+    <node id="age">
+      <data key="d0">72</data>
+      <data key="d1">2</data>
+      <data key="d2">65</data>
+    </node>
+    <node id="investments">
+      <data key="d0">119</data>
+      <data key="d1">3</data>
+      <data key="d2">144</data>
+    </node>
+    <node id="quality control">
+      <data key="d0">68</data>
+      <data key="d1">1</data>
+      <data key="d2">18</data>
+    </node>
+    <node id="supply chain management">
+      <data key="d0">64</data>
+      <data key="d1">3</data>
+      <data key="d2">112</data>
+    </node>
+    <node id="competition">
+      <data key="d0">86</data>
+      <data key="d1">3</data>
+      <data key="d2">51</data>
+    </node>
+    <node id="economic and social effects">
+      <data key="d0">84</data>
+      <data key="d1">3</data>
+      <data key="d2">58</data>
+    </node>
+    <node id="pandemics">
+      <data key="d0">93</data>
+      <data key="d1">4</data>
+      <data key="d2">389</data>
+    </node>
+    <node id="sars-cov-2">
+      <data key="d0">150</data>
+      <data key="d1">4</data>
+      <data key="d2">681</data>
+    </node>
+    <node id="trust">
+      <data key="d0">92</data>
+      <data key="d1">1</data>
+      <data key="d2">59</data>
+    </node>
+    <node id="perception">
+      <data key="d0">65</data>
+      <data key="d1">1</data>
+      <data key="d2">37</data>
+    </node>
+    <node id="data extraction">
+      <data key="d0">61</data>
+      <data key="d1">5</data>
+      <data key="d2">54</data>
+    </node>
+    <node id="patents and inventions">
+      <data key="d0">60</data>
+      <data key="d1">3</data>
+      <data key="d2">38</data>
+    </node>
+    <node id="depression">
+      <data key="d0">219</data>
+      <data key="d1">2</data>
+      <data key="d2">1030</data>
+    </node>
+    <node id="caregiver">
+      <data key="d0">88</data>
+      <data key="d1">2</data>
+      <data key="d2">111</data>
+    </node>
+    <node id="anxiety disorder">
+      <data key="d0">81</data>
+      <data key="d1">2</data>
+      <data key="d2">235</data>
+    </node>
+    <node id="sustainability">
+      <data key="d0">171</data>
+      <data key="d1">3</data>
+      <data key="d2">176</data>
+    </node>
+    <node id="health care access">
+      <data key="d0">82</data>
+      <data key="d1">2</data>
+      <data key="d2">192</data>
+    </node>
+    <node id="uncertainty">
+      <data key="d0">69</data>
+      <data key="d1">1</data>
+      <data key="d2">14</data>
+    </node>
+    <node id="forecasting">
+      <data key="d0">64</data>
+      <data key="d1">1</data>
+      <data key="d2">33</data>
+    </node>
+    <node id="prisma">
+      <data key="d0">64</data>
+      <data key="d1">5</data>
+      <data key="d2">85</data>
+    </node>
+    <node id="physician">
+      <data key="d0">80</data>
+      <data key="d1">1</data>
+      <data key="d2">80</data>
+    </node>
+    <node id="semi structured interview">
+      <data key="d0">59</data>
+      <data key="d1">4</data>
+      <data key="d2">96</data>
+    </node>
+    <node id="randomized controlled trials as topic">
+      <data key="d0">91</data>
+      <data key="d1">2</data>
+      <data key="d2">355</data>
+    </node>
+    <node id="innovation">
+      <data key="d0">377</data>
+      <data key="d1">3</data>
+      <data key="d2">521</data>
+    </node>
+    <node id="smartphone">
+      <data key="d0">87</data>
+      <data key="d1">2</data>
+      <data key="d2">279</data>
+    </node>
+    <node id="patient satisfaction">
+      <data key="d0">66</data>
+      <data key="d1">2</data>
+      <data key="d2">53</data>
+    </node>
+    <node id="health care delivery">
+      <data key="d0">119</data>
+      <data key="d1">1</data>
+      <data key="d2">394</data>
+    </node>
+    <node id="deep learning">
+      <data key="d0">222</data>
+      <data key="d1">1</data>
+      <data key="d2">367</data>
+    </node>
+    <node id="health literacy">
+      <data key="d0">121</data>
+      <data key="d1">4</data>
+      <data key="d2">273</data>
+    </node>
+    <node id="clinical practice">
+      <data key="d0">113</data>
+      <data key="d1">1</data>
+      <data key="d2">257</data>
+    </node>
+    <node id="machine learning">
+      <data key="d0">454</data>
+      <data key="d1">1</data>
+      <data key="d2">941</data>
+    </node>
+    <node id="self care">
+      <data key="d0">67</data>
+      <data key="d1">2</data>
+      <data key="d2">125</data>
+    </node>
+    <node id="outcome assessment">
+      <data key="d0">61</data>
+      <data key="d1">2</data>
+      <data key="d2">71</data>
+    </node>
+    <node id="europe">
+      <data key="d0">60</data>
+      <data key="d1">2</data>
+      <data key="d2">14</data>
+    </node>
+    <node id="performance">
+      <data key="d0">119</data>
+      <data key="d1">1</data>
+      <data key="d2">38</data>
+    </node>
+    <node id="sales">
+      <data key="d0">83</data>
+      <data key="d1">6</data>
+      <data key="d2">35</data>
+    </node>
+    <node id="risk assessment">
+      <data key="d0">102</data>
+      <data key="d1">1</data>
+      <data key="d2">114</data>
+    </node>
+    <node id="decision support systems">
+      <data key="d0">79</data>
+      <data key="d1">1</data>
+      <data key="d2">104</data>
+    </node>
+    <node id="generative artificial intelligence">
+      <data key="d0">177</data>
+      <data key="d1">1</data>
+      <data key="d2">317</data>
+    </node>
+    <node id="digital health">
+      <data key="d0">540</data>
+      <data key="d1">2</data>
+      <data key="d2">3184</data>
+    </node>
+    <node id="mobile application">
+      <data key="d0">68</data>
+      <data key="d1">2</data>
+      <data key="d2">235</data>
+    </node>
+    <node id="economics">
+      <data key="d0">91</data>
+      <data key="d1">3</data>
+      <data key="d2">63</data>
+    </node>
+    <node id="motivation">
+      <data key="d0">79</data>
+      <data key="d1">2</data>
+      <data key="d2">59</data>
+    </node>
+    <node id="technology adoption">
+      <data key="d0">162</data>
+      <data key="d1">3</data>
+      <data key="d2">187</data>
+    </node>
+    <node id="supply chain resilience">
+      <data key="d0">60</data>
+      <data key="d1">3</data>
+      <data key="d2">34</data>
+    </node>
+    <node id="germany">
+      <data key="d0">72</data>
+      <data key="d1">2</data>
+      <data key="d2">38</data>
+    </node>
+    <node id="consultation">
+      <data key="d0">66</data>
+      <data key="d1">2</data>
+      <data key="d2">91</data>
+    </node>
+    <node id="commerce">
+      <data key="d0">90</data>
+      <data key="d1">3</data>
+      <data key="d2">60</data>
+    </node>
+    <node id="observational study">
+      <data key="d0">96</data>
+      <data key="d1">3</data>
+      <data key="d2">150</data>
+    </node>
+    <node id="privacy">
+      <data key="d0">76</data>
+      <data key="d1">1</data>
+      <data key="d2">68</data>
+    </node>
+    <node id="prospective studies">
+      <data key="d0">66</data>
+      <data key="d1">1</data>
+      <data key="d2">29</data>
+    </node>
+    <node id="medical information">
+      <data key="d0">131</data>
+      <data key="d1">4</data>
+      <data key="d2">370</data>
+    </node>
+    <node id="artificial intelligence">
+      <data key="d0">1100</data>
+      <data key="d1">1</data>
+      <data key="d2">3653</data>
+    </node>
+    <node id="exercise">
+      <data key="d0">122</data>
+      <data key="d1">2</data>
+      <data key="d2">384</data>
+    </node>
+    <node id="carbon emissions">
+      <data key="d0">93</data>
+      <data key="d1">3</data>
+      <data key="d2">21</data>
+    </node>
+    <node id="sustainable development goals">
+      <data key="d0">65</data>
+      <data key="d1">3</data>
+      <data key="d2">70</data>
+    </node>
+    <node id="health care system">
+      <data key="d0">99</data>
+      <data key="d1">1</data>
+      <data key="d2">232</data>
+    </node>
+    <node id="health promotion">
+      <data key="d0">83</data>
+      <data key="d1">2</data>
+      <data key="d2">203</data>
+    </node>
+    <node id="large language models">
+      <data key="d0">278</data>
+      <data key="d1">1</data>
+      <data key="d2">863</data>
+    </node>
+    <node id="natural language processing">
+      <data key="d0">126</data>
+      <data key="d1">1</data>
+      <data key="d2">296</data>
+    </node>
+    <node id="covid-19">
+      <data key="d0">277</data>
+      <data key="d1">4</data>
+      <data key="d2">1073</data>
+    </node>
+    <node id="emotion">
+      <data key="d0">78</data>
+      <data key="d1">4</data>
+      <data key="d2">134</data>
+    </node>
+    <node id="content analysis">
+      <data key="d0">123</data>
+      <data key="d1">4</data>
+      <data key="d2">264</data>
+    </node>
+    <node id="electronic health record">
+      <data key="d0">149</data>
+      <data key="d1">1</data>
+      <data key="d2">303</data>
+    </node>
+    <node id="algorithm">
+      <data key="d0">99</data>
+      <data key="d1">1</data>
+      <data key="d2">114</data>
+    </node>
+    <node id="risk management">
+      <data key="d0">73</data>
+      <data key="d1">1</data>
+      <data key="d2">26</data>
+    </node>
+    <node id="e-commerce">
+      <data key="d0">73</data>
+      <data key="d1">6</data>
+      <data key="d2">22</data>
+    </node>
+    <node id="cinahl">
+      <data key="d0">67</data>
+      <data key="d1">5</data>
+      <data key="d2">199</data>
+    </node>
+    <node id="embase">
+      <data key="d0">102</data>
+      <data key="d1">5</data>
+      <data key="d2">451</data>
+    </node>
+    <node id="virtual reality">
+      <data key="d0">102</data>
+      <data key="d1">2</data>
+      <data key="d2">53</data>
+    </node>
+    <node id="prediction">
+      <data key="d0">62</data>
+      <data key="d1">1</data>
+      <data key="d2">54</data>
+    </node>
+    <node id="engineering research">
+      <data key="d0">64</data>
+      <data key="d1">3</data>
+      <data key="d2">23</data>
+    </node>
+    <node id="randomized controlled trial topic">
+      <data key="d0">80</data>
+      <data key="d1">2</data>
+      <data key="d2">282</data>
+    </node>
+    <node id="public health">
+      <data key="d0">84</data>
+      <data key="d1">4</data>
+      <data key="d2">121</data>
+    </node>
+    <node id="epidemiology">
+      <data key="d0">71</data>
+      <data key="d1">4</data>
+      <data key="d2">163</data>
+    </node>
+    <node id="thematic analysis">
+      <data key="d0">84</data>
+      <data key="d1">4</data>
+      <data key="d2">149</data>
+    </node>
+    <node id="china">
+      <data key="d0">531</data>
+      <data key="d1">3</data>
+      <data key="d2">1039</data>
+    </node>
+    <node id="qualitative research">
+      <data key="d0">239</data>
+      <data key="d1">4</data>
+      <data key="d2">963</data>
+    </node>
+    <node id="retrospective study">
+      <data key="d0">85</data>
+      <data key="d1">1</data>
+      <data key="d2">126</data>
+    </node>
+    <node id="communication">
+      <data key="d0">79</data>
+      <data key="d1">4</data>
+      <data key="d2">179</data>
+    </node>
+    <node id="united kingdom">
+      <data key="d0">65</data>
+      <data key="d1">1</data>
+      <data key="d2">30</data>
+    </node>
+    <node id="technological innovation">
+      <data key="d0">93</data>
+      <data key="d1">3</data>
+      <data key="d2">16</data>
+    </node>
+    <node id="language">
+      <data key="d0">135</data>
+      <data key="d1">1</data>
+      <data key="d2">353</data>
+    </node>
+    <edge source="learning systems" target="machine learning">
+      <data key="d3">68</data>
+    </edge>
+    <edge source="learning systems" target="deep learning">
+      <data key="d3">38</data>
+    </edge>
+    <edge source="learning systems" target="artificial intelligence">
+      <data key="d3">27</data>
+    </edge>
+    <edge source="learning systems" target="decision support systems">
+      <data key="d3">25</data>
+    </edge>
+    <edge source="ehealth" target="telemedicine">
+      <data key="d3">61</data>
+    </edge>
+    <edge source="ehealth" target="digital health">
+      <data key="d3">50</data>
+    </edge>
+    <edge source="ehealth" target="telehealth">
+      <data key="d3">43</data>
+    </edge>
+    <edge source="ehealth" target="internet">
+      <data key="d3">20</data>
+    </edge>
+    <edge source="ehealth" target="mhealth">
+      <data key="d3">20</data>
+    </edge>
+    <edge source="ehealth" target="mental health">
+      <data key="d3">15</data>
+    </edge>
+    <edge source="ehealth" target="scoping review">
+      <data key="d3">15</data>
+    </edge>
+    <edge source="ehealth" target="quality of life">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="ehealth" target="medline">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="ehealth" target="depression">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="mobile phone" target="telemedicine">
+      <data key="d3">42</data>
+    </edge>
+    <edge source="mobile phone" target="mobile applications">
+      <data key="d3">40</data>
+    </edge>
+    <edge source="mobile phone" target="digital health">
+      <data key="d3">39</data>
+    </edge>
+    <edge source="mobile phone" target="mhealth">
+      <data key="d3">36</data>
+    </edge>
+    <edge source="mobile phone" target="mobile health">
+      <data key="d3">30</data>
+    </edge>
+    <edge source="mobile phone" target="smartphone">
+      <data key="d3">29</data>
+    </edge>
+    <edge source="mobile phone" target="mental health">
+      <data key="d3">19</data>
+    </edge>
+    <edge source="mobile phone" target="randomized controlled trial">
+      <data key="d3">19</data>
+    </edge>
+    <edge source="mobile phone" target="depression">
+      <data key="d3">17</data>
+    </edge>
+    <edge source="mobile phone" target="quality of life">
+      <data key="d3">17</data>
+    </edge>
+    <edge source="mobile phone" target="exercise">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="mobile phone" target="telehealth">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="mobile phone" target="behavior change">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="mobile phone" target="internet">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="mobile phone" target="qualitative research">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="mobile phone" target="united states">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="mobile phone" target="mobile application">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="data privacy" target="artificial intelligence">
+      <data key="d3">34</data>
+    </edge>
+    <edge source="data privacy" target="qualitative research">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="data privacy" target="digital health">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="data privacy" target="health care">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="data privacy" target="privacy">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="data privacy" target="telemedicine">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="medline" target="embase">
+      <data key="d3">70</data>
+    </edge>
+    <edge source="medline" target="cochrane library">
+      <data key="d3">44</data>
+    </edge>
+    <edge source="medline" target="digital health">
+      <data key="d3">33</data>
+    </edge>
+    <edge source="medline" target="artificial intelligence">
+      <data key="d3">31</data>
+    </edge>
+    <edge source="medline" target="telemedicine">
+      <data key="d3">30</data>
+    </edge>
+    <edge source="medline" target="cinahl">
+      <data key="d3">25</data>
+    </edge>
+    <edge source="medline" target="randomized controlled trials as topic">
+      <data key="d3">25</data>
+    </edge>
+    <edge source="medline" target="preferred reporting items for systematic reviews and meta-analyses">
+      <data key="d3">24</data>
+    </edge>
+    <edge source="medline" target="scoping review">
+      <data key="d3">22</data>
+    </edge>
+    <edge source="medline" target="deep learning">
+      <data key="d3">17</data>
+    </edge>
+    <edge source="medline" target="machine learning">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="medline" target="randomized controlled trial topic">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="medline" target="mhealth">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="medline" target="digital technology">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="united states" target="digital health">
+      <data key="d3">37</data>
+    </edge>
+    <edge source="united states" target="telemedicine">
+      <data key="d3">37</data>
+    </edge>
+    <edge source="united states" target="artificial intelligence">
+      <data key="d3">33</data>
+    </edge>
+    <edge source="united states" target="covid-19">
+      <data key="d3">30</data>
+    </edge>
+    <edge source="united states" target="social media">
+      <data key="d3">27</data>
+    </edge>
+    <edge source="united states" target="sars-cov-2">
+      <data key="d3">25</data>
+    </edge>
+    <edge source="united states" target="telehealth">
+      <data key="d3">23</data>
+    </edge>
+    <edge source="united states" target="electronic health record">
+      <data key="d3">20</data>
+    </edge>
+    <edge source="united states" target="internet">
+      <data key="d3">20</data>
+    </edge>
+    <edge source="united states" target="machine learning">
+      <data key="d3">20</data>
+    </edge>
+    <edge source="united states" target="health survey">
+      <data key="d3">17</data>
+    </edge>
+    <edge source="united states" target="mhealth">
+      <data key="d3">17</data>
+    </edge>
+    <edge source="united states" target="public health">
+      <data key="d3">17</data>
+    </edge>
+    <edge source="united states" target="mental health">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="united states" target="pandemics">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="united states" target="electronic health records">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="united states" target="health care system">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="united states" target="health care access">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="united states" target="large language models">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="united states" target="mobile applications">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="united states" target="observational study">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="mobile applications" target="mhealth">
+      <data key="d3">84</data>
+    </edge>
+    <edge source="mobile applications" target="telemedicine">
+      <data key="d3">79</data>
+    </edge>
+    <edge source="mobile applications" target="digital health">
+      <data key="d3">74</data>
+    </edge>
+    <edge source="mobile applications" target="mobile health">
+      <data key="d3">64</data>
+    </edge>
+    <edge source="mobile applications" target="mobile application">
+      <data key="d3">61</data>
+    </edge>
+    <edge source="mobile applications" target="smartphone">
+      <data key="d3">45</data>
+    </edge>
+    <edge source="mobile applications" target="randomized controlled trial">
+      <data key="d3">38</data>
+    </edge>
+    <edge source="mobile applications" target="mental health">
+      <data key="d3">33</data>
+    </edge>
+    <edge source="mobile applications" target="depression">
+      <data key="d3">29</data>
+    </edge>
+    <edge source="mobile applications" target="quality of life">
+      <data key="d3">28</data>
+    </edge>
+    <edge source="mobile applications" target="exercise">
+      <data key="d3">20</data>
+    </edge>
+    <edge source="mobile applications" target="behavior change">
+      <data key="d3">18</data>
+    </edge>
+    <edge source="mobile applications" target="telehealth">
+      <data key="d3">18</data>
+    </edge>
+    <edge source="mobile applications" target="self care">
+      <data key="d3">17</data>
+    </edge>
+    <edge source="mobile applications" target="self-management">
+      <data key="d3">17</data>
+    </edge>
+    <edge source="mobile applications" target="anxiety">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="mobile applications" target="artificial intelligence">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="mobile applications" target="qualitative research">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="mobile applications" target="digital technology">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="mobile applications" target="internet">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="mobile applications" target="china">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="mobile applications" target="cognitive behavioral therapy">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="mobile applications" target="content analysis">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="randomized controlled trial" target="internet">
+      <data key="d3">41</data>
+    </edge>
+    <edge source="randomized controlled trial" target="depression">
+      <data key="d3">38</data>
+    </edge>
+    <edge source="randomized controlled trial" target="digital health">
+      <data key="d3">34</data>
+    </edge>
+    <edge source="randomized controlled trial" target="telemedicine">
+      <data key="d3">34</data>
+    </edge>
+    <edge source="randomized controlled trial" target="mhealth">
+      <data key="d3">31</data>
+    </edge>
+    <edge source="randomized controlled trial" target="anxiety">
+      <data key="d3">30</data>
+    </edge>
+    <edge source="randomized controlled trial" target="china">
+      <data key="d3">25</data>
+    </edge>
+    <edge source="randomized controlled trial" target="quality of life">
+      <data key="d3">24</data>
+    </edge>
+    <edge source="randomized controlled trial" target="mental health">
+      <data key="d3">23</data>
+    </edge>
+    <edge source="randomized controlled trial" target="exercise">
+      <data key="d3">22</data>
+    </edge>
+    <edge source="randomized controlled trial" target="mobile health">
+      <data key="d3">22</data>
+    </edge>
+    <edge source="randomized controlled trial" target="artificial intelligence">
+      <data key="d3">21</data>
+    </edge>
+    <edge source="randomized controlled trial" target="cognitive behavioral therapy">
+      <data key="d3">20</data>
+    </edge>
+    <edge source="randomized controlled trial" target="psychology">
+      <data key="d3">20</data>
+    </edge>
+    <edge source="randomized controlled trial" target="mobile application">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="randomized controlled trial" target="smartphone">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="randomized controlled trial" target="virtual reality">
+      <data key="d3">15</data>
+    </edge>
+    <edge source="randomized controlled trial" target="behavior change">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="randomized controlled trial" target="randomized controlled trial topic">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="randomized controlled trial" target="outcome assessment">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="randomized controlled trial" target="self care">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="randomized controlled trial" target="telehealth">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="preferred reporting items for systematic reviews and meta-analyses" target="scoping review">
+      <data key="d3">28</data>
+    </edge>
+    <edge source="preferred reporting items for systematic reviews and meta-analyses" target="digital health">
+      <data key="d3">22</data>
+    </edge>
+    <edge source="preferred reporting items for systematic reviews and meta-analyses" target="embase">
+      <data key="d3">20</data>
+    </edge>
+    <edge source="preferred reporting items for systematic reviews and meta-analyses" target="artificial intelligence">
+      <data key="d3">19</data>
+    </edge>
+    <edge source="preferred reporting items for systematic reviews and meta-analyses" target="telemedicine">
+      <data key="d3">18</data>
+    </edge>
+    <edge source="preferred reporting items for systematic reviews and meta-analyses" target="clinical practice guideline">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="clinical practice guideline" target="artificial intelligence">
+      <data key="d3">33</data>
+    </edge>
+    <edge source="clinical practice guideline" target="digital health">
+      <data key="d3">19</data>
+    </edge>
+    <edge source="clinical practice guideline" target="large language models">
+      <data key="d3">18</data>
+    </edge>
+    <edge source="clinical practice guideline" target="scoping review">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="clinical practice guideline" target="telemedicine">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="automation" target="artificial intelligence">
+      <data key="d3">34</data>
+    </edge>
+    <edge source="digital technology" target="digital health">
+      <data key="d3">76</data>
+    </edge>
+    <edge source="digital technology" target="telemedicine">
+      <data key="d3">49</data>
+    </edge>
+    <edge source="digital technology" target="digital health technology">
+      <data key="d3">32</data>
+    </edge>
+    <edge source="digital technology" target="artificial intelligence">
+      <data key="d3">27</data>
+    </edge>
+    <edge source="digital technology" target="depression">
+      <data key="d3">20</data>
+    </edge>
+    <edge source="digital technology" target="qualitative research">
+      <data key="d3">19</data>
+    </edge>
+    <edge source="digital technology" target="digital technologies">
+      <data key="d3">18</data>
+    </edge>
+    <edge source="digital technology" target="mental health">
+      <data key="d3">17</data>
+    </edge>
+    <edge source="digital technology" target="scoping review">
+      <data key="d3">17</data>
+    </edge>
+    <edge source="digital technology" target="telehealth">
+      <data key="d3">17</data>
+    </edge>
+    <edge source="digital technology" target="quality of life">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="digital technology" target="china">
+      <data key="d3">15</data>
+    </edge>
+    <edge source="digital technology" target="health care delivery">
+      <data key="d3">15</data>
+    </edge>
+    <edge source="digital technology" target="internet">
+      <data key="d3">15</data>
+    </edge>
+    <edge source="digital technology" target="aged 80 and over">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="digital technology" target="clinical practice">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="digital technology" target="cognition">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="digital technology" target="covid-19">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="digital technology" target="smartphone">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="digital technology" target="chronic disease">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="digital technology" target="delivery of health care">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="benchmarking" target="artificial intelligence">
+      <data key="d3">25</data>
+    </edge>
+    <edge source="benchmarking" target="large language models">
+      <data key="d3">18</data>
+    </edge>
+    <edge source="benchmarking" target="machine learning">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="mobile health" target="mhealth">
+      <data key="d3">92</data>
+    </edge>
+    <edge source="mobile health" target="telemedicine">
+      <data key="d3">64</data>
+    </edge>
+    <edge source="mobile health" target="digital health">
+      <data key="d3">53</data>
+    </edge>
+    <edge source="mobile health" target="smartphone">
+      <data key="d3">25</data>
+    </edge>
+    <edge source="mobile health" target="mobile application">
+      <data key="d3">24</data>
+    </edge>
+    <edge source="mobile health" target="telehealth">
+      <data key="d3">24</data>
+    </edge>
+    <edge source="mobile health" target="depression">
+      <data key="d3">19</data>
+    </edge>
+    <edge source="mobile health" target="artificial intelligence">
+      <data key="d3">17</data>
+    </edge>
+    <edge source="mobile health" target="exercise">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="mobile health" target="mental health">
+      <data key="d3">15</data>
+    </edge>
+    <edge source="mobile health" target="behavior change">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="mobile health" target="randomized controlled trial topic">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="mobile health" target="qualitative research">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="self-management" target="self care">
+      <data key="d3">27</data>
+    </edge>
+    <edge source="self-management" target="telemedicine">
+      <data key="d3">26</data>
+    </edge>
+    <edge source="self-management" target="digital health">
+      <data key="d3">23</data>
+    </edge>
+    <edge source="self-management" target="mhealth">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="self-management" target="quality of life">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="scoping review" target="digital health">
+      <data key="d3">45</data>
+    </edge>
+    <edge source="scoping review" target="telemedicine">
+      <data key="d3">39</data>
+    </edge>
+    <edge source="scoping review" target="artificial intelligence">
+      <data key="d3">30</data>
+    </edge>
+    <edge source="scoping review" target="cinahl">
+      <data key="d3">22</data>
+    </edge>
+    <edge source="scoping review" target="embase">
+      <data key="d3">20</data>
+    </edge>
+    <edge source="scoping review" target="telehealth">
+      <data key="d3">20</data>
+    </edge>
+    <edge source="scoping review" target="health care delivery">
+      <data key="d3">19</data>
+    </edge>
+    <edge source="scoping review" target="electronic health record">
+      <data key="d3">17</data>
+    </edge>
+    <edge source="scoping review" target="prisma">
+      <data key="d3">17</data>
+    </edge>
+    <edge source="scoping review" target="mental health">
+      <data key="d3">15</data>
+    </edge>
+    <edge source="scoping review" target="data extraction">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="scoping review" target="health care">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="scoping review" target="cochrane library">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="scoping review" target="internet">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="aged 80 and over" target="older adults">
+      <data key="d3">37</data>
+    </edge>
+    <edge source="aged 80 and over" target="telemedicine">
+      <data key="d3">27</data>
+    </edge>
+    <edge source="aged 80 and over" target="china">
+      <data key="d3">21</data>
+    </edge>
+    <edge source="aged 80 and over" target="digital health">
+      <data key="d3">19</data>
+    </edge>
+    <edge source="aged 80 and over" target="cognition">
+      <data key="d3">18</data>
+    </edge>
+    <edge source="aged 80 and over" target="internet">
+      <data key="d3">18</data>
+    </edge>
+    <edge source="aged 80 and over" target="qualitative research">
+      <data key="d3">18</data>
+    </edge>
+    <edge source="aged 80 and over" target="artificial intelligence">
+      <data key="d3">15</data>
+    </edge>
+    <edge source="aged 80 and over" target="depression">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="aged 80 and over" target="health literacy">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="aged 80 and over" target="machine learning">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="aged 80 and over" target="mental health">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="aged 80 and over" target="longitudinal studies">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="aged 80 and over" target="quality of life">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="health education" target="artificial intelligence">
+      <data key="d3">19</data>
+    </edge>
+    <edge source="health education" target="medical information">
+      <data key="d3">17</data>
+    </edge>
+    <edge source="health education" target="digital health">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="health education" target="china">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="dynamic capabilities" target="digital transformation">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="financing constraints" target="green innovation">
+      <data key="d3">28</data>
+    </edge>
+    <edge source="financing constraints" target="digital transformation">
+      <data key="d3">27</data>
+    </edge>
+    <edge source="financing constraints" target="esg performance">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="digital technologies" target="innovation">
+      <data key="d3">18</data>
+    </edge>
+    <edge source="digital technologies" target="digitization">
+      <data key="d3">15</data>
+    </edge>
+    <edge source="social media" target="covid-19">
+      <data key="d3">59</data>
+    </edge>
+    <edge source="social media" target="internet">
+      <data key="d3">57</data>
+    </edge>
+    <edge source="social media" target="artificial intelligence">
+      <data key="d3">41</data>
+    </edge>
+    <edge source="social media" target="medical information">
+      <data key="d3">40</data>
+    </edge>
+    <edge source="social media" target="mental health">
+      <data key="d3">40</data>
+    </edge>
+    <edge source="social media" target="sars-cov-2">
+      <data key="d3">37</data>
+    </edge>
+    <edge source="social media" target="psychology">
+      <data key="d3">36</data>
+    </edge>
+    <edge source="social media" target="content analysis">
+      <data key="d3">35</data>
+    </edge>
+    <edge source="social media" target="digital health">
+      <data key="d3">34</data>
+    </edge>
+    <edge source="social media" target="china">
+      <data key="d3">33</data>
+    </edge>
+    <edge source="social media" target="natural language processing">
+      <data key="d3">32</data>
+    </edge>
+    <edge source="social media" target="large language models">
+      <data key="d3">31</data>
+    </edge>
+    <edge source="social media" target="machine learning">
+      <data key="d3">31</data>
+    </edge>
+    <edge source="social media" target="sentiment analysis">
+      <data key="d3">31</data>
+    </edge>
+    <edge source="social media" target="qualitative research">
+      <data key="d3">30</data>
+    </edge>
+    <edge source="social media" target="pandemics">
+      <data key="d3">28</data>
+    </edge>
+    <edge source="social media" target="emotion">
+      <data key="d3">26</data>
+    </edge>
+    <edge source="social media" target="public health">
+      <data key="d3">26</data>
+    </edge>
+    <edge source="social media" target="depression">
+      <data key="d3">25</data>
+    </edge>
+    <edge source="social media" target="interpersonal communication">
+      <data key="d3">24</data>
+    </edge>
+    <edge source="social media" target="pandemic">
+      <data key="d3">24</data>
+    </edge>
+    <edge source="social media" target="communication">
+      <data key="d3">23</data>
+    </edge>
+    <edge source="social media" target="language">
+      <data key="d3">21</data>
+    </edge>
+    <edge source="social media" target="thematic analysis">
+      <data key="d3">21</data>
+    </edge>
+    <edge source="social media" target="anxiety">
+      <data key="d3">19</data>
+    </edge>
+    <edge source="social media" target="observational study">
+      <data key="d3">19</data>
+    </edge>
+    <edge source="social media" target="health promotion">
+      <data key="d3">18</data>
+    </edge>
+    <edge source="social media" target="data mining">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="social media" target="health literacy">
+      <data key="d3">15</data>
+    </edge>
+    <edge source="social media" target="behavior change">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="social media" target="deep learning">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="social media" target="epidemiology">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="social media" target="social support">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="social media" target="health behavior">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="social media" target="qualitative analysis">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="social media" target="telemedicine">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="social media" target="chatgpt">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="electronic health records" target="electronic health record">
+      <data key="d3">85</data>
+    </edge>
+    <edge source="electronic health records" target="artificial intelligence">
+      <data key="d3">28</data>
+    </edge>
+    <edge source="electronic health records" target="machine learning">
+      <data key="d3">24</data>
+    </edge>
+    <edge source="electronic health records" target="digital health">
+      <data key="d3">23</data>
+    </edge>
+    <edge source="electronic health records" target="large language models">
+      <data key="d3">21</data>
+    </edge>
+    <edge source="electronic health records" target="natural language processing">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="electronic health records" target="retrospective study">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="electronic health records" target="health care delivery">
+      <data key="d3">15</data>
+    </edge>
+    <edge source="electronic health records" target="clinical practice">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="anxiety" target="depression">
+      <data key="d3">94</data>
+    </edge>
+    <edge source="anxiety" target="mental health">
+      <data key="d3">57</data>
+    </edge>
+    <edge source="anxiety" target="digital health">
+      <data key="d3">32</data>
+    </edge>
+    <edge source="anxiety" target="anxiety disorder">
+      <data key="d3">30</data>
+    </edge>
+    <edge source="anxiety" target="internet">
+      <data key="d3">29</data>
+    </edge>
+    <edge source="anxiety" target="quality of life">
+      <data key="d3">28</data>
+    </edge>
+    <edge source="anxiety" target="telemedicine">
+      <data key="d3">26</data>
+    </edge>
+    <edge source="anxiety" target="cognitive behavioral therapy">
+      <data key="d3">25</data>
+    </edge>
+    <edge source="anxiety" target="artificial intelligence">
+      <data key="d3">24</data>
+    </edge>
+    <edge source="anxiety" target="psychology">
+      <data key="d3">23</data>
+    </edge>
+    <edge source="anxiety" target="china">
+      <data key="d3">20</data>
+    </edge>
+    <edge source="anxiety" target="randomized controlled trials as topic">
+      <data key="d3">20</data>
+    </edge>
+    <edge source="anxiety" target="randomized controlled trial topic">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="anxiety" target="virtual reality">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="anxiety" target="cognition">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="anxiety" target="patient satisfaction">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="longitudinal study" target="longitudinal studies">
+      <data key="d3">57</data>
+    </edge>
+    <edge source="longitudinal study" target="observational study">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="longitudinal study" target="internet">
+      <data key="d3">15</data>
+    </edge>
+    <edge source="longitudinal study" target="depression">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="longitudinal study" target="china">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="efficiency" target="artificial intelligence">
+      <data key="d3">19</data>
+    </edge>
+    <edge source="sustainable development" target="sustainability">
+      <data key="d3">50</data>
+    </edge>
+    <edge source="sustainable development" target="artificial intelligence">
+      <data key="d3">46</data>
+    </edge>
+    <edge source="sustainable development" target="innovation">
+      <data key="d3">37</data>
+    </edge>
+    <edge source="sustainable development" target="sustainable development goals">
+      <data key="d3">31</data>
+    </edge>
+    <edge source="sustainable development" target="economic and social effects">
+      <data key="d3">28</data>
+    </edge>
+    <edge source="sustainable development" target="china">
+      <data key="d3">26</data>
+    </edge>
+    <edge source="sustainable development" target="investments">
+      <data key="d3">25</data>
+    </edge>
+    <edge source="sustainable development" target="economics">
+      <data key="d3">22</data>
+    </edge>
+    <edge source="sustainable development" target="supply chain">
+      <data key="d3">21</data>
+    </edge>
+    <edge source="sustainable development" target="digital transformation">
+      <data key="d3">18</data>
+    </edge>
+    <edge source="sustainable development" target="green innovation">
+      <data key="d3">15</data>
+    </edge>
+    <edge source="sustainable development" target="supply chain management">
+      <data key="d3">15</data>
+    </edge>
+    <edge source="sustainable development" target="technology adoption">
+      <data key="d3">15</data>
+    </edge>
+    <edge source="sustainable development" target="commerce">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="sustainable development" target="performance">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="data mining" target="artificial intelligence">
+      <data key="d3">28</data>
+    </edge>
+    <edge source="data mining" target="large language models">
+      <data key="d3">15</data>
+    </edge>
+    <edge source="data mining" target="decision support systems">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="data mining" target="machine learning">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="data mining" target="natural language processing">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="psychology" target="internet">
+      <data key="d3">31</data>
+    </edge>
+    <edge source="psychology" target="artificial intelligence">
+      <data key="d3">29</data>
+    </edge>
+    <edge source="psychology" target="depression">
+      <data key="d3">27</data>
+    </edge>
+    <edge source="psychology" target="mental health">
+      <data key="d3">27</data>
+    </edge>
+    <edge source="psychology" target="digital health">
+      <data key="d3">24</data>
+    </edge>
+    <edge source="psychology" target="telemedicine">
+      <data key="d3">22</data>
+    </edge>
+    <edge source="psychology" target="qualitative research">
+      <data key="d3">21</data>
+    </edge>
+    <edge source="psychology" target="china">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="psychology" target="thematic analysis">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="psychology" target="covid-19">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="psychology" target="generative artificial intelligence">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="chatgpt" target="artificial intelligence">
+      <data key="d3">83</data>
+    </edge>
+    <edge source="chatgpt" target="large language models">
+      <data key="d3">74</data>
+    </edge>
+    <edge source="chatgpt" target="language">
+      <data key="d3">47</data>
+    </edge>
+    <edge source="chatgpt" target="generative artificial intelligence">
+      <data key="d3">43</data>
+    </edge>
+    <edge source="chatgpt" target="natural language processing">
+      <data key="d3">19</data>
+    </edge>
+    <edge source="chatgpt" target="health care">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="chatgpt" target="internet">
+      <data key="d3">15</data>
+    </edge>
+    <edge source="chatgpt" target="medical information">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="knowledge" target="artificial intelligence">
+      <data key="d3">21</data>
+    </edge>
+    <edge source="knowledge" target="innovation">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="knowledge" target="qualitative research">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="health survey" target="digital health">
+      <data key="d3">27</data>
+    </edge>
+    <edge source="health survey" target="internet">
+      <data key="d3">21</data>
+    </edge>
+    <edge source="health survey" target="covid-19">
+      <data key="d3">18</data>
+    </edge>
+    <edge source="health survey" target="telemedicine">
+      <data key="d3">18</data>
+    </edge>
+    <edge source="health survey" target="health literacy">
+      <data key="d3">15</data>
+    </edge>
+    <edge source="health survey" target="sars-cov-2">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="health survey" target="artificial intelligence">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="health survey" target="china">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="diabetes mellitus" target="digital health">
+      <data key="d3">22</data>
+    </edge>
+    <edge source="diabetes mellitus" target="telemedicine">
+      <data key="d3">22</data>
+    </edge>
+    <edge source="diabetes mellitus" target="chronic disease">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="diabetes mellitus" target="artificial intelligence">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="digitization" target="digital transformation">
+      <data key="d3">19</data>
+    </edge>
+    <edge source="digitization" target="technology adoption">
+      <data key="d3">17</data>
+    </edge>
+    <edge source="digitization" target="china">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="telehealth" target="telemedicine">
+      <data key="d3">130</data>
+    </edge>
+    <edge source="telehealth" target="digital health">
+      <data key="d3">74</data>
+    </edge>
+    <edge source="telehealth" target="mhealth">
+      <data key="d3">43</data>
+    </edge>
+    <edge source="telehealth" target="covid-19">
+      <data key="d3">37</data>
+    </edge>
+    <edge source="telehealth" target="sars-cov-2">
+      <data key="d3">29</data>
+    </edge>
+    <edge source="telehealth" target="artificial intelligence">
+      <data key="d3">22</data>
+    </edge>
+    <edge source="telehealth" target="qualitative research">
+      <data key="d3">22</data>
+    </edge>
+    <edge source="telehealth" target="internet">
+      <data key="d3">20</data>
+    </edge>
+    <edge source="telehealth" target="health care access">
+      <data key="d3">19</data>
+    </edge>
+    <edge source="telehealth" target="health care delivery">
+      <data key="d3">19</data>
+    </edge>
+    <edge source="telehealth" target="mental health">
+      <data key="d3">17</data>
+    </edge>
+    <edge source="telehealth" target="caregiver">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="telehealth" target="cognitive behavioral therapy">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="telehealth" target="thematic analysis">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="telehealth" target="depression">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="telehealth" target="health care">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="telehealth" target="pandemics">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="telehealth" target="randomized controlled trials as topic">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="telehealth" target="clinical practice">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="telemedicine" target="digital health">
+      <data key="d3">190</data>
+    </edge>
+    <edge source="telemedicine" target="mhealth">
+      <data key="d3">86</data>
+    </edge>
+    <edge source="telemedicine" target="covid-19">
+      <data key="d3">84</data>
+    </edge>
+    <edge source="telemedicine" target="sars-cov-2">
+      <data key="d3">68</data>
+    </edge>
+    <edge source="telemedicine" target="depression">
+      <data key="d3">51</data>
+    </edge>
+    <edge source="telemedicine" target="qualitative research">
+      <data key="d3">51</data>
+    </edge>
+    <edge source="telemedicine" target="quality of life">
+      <data key="d3">51</data>
+    </edge>
+    <edge source="telemedicine" target="china">
+      <data key="d3">46</data>
+    </edge>
+    <edge source="telemedicine" target="health care delivery">
+      <data key="d3">46</data>
+    </edge>
+    <edge source="telemedicine" target="digital health technology">
+      <data key="d3">44</data>
+    </edge>
+    <edge source="telemedicine" target="health care access">
+      <data key="d3">44</data>
+    </edge>
+    <edge source="telemedicine" target="artificial intelligence">
+      <data key="d3">43</data>
+    </edge>
+    <edge source="telemedicine" target="health literacy">
+      <data key="d3">38</data>
+    </edge>
+    <edge source="telemedicine" target="internet">
+      <data key="d3">38</data>
+    </edge>
+    <edge source="telemedicine" target="pandemics">
+      <data key="d3">38</data>
+    </edge>
+    <edge source="telemedicine" target="exercise">
+      <data key="d3">37</data>
+    </edge>
+    <edge source="telemedicine" target="health care system">
+      <data key="d3">37</data>
+    </edge>
+    <edge source="telemedicine" target="chronic disease">
+      <data key="d3">36</data>
+    </edge>
+    <edge source="telemedicine" target="mental health">
+      <data key="d3">36</data>
+    </edge>
+    <edge source="telemedicine" target="embase">
+      <data key="d3">33</data>
+    </edge>
+    <edge source="telemedicine" target="randomized controlled trials as topic">
+      <data key="d3">32</data>
+    </edge>
+    <edge source="telemedicine" target="behavior change">
+      <data key="d3">28</data>
+    </edge>
+    <edge source="telemedicine" target="mobile application">
+      <data key="d3">28</data>
+    </edge>
+    <edge source="telemedicine" target="caregiver">
+      <data key="d3">26</data>
+    </edge>
+    <edge source="telemedicine" target="cinahl">
+      <data key="d3">26</data>
+    </edge>
+    <edge source="telemedicine" target="primary health care">
+      <data key="d3">26</data>
+    </edge>
+    <edge source="telemedicine" target="consultation">
+      <data key="d3">25</data>
+    </edge>
+    <edge source="telemedicine" target="delivery of health care">
+      <data key="d3">25</data>
+    </edge>
+    <edge source="telemedicine" target="pandemic">
+      <data key="d3">25</data>
+    </edge>
+    <edge source="telemedicine" target="randomized controlled trial topic">
+      <data key="d3">25</data>
+    </edge>
+    <edge source="telemedicine" target="health care">
+      <data key="d3">24</data>
+    </edge>
+    <edge source="telemedicine" target="health behavior">
+      <data key="d3">23</data>
+    </edge>
+    <edge source="telemedicine" target="physical activity">
+      <data key="d3">23</data>
+    </edge>
+    <edge source="telemedicine" target="smartphone">
+      <data key="d3">23</data>
+    </edge>
+    <edge source="telemedicine" target="age">
+      <data key="d3">22</data>
+    </edge>
+    <edge source="telemedicine" target="clinical practice">
+      <data key="d3">22</data>
+    </edge>
+    <edge source="telemedicine" target="older adults">
+      <data key="d3">22</data>
+    </edge>
+    <edge source="telemedicine" target="patient satisfaction">
+      <data key="d3">22</data>
+    </edge>
+    <edge source="telemedicine" target="cochrane library">
+      <data key="d3">21</data>
+    </edge>
+    <edge source="telemedicine" target="health promotion">
+      <data key="d3">21</data>
+    </edge>
+    <edge source="telemedicine" target="interpersonal communication">
+      <data key="d3">21</data>
+    </edge>
+    <edge source="telemedicine" target="prisma">
+      <data key="d3">21</data>
+    </edge>
+    <edge source="telemedicine" target="self care">
+      <data key="d3">21</data>
+    </edge>
+    <edge source="telemedicine" target="cognitive behavioral therapy">
+      <data key="d3">20</data>
+    </edge>
+    <edge source="telemedicine" target="anxiety disorder">
+      <data key="d3">19</data>
+    </edge>
+    <edge source="telemedicine" target="observational study">
+      <data key="d3">19</data>
+    </edge>
+    <edge source="telemedicine" target="outcome assessment">
+      <data key="d3">19</data>
+    </edge>
+    <edge source="telemedicine" target="data extraction">
+      <data key="d3">18</data>
+    </edge>
+    <edge source="telemedicine" target="medical information">
+      <data key="d3">18</data>
+    </edge>
+    <edge source="telemedicine" target="patient care">
+      <data key="d3">18</data>
+    </edge>
+    <edge source="telemedicine" target="retrospective study">
+      <data key="d3">18</data>
+    </edge>
+    <edge source="telemedicine" target="content analysis">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="telemedicine" target="epidemiology">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="telemedicine" target="germany">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="telemedicine" target="qualitative analysis">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="telemedicine" target="conceptual framework">
+      <data key="d3">15</data>
+    </edge>
+    <edge source="telemedicine" target="thematic analysis">
+      <data key="d3">15</data>
+    </edge>
+    <edge source="telemedicine" target="motivation">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="telemedicine" target="semi structured interview">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="telemedicine" target="physician">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="digital health technology" target="digital health">
+      <data key="d3">62</data>
+    </edge>
+    <edge source="digital health technology" target="qualitative research">
+      <data key="d3">23</data>
+    </edge>
+    <edge source="digital health technology" target="artificial intelligence">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="digital health technology" target="embase">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="qualitative analysis" target="digital health">
+      <data key="d3">22</data>
+    </edge>
+    <edge source="qualitative analysis" target="qualitative research">
+      <data key="d3">22</data>
+    </edge>
+    <edge source="qualitative analysis" target="artificial intelligence">
+      <data key="d3">21</data>
+    </edge>
+    <edge source="qualitative analysis" target="content analysis">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="internet" target="digital health">
+      <data key="d3">68</data>
+    </edge>
+    <edge source="internet" target="china">
+      <data key="d3">53</data>
+    </edge>
+    <edge source="internet" target="depression">
+      <data key="d3">51</data>
+    </edge>
+    <edge source="internet" target="artificial intelligence">
+      <data key="d3">44</data>
+    </edge>
+    <edge source="internet" target="mental health">
+      <data key="d3">39</data>
+    </edge>
+    <edge source="internet" target="qualitative research">
+      <data key="d3">31</data>
+    </edge>
+    <edge source="internet" target="covid-19">
+      <data key="d3">30</data>
+    </edge>
+    <edge source="internet" target="health literacy">
+      <data key="d3">30</data>
+    </edge>
+    <edge source="internet" target="medical information">
+      <data key="d3">29</data>
+    </edge>
+    <edge source="internet" target="cognitive behavioral therapy">
+      <data key="d3">26</data>
+    </edge>
+    <edge source="internet" target="social support">
+      <data key="d3">25</data>
+    </edge>
+    <edge source="internet" target="sars-cov-2">
+      <data key="d3">20</data>
+    </edge>
+    <edge source="internet" target="trust">
+      <data key="d3">20</data>
+    </edge>
+    <edge source="internet" target="content analysis">
+      <data key="d3">19</data>
+    </edge>
+    <edge source="internet" target="interpersonal communication">
+      <data key="d3">19</data>
+    </edge>
+    <edge source="internet" target="cognition">
+      <data key="d3">18</data>
+    </edge>
+    <edge source="internet" target="large language models">
+      <data key="d3">18</data>
+    </edge>
+    <edge source="internet" target="longitudinal studies">
+      <data key="d3">18</data>
+    </edge>
+    <edge source="internet" target="anxiety disorder">
+      <data key="d3">17</data>
+    </edge>
+    <edge source="internet" target="information processing">
+      <data key="d3">17</data>
+    </edge>
+    <edge source="internet" target="chronic disease">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="internet" target="communication">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="internet" target="exercise">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="internet" target="health care system">
+      <data key="d3">15</data>
+    </edge>
+    <edge source="internet" target="thematic analysis">
+      <data key="d3">15</data>
+    </edge>
+    <edge source="internet" target="consultation">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="internet" target="emotion">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="internet" target="quality of life">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="internet" target="caregiver">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="internet" target="epidemiology">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="internet" target="health care access">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="internet" target="health promotion">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="internet" target="pandemics">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="internet" target="privacy">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="behavior change" target="digital health">
+      <data key="d3">40</data>
+    </edge>
+    <edge source="behavior change" target="health behavior">
+      <data key="d3">26</data>
+    </edge>
+    <edge source="behavior change" target="exercise">
+      <data key="d3">22</data>
+    </edge>
+    <edge source="behavior change" target="health promotion">
+      <data key="d3">22</data>
+    </edge>
+    <edge source="behavior change" target="physical activity">
+      <data key="d3">21</data>
+    </edge>
+    <edge source="behavior change" target="mhealth">
+      <data key="d3">19</data>
+    </edge>
+    <edge source="behavior change" target="artificial intelligence">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="behavior change" target="evidence based practice">
+      <data key="d3">15</data>
+    </edge>
+    <edge source="behavior change" target="conceptual framework">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="behavior change" target="motivation">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="behavior change" target="qualitative research">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="behavior change" target="mental health">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="behavior change" target="randomized controlled trial topic">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="clinical decision making" target="artificial intelligence">
+      <data key="d3">30</data>
+    </edge>
+    <edge source="clinical decision making" target="large language models">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="clinical decision making" target="digital health">
+      <data key="d3">15</data>
+    </edge>
+    <edge source="clinical decision making" target="machine learning">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="clinical decision making" target="clinical practice">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="health care" target="artificial intelligence">
+      <data key="d3">83</data>
+    </edge>
+    <edge source="health care" target="delivery of health care">
+      <data key="d3">33</data>
+    </edge>
+    <edge source="health care" target="digital health">
+      <data key="d3">32</data>
+    </edge>
+    <edge source="health care" target="health care delivery">
+      <data key="d3">25</data>
+    </edge>
+    <edge source="health care" target="machine learning">
+      <data key="d3">22</data>
+    </edge>
+    <edge source="health care" target="electronic health record">
+      <data key="d3">21</data>
+    </edge>
+    <edge source="health care" target="large language models">
+      <data key="d3">21</data>
+    </edge>
+    <edge source="health care" target="language">
+      <data key="d3">15</data>
+    </edge>
+    <edge source="health care" target="qualitative research">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="health care" target="clinical practice">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="health care" target="covid-19">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="health care" target="generative artificial intelligence">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="health care" target="health care system">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="longitudinal studies" target="china">
+      <data key="d3">19</data>
+    </edge>
+    <edge source="longitudinal studies" target="depression">
+      <data key="d3">17</data>
+    </edge>
+    <edge source="longitudinal studies" target="mental health">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="longitudinal studies" target="observational study">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="diagnostic accuracy" target="artificial intelligence">
+      <data key="d3">50</data>
+    </edge>
+    <edge source="diagnostic accuracy" target="deep learning">
+      <data key="d3">32</data>
+    </edge>
+    <edge source="diagnostic accuracy" target="machine learning">
+      <data key="d3">30</data>
+    </edge>
+    <edge source="diagnostic accuracy" target="large language models">
+      <data key="d3">15</data>
+    </edge>
+    <edge source="diagnostic accuracy" target="embase">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="technological development" target="innovation">
+      <data key="d3">40</data>
+    </edge>
+    <edge source="technological development" target="artificial intelligence">
+      <data key="d3">19</data>
+    </edge>
+    <edge source="technological development" target="china">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="technological development" target="digital transformation">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="technological development" target="technology adoption">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="digital transformation" target="artificial intelligence">
+      <data key="d3">38</data>
+    </edge>
+    <edge source="digital transformation" target="innovation">
+      <data key="d3">28</data>
+    </edge>
+    <edge source="digital transformation" target="green innovation">
+      <data key="d3">22</data>
+    </edge>
+    <edge source="digital transformation" target="china">
+      <data key="d3">18</data>
+    </edge>
+    <edge source="digital transformation" target="digital health">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="digital transformation" target="supply chain">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="digital transformation" target="sustainability">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="digital transformation" target="technology adoption">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="quality of life" target="depression">
+      <data key="d3">44</data>
+    </edge>
+    <edge source="quality of life" target="digital health">
+      <data key="d3">37</data>
+    </edge>
+    <edge source="quality of life" target="randomized controlled trials as topic">
+      <data key="d3">26</data>
+    </edge>
+    <edge source="quality of life" target="exercise">
+      <data key="d3">22</data>
+    </edge>
+    <edge source="quality of life" target="china">
+      <data key="d3">20</data>
+    </edge>
+    <edge source="quality of life" target="mental health">
+      <data key="d3">19</data>
+    </edge>
+    <edge source="quality of life" target="randomized controlled trial topic">
+      <data key="d3">19</data>
+    </edge>
+    <edge source="quality of life" target="mhealth">
+      <data key="d3">18</data>
+    </edge>
+    <edge source="quality of life" target="self care">
+      <data key="d3">18</data>
+    </edge>
+    <edge source="quality of life" target="artificial intelligence">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="quality of life" target="cognitive behavioral therapy">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="quality of life" target="embase">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="quality of life" target="physical activity">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="clinical decision support system" target="artificial intelligence">
+      <data key="d3">45</data>
+    </edge>
+    <edge source="clinical decision support system" target="machine learning">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="clinical decision support system" target="qualitative research">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="green innovation" target="china">
+      <data key="d3">19</data>
+    </edge>
+    <edge source="green innovation" target="innovation">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="green innovation" target="artificial intelligence">
+      <data key="d3">15</data>
+    </edge>
+    <edge source="green innovation" target="esg performance">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="green innovation" target="sustainability">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="cognition" target="artificial intelligence">
+      <data key="d3">20</data>
+    </edge>
+    <edge source="cognition" target="china">
+      <data key="d3">20</data>
+    </edge>
+    <edge source="cognition" target="digital health">
+      <data key="d3">18</data>
+    </edge>
+    <edge source="cognition" target="qualitative research">
+      <data key="d3">17</data>
+    </edge>
+    <edge source="cognition" target="mental health">
+      <data key="d3">15</data>
+    </edge>
+    <edge source="cognition" target="depression">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="information processing" target="qualitative research">
+      <data key="d3">26</data>
+    </edge>
+    <edge source="information processing" target="artificial intelligence">
+      <data key="d3">19</data>
+    </edge>
+    <edge source="information processing" target="digital health">
+      <data key="d3">19</data>
+    </edge>
+    <edge source="supply chain" target="supply chain management">
+      <data key="d3">32</data>
+    </edge>
+    <edge source="supply chain" target="artificial intelligence">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="supply chain" target="supply chain resilience">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="supply chain" target="innovation">
+      <data key="d3">15</data>
+    </edge>
+    <edge source="primary health care" target="digital health">
+      <data key="d3">24</data>
+    </edge>
+    <edge source="primary health care" target="qualitative research">
+      <data key="d3">19</data>
+    </edge>
+    <edge source="primary health care" target="artificial intelligence">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="primary health care" target="covid-19">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="mhealth" target="digital health">
+      <data key="d3">77</data>
+    </edge>
+    <edge source="mhealth" target="smartphone">
+      <data key="d3">36</data>
+    </edge>
+    <edge source="mhealth" target="mobile application">
+      <data key="d3">30</data>
+    </edge>
+    <edge source="mhealth" target="exercise">
+      <data key="d3">23</data>
+    </edge>
+    <edge source="mhealth" target="depression">
+      <data key="d3">21</data>
+    </edge>
+    <edge source="mhealth" target="mental health">
+      <data key="d3">21</data>
+    </edge>
+    <edge source="mhealth" target="qualitative research">
+      <data key="d3">19</data>
+    </edge>
+    <edge source="mhealth" target="artificial intelligence">
+      <data key="d3">18</data>
+    </edge>
+    <edge source="mhealth" target="physical activity">
+      <data key="d3">17</data>
+    </edge>
+    <edge source="mhealth" target="health promotion">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="mhealth" target="randomized controlled trial topic">
+      <data key="d3">15</data>
+    </edge>
+    <edge source="mhealth" target="health behavior">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="mhealth" target="age">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="evidence based practice" target="artificial intelligence">
+      <data key="d3">32</data>
+    </edge>
+    <edge source="evidence based practice" target="digital health">
+      <data key="d3">22</data>
+    </edge>
+    <edge source="evidence based practice" target="qualitative research">
+      <data key="d3">15</data>
+    </edge>
+    <edge source="evidence based practice" target="large language models">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="social support" target="digital health">
+      <data key="d3">20</data>
+    </edge>
+    <edge source="social support" target="mental health">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="interpersonal communication" target="communication">
+      <data key="d3">45</data>
+    </edge>
+    <edge source="interpersonal communication" target="digital health">
+      <data key="d3">29</data>
+    </edge>
+    <edge source="interpersonal communication" target="artificial intelligence">
+      <data key="d3">25</data>
+    </edge>
+    <edge source="interpersonal communication" target="medical information">
+      <data key="d3">25</data>
+    </edge>
+    <edge source="interpersonal communication" target="qualitative research">
+      <data key="d3">25</data>
+    </edge>
+    <edge source="interpersonal communication" target="covid-19">
+      <data key="d3">18</data>
+    </edge>
+    <edge source="interpersonal communication" target="health literacy">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="interpersonal communication" target="mental health">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="interpersonal communication" target="sars-cov-2">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="conceptual framework" target="digital health">
+      <data key="d3">29</data>
+    </edge>
+    <edge source="conceptual framework" target="artificial intelligence">
+      <data key="d3">24</data>
+    </edge>
+    <edge source="manufacturing" target="innovation">
+      <data key="d3">25</data>
+    </edge>
+    <edge source="manufacturing" target="china">
+      <data key="d3">17</data>
+    </edge>
+    <edge source="manufacturing" target="technology adoption">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="delivery of health care" target="health care delivery">
+      <data key="d3">65</data>
+    </edge>
+    <edge source="delivery of health care" target="artificial intelligence">
+      <data key="d3">44</data>
+    </edge>
+    <edge source="delivery of health care" target="digital health">
+      <data key="d3">36</data>
+    </edge>
+    <edge source="delivery of health care" target="health care system">
+      <data key="d3">25</data>
+    </edge>
+    <edge source="delivery of health care" target="qualitative research">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="physical activity" target="exercise">
+      <data key="d3">52</data>
+    </edge>
+    <edge source="physical activity" target="digital health">
+      <data key="d3">25</data>
+    </edge>
+    <edge source="physical activity" target="health promotion">
+      <data key="d3">18</data>
+    </edge>
+    <edge source="physical activity" target="randomized controlled trial topic">
+      <data key="d3">15</data>
+    </edge>
+    <edge source="physical activity" target="randomized controlled trials as topic">
+      <data key="d3">15</data>
+    </edge>
+    <edge source="cochrane library" target="embase">
+      <data key="d3">58</data>
+    </edge>
+    <edge source="cochrane library" target="cinahl">
+      <data key="d3">33</data>
+    </edge>
+    <edge source="cochrane library" target="randomized controlled trials as topic">
+      <data key="d3">28</data>
+    </edge>
+    <edge source="cochrane library" target="artificial intelligence">
+      <data key="d3">27</data>
+    </edge>
+    <edge source="cochrane library" target="digital health">
+      <data key="d3">25</data>
+    </edge>
+    <edge source="cochrane library" target="machine learning">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="cochrane library" target="deep learning">
+      <data key="d3">15</data>
+    </edge>
+    <edge source="cochrane library" target="randomized controlled trial topic">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="sentiment analysis" target="machine learning">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="sentiment analysis" target="artificial intelligence">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="sentiment analysis" target="covid-19">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="health behavior" target="digital health">
+      <data key="d3">29</data>
+    </edge>
+    <edge source="health behavior" target="health promotion">
+      <data key="d3">19</data>
+    </edge>
+    <edge source="health behavior" target="exercise">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="health behavior" target="china">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="cognitive behavioral therapy" target="depression">
+      <data key="d3">38</data>
+    </edge>
+    <edge source="cognitive behavioral therapy" target="mental health">
+      <data key="d3">31</data>
+    </edge>
+    <edge source="cognitive behavioral therapy" target="digital health">
+      <data key="d3">26</data>
+    </edge>
+    <edge source="cognitive behavioral therapy" target="anxiety disorder">
+      <data key="d3">18</data>
+    </edge>
+    <edge source="cognitive behavioral therapy" target="randomized controlled trials as topic">
+      <data key="d3">15</data>
+    </edge>
+    <edge source="cognitive behavioral therapy" target="artificial intelligence">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="cognitive behavioral therapy" target="randomized controlled trial topic">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="chronic disease" target="digital health">
+      <data key="d3">37</data>
+    </edge>
+    <edge source="chronic disease" target="artificial intelligence">
+      <data key="d3">19</data>
+    </edge>
+    <edge source="chronic disease" target="covid-19">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="chronic disease" target="health literacy">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="chronic disease" target="qualitative research">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="mental health" target="depression">
+      <data key="d3">98</data>
+    </edge>
+    <edge source="mental health" target="digital health">
+      <data key="d3">63</data>
+    </edge>
+    <edge source="mental health" target="artificial intelligence">
+      <data key="d3">48</data>
+    </edge>
+    <edge source="mental health" target="anxiety disorder">
+      <data key="d3">37</data>
+    </edge>
+    <edge source="mental health" target="china">
+      <data key="d3">26</data>
+    </edge>
+    <edge source="mental health" target="covid-19">
+      <data key="d3">26</data>
+    </edge>
+    <edge source="mental health" target="emotion">
+      <data key="d3">20</data>
+    </edge>
+    <edge source="mental health" target="sars-cov-2">
+      <data key="d3">19</data>
+    </edge>
+    <edge source="mental health" target="qualitative research">
+      <data key="d3">17</data>
+    </edge>
+    <edge source="mental health" target="smartphone">
+      <data key="d3">17</data>
+    </edge>
+    <edge source="mental health" target="machine learning">
+      <data key="d3">15</data>
+    </edge>
+    <edge source="mental health" target="health promotion">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="mental health" target="pandemics">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="mental health" target="randomized controlled trials as topic">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="mental health" target="mobile application">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="mental health" target="content analysis">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="older adults" target="digital health">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="older adults" target="china">
+      <data key="d3">15</data>
+    </edge>
+    <edge source="patient care" target="artificial intelligence">
+      <data key="d3">22</data>
+    </edge>
+    <edge source="patient care" target="digital health">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="patient care" target="health care delivery">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="pandemic" target="covid-19">
+      <data key="d3">73</data>
+    </edge>
+    <edge source="pandemic" target="sars-cov-2">
+      <data key="d3">60</data>
+    </edge>
+    <edge source="pandemic" target="pandemics">
+      <data key="d3">49</data>
+    </edge>
+    <edge source="pandemic" target="epidemiology">
+      <data key="d3">24</data>
+    </edge>
+    <edge source="pandemic" target="digital health">
+      <data key="d3">17</data>
+    </edge>
+    <edge source="age" target="digital health">
+      <data key="d3">19</data>
+    </edge>
+    <edge source="age" target="china">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="investments" target="artificial intelligence">
+      <data key="d3">28</data>
+    </edge>
+    <edge source="investments" target="economics">
+      <data key="d3">23</data>
+    </edge>
+    <edge source="investments" target="commerce">
+      <data key="d3">18</data>
+    </edge>
+    <edge source="investments" target="competition">
+      <data key="d3">18</data>
+    </edge>
+    <edge source="investments" target="innovation">
+      <data key="d3">17</data>
+    </edge>
+    <edge source="investments" target="china">
+      <data key="d3">15</data>
+    </edge>
+    <edge source="quality control" target="artificial intelligence">
+      <data key="d3">18</data>
+    </edge>
+    <edge source="supply chain management" target="innovation">
+      <data key="d3">18</data>
+    </edge>
+    <edge source="supply chain management" target="supply chain resilience">
+      <data key="d3">18</data>
+    </edge>
+    <edge source="supply chain management" target="technology adoption">
+      <data key="d3">15</data>
+    </edge>
+    <edge source="supply chain management" target="artificial intelligence">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="competition" target="innovation">
+      <data key="d3">21</data>
+    </edge>
+    <edge source="competition" target="artificial intelligence">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="economic and social effects" target="artificial intelligence">
+      <data key="d3">17</data>
+    </edge>
+    <edge source="economic and social effects" target="innovation">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="pandemics" target="covid-19">
+      <data key="d3">90</data>
+    </edge>
+    <edge source="pandemics" target="sars-cov-2">
+      <data key="d3">85</data>
+    </edge>
+    <edge source="pandemics" target="epidemiology">
+      <data key="d3">25</data>
+    </edge>
+    <edge source="pandemics" target="digital health">
+      <data key="d3">18</data>
+    </edge>
+    <edge source="sars-cov-2" target="covid-19">
+      <data key="d3">150</data>
+    </edge>
+    <edge source="sars-cov-2" target="epidemiology">
+      <data key="d3">34</data>
+    </edge>
+    <edge source="sars-cov-2" target="digital health">
+      <data key="d3">30</data>
+    </edge>
+    <edge source="sars-cov-2" target="artificial intelligence">
+      <data key="d3">17</data>
+    </edge>
+    <edge source="sars-cov-2" target="public health">
+      <data key="d3">15</data>
+    </edge>
+    <edge source="sars-cov-2" target="depression">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="sars-cov-2" target="machine learning">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="sars-cov-2" target="qualitative research">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="sars-cov-2" target="china">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="sars-cov-2" target="communication">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="trust" target="artificial intelligence">
+      <data key="d3">39</data>
+    </edge>
+    <edge source="perception" target="artificial intelligence">
+      <data key="d3">22</data>
+    </edge>
+    <edge source="perception" target="qualitative research">
+      <data key="d3">15</data>
+    </edge>
+    <edge source="data extraction" target="artificial intelligence">
+      <data key="d3">22</data>
+    </edge>
+    <edge source="patents and inventions" target="innovation">
+      <data key="d3">26</data>
+    </edge>
+    <edge source="patents and inventions" target="artificial intelligence">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="depression" target="anxiety disorder">
+      <data key="d3">63</data>
+    </edge>
+    <edge source="depression" target="digital health">
+      <data key="d3">46</data>
+    </edge>
+    <edge source="depression" target="china">
+      <data key="d3">38</data>
+    </edge>
+    <edge source="depression" target="artificial intelligence">
+      <data key="d3">29</data>
+    </edge>
+    <edge source="depression" target="randomized controlled trials as topic">
+      <data key="d3">23</data>
+    </edge>
+    <edge source="depression" target="covid-19">
+      <data key="d3">19</data>
+    </edge>
+    <edge source="depression" target="machine learning">
+      <data key="d3">18</data>
+    </edge>
+    <edge source="depression" target="emotion">
+      <data key="d3">17</data>
+    </edge>
+    <edge source="depression" target="exercise">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="depression" target="randomized controlled trial topic">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="depression" target="smartphone">
+      <data key="d3">15</data>
+    </edge>
+    <edge source="depression" target="health promotion">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="depression" target="outcome assessment">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="depression" target="embase">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="depression" target="generative artificial intelligence">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="depression" target="observational study">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="caregiver" target="digital health">
+      <data key="d3">27</data>
+    </edge>
+    <edge source="caregiver" target="qualitative research">
+      <data key="d3">17</data>
+    </edge>
+    <edge source="caregiver" target="content analysis">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="anxiety disorder" target="digital health">
+      <data key="d3">22</data>
+    </edge>
+    <edge source="anxiety disorder" target="artificial intelligence">
+      <data key="d3">15</data>
+    </edge>
+    <edge source="anxiety disorder" target="china">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="sustainability" target="innovation">
+      <data key="d3">37</data>
+    </edge>
+    <edge source="sustainability" target="artificial intelligence">
+      <data key="d3">25</data>
+    </edge>
+    <edge source="sustainability" target="sustainable development goals">
+      <data key="d3">23</data>
+    </edge>
+    <edge source="sustainability" target="china">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="health care access" target="digital health">
+      <data key="d3">42</data>
+    </edge>
+    <edge source="health care access" target="qualitative research">
+      <data key="d3">20</data>
+    </edge>
+    <edge source="health care access" target="health care delivery">
+      <data key="d3">15</data>
+    </edge>
+    <edge source="health care access" target="artificial intelligence">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="health care access" target="covid-19">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="uncertainty" target="artificial intelligence">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="forecasting" target="machine learning">
+      <data key="d3">17</data>
+    </edge>
+    <edge source="forecasting" target="artificial intelligence">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="prisma" target="digital health">
+      <data key="d3">18</data>
+    </edge>
+    <edge source="prisma" target="artificial intelligence">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="prisma" target="embase">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="physician" target="artificial intelligence">
+      <data key="d3">34</data>
+    </edge>
+    <edge source="physician" target="digital health">
+      <data key="d3">17</data>
+    </edge>
+    <edge source="physician" target="qualitative research">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="semi structured interview" target="qualitative research">
+      <data key="d3">39</data>
+    </edge>
+    <edge source="semi structured interview" target="digital health">
+      <data key="d3">17</data>
+    </edge>
+    <edge source="semi structured interview" target="artificial intelligence">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="semi structured interview" target="content analysis">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="randomized controlled trials as topic" target="randomized controlled trial topic">
+      <data key="d3">43</data>
+    </edge>
+    <edge source="randomized controlled trials as topic" target="digital health">
+      <data key="d3">29</data>
+    </edge>
+    <edge source="randomized controlled trials as topic" target="embase">
+      <data key="d3">26</data>
+    </edge>
+    <edge source="randomized controlled trials as topic" target="exercise">
+      <data key="d3">18</data>
+    </edge>
+    <edge source="randomized controlled trials as topic" target="cinahl">
+      <data key="d3">15</data>
+    </edge>
+    <edge source="randomized controlled trials as topic" target="virtual reality">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="innovation" target="china">
+      <data key="d3">59</data>
+    </edge>
+    <edge source="innovation" target="artificial intelligence">
+      <data key="d3">49</data>
+    </edge>
+    <edge source="innovation" target="technology adoption">
+      <data key="d3">35</data>
+    </edge>
+    <edge source="innovation" target="engineering research">
+      <data key="d3">23</data>
+    </edge>
+    <edge source="innovation" target="technological innovation">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="innovation" target="commerce">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="smartphone" target="digital health">
+      <data key="d3">30</data>
+    </edge>
+    <edge source="smartphone" target="mobile application">
+      <data key="d3">17</data>
+    </edge>
+    <edge source="smartphone" target="exercise">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="patient satisfaction" target="digital health">
+      <data key="d3">19</data>
+    </edge>
+    <edge source="health care delivery" target="digital health">
+      <data key="d3">46</data>
+    </edge>
+    <edge source="health care delivery" target="artificial intelligence">
+      <data key="d3">33</data>
+    </edge>
+    <edge source="health care delivery" target="health care system">
+      <data key="d3">25</data>
+    </edge>
+    <edge source="health care delivery" target="electronic health record">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="health care delivery" target="qualitative research">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="health care delivery" target="clinical practice">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="health care delivery" target="covid-19">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="deep learning" target="machine learning">
+      <data key="d3">89</data>
+    </edge>
+    <edge source="deep learning" target="artificial intelligence">
+      <data key="d3">71</data>
+    </edge>
+    <edge source="deep learning" target="embase">
+      <data key="d3">19</data>
+    </edge>
+    <edge source="deep learning" target="large language models">
+      <data key="d3">19</data>
+    </edge>
+    <edge source="deep learning" target="natural language processing">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="deep learning" target="china">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="deep learning" target="decision support systems">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="deep learning" target="risk assessment">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="health literacy" target="digital health">
+      <data key="d3">57</data>
+    </edge>
+    <edge source="health literacy" target="medical information">
+      <data key="d3">35</data>
+    </edge>
+    <edge source="health literacy" target="artificial intelligence">
+      <data key="d3">22</data>
+    </edge>
+    <edge source="health literacy" target="china">
+      <data key="d3">21</data>
+    </edge>
+    <edge source="clinical practice" target="artificial intelligence">
+      <data key="d3">51</data>
+    </edge>
+    <edge source="clinical practice" target="large language models">
+      <data key="d3">23</data>
+    </edge>
+    <edge source="clinical practice" target="digital health">
+      <data key="d3">20</data>
+    </edge>
+    <edge source="clinical practice" target="machine learning">
+      <data key="d3">20</data>
+    </edge>
+    <edge source="clinical practice" target="covid-19">
+      <data key="d3">17</data>
+    </edge>
+    <edge source="clinical practice" target="qualitative research">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="clinical practice" target="health care system">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="machine learning" target="artificial intelligence">
+      <data key="d3">139</data>
+    </edge>
+    <edge source="machine learning" target="algorithm">
+      <data key="d3">38</data>
+    </edge>
+    <edge source="machine learning" target="risk assessment">
+      <data key="d3">35</data>
+    </edge>
+    <edge source="machine learning" target="prediction">
+      <data key="d3">32</data>
+    </edge>
+    <edge source="machine learning" target="natural language processing">
+      <data key="d3">31</data>
+    </edge>
+    <edge source="machine learning" target="large language models">
+      <data key="d3">25</data>
+    </edge>
+    <edge source="machine learning" target="electronic health record">
+      <data key="d3">24</data>
+    </edge>
+    <edge source="machine learning" target="china">
+      <data key="d3">22</data>
+    </edge>
+    <edge source="machine learning" target="digital health">
+      <data key="d3">22</data>
+    </edge>
+    <edge source="machine learning" target="covid-19">
+      <data key="d3">19</data>
+    </edge>
+    <edge source="machine learning" target="retrospective study">
+      <data key="d3">18</data>
+    </edge>
+    <edge source="machine learning" target="embase">
+      <data key="d3">17</data>
+    </edge>
+    <edge source="machine learning" target="decision support systems">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="machine learning" target="generative artificial intelligence">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="machine learning" target="language">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="self care" target="digital health">
+      <data key="d3">29</data>
+    </edge>
+    <edge source="outcome assessment" target="artificial intelligence">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="outcome assessment" target="digital health">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="europe" target="digital health">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="performance" target="artificial intelligence">
+      <data key="d3">24</data>
+    </edge>
+    <edge source="sales" target="e-commerce">
+      <data key="d3">22</data>
+    </edge>
+    <edge source="sales" target="artificial intelligence">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="risk assessment" target="artificial intelligence">
+      <data key="d3">34</data>
+    </edge>
+    <edge source="risk assessment" target="china">
+      <data key="d3">18</data>
+    </edge>
+    <edge source="risk assessment" target="risk management">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="decision support systems" target="artificial intelligence">
+      <data key="d3">38</data>
+    </edge>
+    <edge source="generative artificial intelligence" target="artificial intelligence">
+      <data key="d3">116</data>
+    </edge>
+    <edge source="generative artificial intelligence" target="large language models">
+      <data key="d3">48</data>
+    </edge>
+    <edge source="generative artificial intelligence" target="digital health">
+      <data key="d3">18</data>
+    </edge>
+    <edge source="generative artificial intelligence" target="qualitative research">
+      <data key="d3">15</data>
+    </edge>
+    <edge source="generative artificial intelligence" target="language">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="generative artificial intelligence" target="china">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="digital health" target="artificial intelligence">
+      <data key="d3">99</data>
+    </edge>
+    <edge source="digital health" target="qualitative research">
+      <data key="d3">67</data>
+    </edge>
+    <edge source="digital health" target="covid-19">
+      <data key="d3">53</data>
+    </edge>
+    <edge source="digital health" target="medical information">
+      <data key="d3">49</data>
+    </edge>
+    <edge source="digital health" target="china">
+      <data key="d3">38</data>
+    </edge>
+    <edge source="digital health" target="embase">
+      <data key="d3">34</data>
+    </edge>
+    <edge source="digital health" target="exercise">
+      <data key="d3">33</data>
+    </edge>
+    <edge source="digital health" target="mobile application">
+      <data key="d3">33</data>
+    </edge>
+    <edge source="digital health" target="electronic health record">
+      <data key="d3">31</data>
+    </edge>
+    <edge source="digital health" target="health care system">
+      <data key="d3">31</data>
+    </edge>
+    <edge source="digital health" target="health promotion">
+      <data key="d3">31</data>
+    </edge>
+    <edge source="digital health" target="content analysis">
+      <data key="d3">27</data>
+    </edge>
+    <edge source="digital health" target="large language models">
+      <data key="d3">25</data>
+    </edge>
+    <edge source="digital health" target="randomized controlled trial topic">
+      <data key="d3">25</data>
+    </edge>
+    <edge source="digital health" target="thematic analysis">
+      <data key="d3">23</data>
+    </edge>
+    <edge source="digital health" target="germany">
+      <data key="d3">22</data>
+    </edge>
+    <edge source="digital health" target="privacy">
+      <data key="d3">22</data>
+    </edge>
+    <edge source="digital health" target="cinahl">
+      <data key="d3">21</data>
+    </edge>
+    <edge source="digital health" target="consultation">
+      <data key="d3">21</data>
+    </edge>
+    <edge source="digital health" target="public health">
+      <data key="d3">18</data>
+    </edge>
+    <edge source="digital health" target="language">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="digital health" target="retrospective study">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="digital health" target="algorithm">
+      <data key="d3">15</data>
+    </edge>
+    <edge source="digital health" target="motivation">
+      <data key="d3">15</data>
+    </edge>
+    <edge source="digital health" target="observational study">
+      <data key="d3">15</data>
+    </edge>
+    <edge source="digital health" target="emotion">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="digital health" target="communication">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="digital health" target="prospective studies">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="digital health" target="united kingdom">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="economics" target="artificial intelligence">
+      <data key="d3">18</data>
+    </edge>
+    <edge source="motivation" target="artificial intelligence">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="technology adoption" target="artificial intelligence">
+      <data key="d3">43</data>
+    </edge>
+    <edge source="technology adoption" target="china">
+      <data key="d3">22</data>
+    </edge>
+    <edge source="consultation" target="artificial intelligence">
+      <data key="d3">19</data>
+    </edge>
+    <edge source="consultation" target="china">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="commerce" target="artificial intelligence">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="observational study" target="retrospective study">
+      <data key="d3">24</data>
+    </edge>
+    <edge source="observational study" target="artificial intelligence">
+      <data key="d3">18</data>
+    </edge>
+    <edge source="privacy" target="artificial intelligence">
+      <data key="d3">20</data>
+    </edge>
+    <edge source="prospective studies" target="artificial intelligence">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="medical information" target="artificial intelligence">
+      <data key="d3">40</data>
+    </edge>
+    <edge source="medical information" target="large language models">
+      <data key="d3">23</data>
+    </edge>
+    <edge source="medical information" target="communication">
+      <data key="d3">18</data>
+    </edge>
+    <edge source="medical information" target="china">
+      <data key="d3">17</data>
+    </edge>
+    <edge source="medical information" target="covid-19">
+      <data key="d3">17</data>
+    </edge>
+    <edge source="medical information" target="public health">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="medical information" target="qualitative research">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="artificial intelligence" target="large language models">
+      <data key="d3">165</data>
+    </edge>
+    <edge source="artificial intelligence" target="language">
+      <data key="d3">81</data>
+    </edge>
+    <edge source="artificial intelligence" target="china">
+      <data key="d3">75</data>
+    </edge>
+    <edge source="artificial intelligence" target="natural language processing">
+      <data key="d3">57</data>
+    </edge>
+    <edge source="artificial intelligence" target="qualitative research">
+      <data key="d3">53</data>
+    </edge>
+    <edge source="artificial intelligence" target="algorithm">
+      <data key="d3">49</data>
+    </edge>
+    <edge source="artificial intelligence" target="electronic health record">
+      <data key="d3">42</data>
+    </edge>
+    <edge source="artificial intelligence" target="covid-19">
+      <data key="d3">32</data>
+    </edge>
+    <edge source="artificial intelligence" target="embase">
+      <data key="d3">30</data>
+    </edge>
+    <edge source="artificial intelligence" target="health care system">
+      <data key="d3">30</data>
+    </edge>
+    <edge source="artificial intelligence" target="content analysis">
+      <data key="d3">29</data>
+    </edge>
+    <edge source="artificial intelligence" target="communication">
+      <data key="d3">23</data>
+    </edge>
+    <edge source="artificial intelligence" target="prediction">
+      <data key="d3">22</data>
+    </edge>
+    <edge source="artificial intelligence" target="retrospective study">
+      <data key="d3">21</data>
+    </edge>
+    <edge source="artificial intelligence" target="emotion">
+      <data key="d3">19</data>
+    </edge>
+    <edge source="artificial intelligence" target="united kingdom">
+      <data key="d3">18</data>
+    </edge>
+    <edge source="artificial intelligence" target="thematic analysis">
+      <data key="d3">17</data>
+    </edge>
+    <edge source="artificial intelligence" target="cinahl">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="artificial intelligence" target="sustainable development goals">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="artificial intelligence" target="public health">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="artificial intelligence" target="risk management">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="artificial intelligence" target="virtual reality">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="exercise" target="health promotion">
+      <data key="d3">18</data>
+    </edge>
+    <edge source="exercise" target="china">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="exercise" target="randomized controlled trial topic">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="carbon emissions" target="china">
+      <data key="d3">21</data>
+    </edge>
+    <edge source="health care system" target="qualitative research">
+      <data key="d3">18</data>
+    </edge>
+    <edge source="health care system" target="covid-19">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="large language models" target="language">
+      <data key="d3">104</data>
+    </edge>
+    <edge source="large language models" target="natural language processing">
+      <data key="d3">55</data>
+    </edge>
+    <edge source="large language models" target="electronic health record">
+      <data key="d3">19</data>
+    </edge>
+    <edge source="large language models" target="china">
+      <data key="d3">17</data>
+    </edge>
+    <edge source="large language models" target="covid-19">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="large language models" target="qualitative research">
+      <data key="d3">14</data>
+    </edge>
+    <edge source="large language models" target="algorithm">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="large language models" target="communication">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="large language models" target="content analysis">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="natural language processing" target="language">
+      <data key="d3">30</data>
+    </edge>
+    <edge source="natural language processing" target="covid-19">
+      <data key="d3">15</data>
+    </edge>
+    <edge source="natural language processing" target="electronic health record">
+      <data key="d3">15</data>
+    </edge>
+    <edge source="covid-19" target="epidemiology">
+      <data key="d3">37</data>
+    </edge>
+    <edge source="covid-19" target="qualitative research">
+      <data key="d3">27</data>
+    </edge>
+    <edge source="covid-19" target="china">
+      <data key="d3">18</data>
+    </edge>
+    <edge source="covid-19" target="public health">
+      <data key="d3">18</data>
+    </edge>
+    <edge source="covid-19" target="communication">
+      <data key="d3">17</data>
+    </edge>
+    <edge source="covid-19" target="content analysis">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="covid-19" target="emotion">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="covid-19" target="language">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="emotion" target="china">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="content analysis" target="qualitative research">
+      <data key="d3">37</data>
+    </edge>
+    <edge source="content analysis" target="china">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="electronic health record" target="retrospective study">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="cinahl" target="embase">
+      <data key="d3">41</data>
+    </edge>
+    <edge source="embase" target="randomized controlled trial topic">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="thematic analysis" target="qualitative research">
+      <data key="d3">28</data>
+    </edge>
+    <edge source="china" target="qualitative research">
+      <data key="d3">27</data>
+    </edge>
+  </graph>
+</graphml>

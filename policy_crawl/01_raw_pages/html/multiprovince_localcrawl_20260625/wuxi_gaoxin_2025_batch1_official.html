@@ -1,0 +1,726 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="renderer" content="webkit"/>
+<meta name="force-rendering" content="webkit"/>
+<meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no">
+
+<title>无锡高新区2025年第一批应用场景清单发布！</title>
+<meta name="SiteName" content="新吴区人民政府"/>
+<meta name="SiteDomain" content="www.wnd.gov.cn/"/>
+<meta name="SiteIDCode" content="3202900001"/>
+
+<meta name="ColumnName" content="要闻资讯"/>
+<meta name="ColumnDescription" content="政府信息公开、工作动态、公告公示、政民互动、政务服务等" />
+<meta name="ColumnKeywords" content="信息公开，政策法规，法规解读，公告公示，互动交流" />
+<meta name="ColumnType" content="要闻资讯" />
+
+<meta name="ArticleTitle" content="无锡高新区2025年第一批应用场景清单发布！" />
+<meta name="PubDate" content="2025-02-05" />
+<meta name="ContentSource" content="新吴区人民政府" />
+<meta name="Keywords" content="" />
+<meta name="Author" content="新吴区人民政府" />
+<meta name="Description" content="无锡高新区2025年第一批应用场景清单发布！" /> 
+<meta name="Url" content="/doc/2025/02/05/4490490.shtml" />
+<link rel="stylesheet" type="text/css" href="/static2022/css/public.css" />
+<link rel="stylesheet" href="/static2022/css/swiper.min.css">
+<script type="text/javascript" src="//www.wuxi.gov.cn/static_common/js/jquery.js"></script>
+<!--<script language="javascript" type="text/javascript" src="/static2022/js/jquery.min.js"></script>-->
+<script language="javascript" type="text/javascript" src="/static2022/js/jquery.tab.js"></script>
+<script language="javascript" type="text/javascript" src="/static2022/js/jquery.SuperSlide.js"></script>
+<script language="javascript" type="text/javascript" src="/static2022/js/swiper.min.js"></script>
+<script language="javascript" type="text/javascript" src="/static2022/js/checkLogin_t.js"></script>
+<script language="javascript" type="text/javascript" src="/static2022/js/pages.js"></script>
+
+<!--<script src="//bf.intertid.com/wza/wza2.min.js?appid=f8cg5GK7OySozvm"></script>-->
+<script src="//wza.wuxi.gov.cn/wza/wza2.min.js?appid=jlH41dCoAL1NKIM"></script>
+<!-- 新检索JS -->
+<script src="//www.wuxi.gov.cn/static_common/js/wzq_search_common.js"></script>
+<script>
+var safeurlsstr = "www.wnd.gov.cn";
+var elsemsg = "\n 您将离开“无锡市新吴区人民政府”门户网站。您是否仍要继续？";
+</script>
+<script type="text/javascript" src="//www.wuxi.gov.cn/static_common/js/js_outsite.js?v=202605061512"></script>
+
+</head>
+<style>
+#Zoom .focus-visible span,
+#Zoom .hover-by-wza span {
+    background: unset !important;
+}
+</style>
+<body>
+
+<link rel="stylesheet" type="text/css" href="/static2022/css/style.css" />
+<script>
+  function subString(str,len)
+  {
+    var newLength = 0;
+    var newStr = ""; 
+    var chineseRegex = /[^\x00-\xff]/g;  
+    var singleChar = "";
+    var strLength = str.replace(chineseRegex,"**").length;
+    //alert(strLength);  
+    for(var i = 0;i < strLength;i++) {
+      singleChar = str.charAt(i).toString();
+      if(singleChar.match(chineseRegex) != null) {
+        newLength += 2;
+      }else {
+        newLength++;
+      }
+      if(newLength > len) {
+        break;
+      }
+      newStr += singleChar;
+    }
+    if(strLength > len) {
+      newStr += "";
+    }
+    //document.write(newStr);
+    return newStr;     
+  }
+  $(function(){   
+    //GetGovInfo();
+  });
+     
+      
+  function GetGovInfo()
+  {
+    $.ajax({
+      type:"get",   
+      url:"https://www.gov.cn/pushinfo/v150203/pushinfo.jsonp",
+      dataType:"jsonp",
+      jsonp:"pushInfoJsonpCallBack",
+      jsonpCallback:"pushInfoJsonpCallBack",
+      callback:"pushInfoJsonpCallBack",
+      success: function(data){
+        $.each(data,function(i,json){
+          var title = json.title;
+          title = subString(title,36);
+          if(i>9)
+          {
+          }
+          else
+          {
+            /*$("#gwy").append("<li><a target='_blank' href='"+json.link+"' title='"+json.title+"'>"+json.title+"<span>"+json.pubDate+"</span></a></li>");
+				}*/
+            $(".infoList").append("<li><a target='_blank' href='"+json.link+"' title='"+json.title+"'>"+json.title+"</a><span>"+json.pubDate+"</span></li>");
+          }
+
+        })
+        jQuery("#leftMarquee").slide({ mainCell:".bd ul",effect:"leftMarquee",vis:5,interTime:40,autoPlay:true });
+      },
+      error: function(XMLHttpRequest, textStatus, errorThrown){
+        var msg = XMLHttpRequest.responseText;
+        alert(msg );
+      }
+    });
+  }
+
+</script>
+<script language="javascript" type="text/javascript"> 
+  $.getUrlParam = function(name) {
+    var reg = new RegExp("(^|&)" + name + "=([^&]*)(&|$)");
+    var r = window.location.search.substr(1).match(reg);
+    if (r != null)
+      return unescape(r[2]);
+    return null;
+  } 
+  var prePage = document.referrer;
+
+  String.prototype.Trim = function() 
+  { 
+    return this.replace(/(^\s*)|(\s*$)/g, ""); 
+  }
+
+  String.prototype.LTrim = function() 
+  { 
+    return this.replace(/(^\s*)/g, ""); 
+  } 
+
+  String.prototype.Rtrim = function() 
+  { 
+    return this.replace(/(\s*$)/g, ""); 
+  } 
+
+  function isNull(str) { 
+    if (str == ""){ 
+      return true;
+    } 
+    var regu = "^[ ]+$"; 
+    var re = new RegExp(regu);   
+    return re.test(str); 
+  }  
+
+  function _loadUserLoginInfo() {
+    var str = "";
+
+    if(checkLogin()) {
+ 
+      var loginUser = getLoginUser();
+
+      str += '<input id="username" type="hidden" value="'+loginUser+'" />';
+      str +="<em>"+loginUser+"，您好。</em>";
+      str +='<dl style="display: none;"><dd><a href="/fzlm/hdjlgny/lxbl/wdhx/index.shtml">我的12345信件</a></dd><dd><a href="/fzlm/hdjlgny/ysqgk/wdysqgk/index.shtml">我的依申请公开</a></dd><dd><a target="_blank" href="https://www.jszwfw.gov.cn/jsjis/front/modify/permodify_show.do">修改个人信息</a></dd><dd><a target="_blank" href="https://jms.jszwfw.gov.cn/jpaas-juspace-web-jszwfw/front/home/index">我的政务服务办件</a></dd><dd><a target="_blank" href="https://www.jszwfw.gov.cn/jsjis/front/login/modifypwd_step1.do">修改密码</a></dd><dd style="border:none"><a href="javascript:loginOut();">退出</a></dd></dl>';
+       
+
+    } else {
+      var localurl = window.location.href;
+      //var str1="";
+      str += '<a href="https://sso.wuxi.gov.cn/auth-center2/login.html?gotoUrl='+localurl+'" class="login">用户登录</a>';
+      //$("#ul").append(str1);
+    }
+   $("#ul").empty();
+   $("#ul").append(str);
+
+  }
+
+
+
+  $(document).ready(function(){
+    //dealHeaderHtml();
+    _loadUserLoginInfo();
+  });
+
+
+
+  //验证码
+
+  function selectFrom(iFirstValue, iLastValue) {
+    var iChoces = Math.abs(iLastValue - iFirstValue) + 1;
+    return Math.floor(Math.random() * iChoces + iFirstValue);
+  }
+
+
+</script>
+<script>
+  var font = "t";
+  function jft() {
+    zh_tran(font);
+    if (font == "s")
+      font = "t";
+    else
+      font = "s";
+  }
+</script>
+<style>
+.ulli{
+  display:none;
+}
+</style>
+
+
+<div class="header clearfix">
+    <div class="topbox">
+        <div class="topbox_con white clearfix">
+            <ul class="login fl clearfix">
+                <li id="ul"></li>
+                <script>
+                $("#ul").hover(function(){
+                  if($(this).find("em").is(":visible")>0){
+                    $(this).find("dl").show()
+                  }
+                },function(){
+                  $(this).find("dl").hide()
+                })
+              </script>
+              
+                
+            </ul>
+            <div class="date fl">
+                <script language="javascript" type="text/javascript" src="/static2022/js/date.js"></script>
+            </div>
+            <div class="weather fl"></div>
+            <ul class="lan fr clearfix">
+                <li><a href="https://www.wuxi.gov.cn/ghwd/znwd/index.html?district=xinwu" class="ico_robot" target="_blank">智能机器人</a></li>
+                <li style=""><a href="javascript:void(0);" onclick="jft()">繁体版</a></li>
+                <li id="wza_con_li"><a id="wza2-enable" href="javascript:void(0);" onclick="wza2.start()">无障碍浏览</a></li>
+                <li><a href="javascript:void(0)" class="older_mode">长者模式</a></li>
+                <li><a href="http://www.wndonline.cn/" title="English" target="_blank">English</a></li>
+                <li><a href="http://jp.wndonline.cn/" title="日本語" target="_blank">日本語</a></li>
+                <li><a href="http://kr.wndonline.cn/" title="韩语" target="_blank">한국어</a></li>
+                <li><a href="#">IPV6</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="banner">
+        <p class="guohui"><img src="/static_common/images/guohui/xw_guohui_normal.png" /></p>
+        <div class="slogan"><img src="/static2022/images/slogan.png" /></div>
+        <ul class="top_search clearfix">
+            <li><input class="ipt01" onFocus="return refocus();"  onkeydown="EnterSub(event);" onBlur="return reblur();" id="query" type="text" placeholder="请输入您要查询的信息" /></li>
+            <li><input class="btn01" name="" type="button" onclick="javascript:sub();return false;"></li>
+            
+            
+          <script type="text/javascript">
+            function refocus(){     
+              var getquery=document.getElementById("query");
+              getquery.value="";
+              getquery.autocomplete="off";
+              getquery.focus(); 
+
+            }  
+            function reblur(){
+              var getquery=document.getElementById("query");
+              if (getquery.value==""){
+                getquery.value="请输入搜索关键字";	 
+              }
+            }   
+            String.prototype.trim=function(){
+              return this.replace(/(^\s*)|(\s*$)/g,"");
+            }
+
+            //站内提交方法
+            function sub(){
+              //必需，先将文本转换为utf-8
+              document.charset = "utf-8";	
+              var fixvalue = document.getElementById("query").value;
+              fixvalue = fixvalue.replace(/\~|\!|\*|\?|\^|\\|\(|\)|\[|\]|\+|\-|\:|\{|\}|\"/g,"");
+              var dst = "新吴区人民政府";
+              if(fixvalue.trim()=="" || fixvalue.trim()=="请输入搜索关键字"){
+                document.getElementById("query").value = "";
+                alert("关键字不能为空！");
+                document.getElementById("query").focus();
+                return false;
+              }
+              else{
+                search_2024_wzq(encodeURIComponent(dst),encodeURIComponent(fixvalue),'');
+              }
+              //必需，最后将文本转换为gb2312
+              document.charset="gb2312"
+              return false;
+            }
+
+
+            //站内回车提交方法
+            function EnterSub(){
+              var len=arguments.length;
+              var event;
+              if(len==1){
+                event = arguments[0];
+              }
+              var evt = event ? event : (window.event ? window.event : null);
+              if (evt.keyCode == 13)    {
+                //必需，先将文本转换为utf-8
+                document.charset = "utf-8";	
+                var fixvalue = document.getElementById("query").value;
+                fixvalue = fixvalue.replace(/\~|\!|\*|\?|\^|\\|\(|\)|\[|\]|\+|\-|\:|\{|\}|\"/g,"");
+                var dst = "新吴区人民政府";
+                if(fixvalue.trim()=="" || fixvalue.trim()=="请输入搜索关键字"){
+                  document.getElementById("query").value = "";
+                  alert("关键字不能为空！");
+                  document.getElementById("query").focus();
+                  return false;
+                }
+                else{
+                  search_2024_wzq(encodeURIComponent(dst),encodeURIComponent(fixvalue),'');
+                }
+                document.charset="gb2312"
+                return false;
+              }
+            }
+
+          </script>
+              
+            
+        </ul>
+    </div>
+</div>
+<div class="navbox">
+    <div class="main-nav-box clearfix">
+        <ul class="main-nav white clearfix fl" id="head">
+            <li id="channel_181"><a href="/index.shtml">首页</a></li>
+            
+            <li id="channel_60364"><a href="/mlxw/index.shtml">魅力新吴</a>
+                <div class="mian-nav-layer oflow-hd hide" style="display: none;">
+                    <p class="index-layer-common main-nav-sub-3"> 
+                    <a href="/mlxw/xwgk/index.shtml" target="_blank">新吴概况</a>  
+                                        <a href="/mlxw/jdgk/index.shtml" target="_blank">街道概况</a>  
+                                        <a href="/mlxw/tsxw/index.shtml" target="_blank">图说新吴</a>  
+                                        <a href="/mlxw/sjxw/index.shtml" target="_blank">视觉新吴</a>  
+                                        <a href="/mlxw/gxqzz/index.shtml" target="_blank">高新区杂志</a>  
+                                        <a href="/mlxw/cjzz/index.shtml" target="_blank">创见杂志</a>  
+                                        <a href="/mlxw/xwnj/index.shtml" target="_blank">新吴年鉴</a>  
+                                        <a href="/mlxw/zfgb/index.shtml" target="_blank">政府公报</a>  
+                    </p>
+                </div>
+            </li>
+          
+            <li id="channel_35397"><a href="/xxgk/index.shtml" target="_blank">政务公开</a>
+               
+            </li>
+            <li><a target="_blank" href="http://wxxw.jszwfw.gov.cn">政务服务</a>
+                <!--<div class="mian-nav-layer oflow-hd hide" style="display: none;">
+                    <p class="index-layer-common main-nav-sub-6"> <a href="#" target="_blank">宣讲视频</a> <a href="#"
+                            target="_blank">历史沿革</a> <a href="#" target="_blank">宣传片</a> </p>
+                </div>-->
+            </li>
+            <li id="channel_35627"><a href="/zmhd/index.shtml">政民互动 </a>
+               <!-- <div class="mian-nav-layer oflow-hd hide" style="display: none;">
+                    <p class="index-layer-common main-nav-sub-5"> 
+                    <a href="/fzlm/hdjlgny/lxbl/xjlb/index.shtml" target="_blank">12345来信办理平台</a> 
+                                        <a href="/zmhd/dczj/index.shtml" target="_blank">调查征集</a> 
+                                        <a href="/zmhd/ftzb/lmsy/index.shtml" target="_blank">访谈直播</a> 
+                                        <a href="/zmhd/zwwbwx/index.shtml" target="_blank">政务微博、微信</a> 
+                                        <a href="/zmhd/wsxf/index.shtml" target="_blank">网上信访</a> 
+                                        <a href="/" target="_blank">我要纠错</a> 
+                    </p>
+                </div>-->
+            </li>
+            <li id="channel_64353"><a href="/ztzl/sjkf/index.shtml">数据发布</a>
+               <!-- <div class="mian-nav-layer oflow-hd hide" style="display: none;">
+                    <p class="index-layer-common main-nav-sub-6"> 
+                    </p>
+                </div>-->
+            </li>
+        </ul>     
+    </div>    
+</div>
+<script type="text/javascript">
+    //nav
+    $('.main-nav > li').mousemove(function () {
+        $(this).find('.mian-nav-layer').show();
+    });
+    $('.main-nav > li').mouseleave(function () {
+        $(this).find('.mian-nav-layer').hide();
+    });
+</script>
+<!--mobile leftnav/START-->
+<div class="mobile_main-nav mgb10" style="float: none; position: static; left: 0px; top: 0px;">
+    <ul>
+        <li><a href="javascript:void(0)" class="">aa</a>
+            <ul style="display: none;">
+                <li class="hover"><a href="/index.shtml">首页</a></li>
+                <li><a href="/mlxw/index.shtml">魅力新吴</a></li>
+                <li><a href="/xxgk/index.shtml">政务公开</a></li>
+                <li><a href="http://wxxw.jszwfw.gov.cn">政务服务</a></li>
+                <li id="zmd"><a href="/zmhd/index.shtml">政民互动</a></li>
+                <li><a href="/ztzl/sjkf/index.shtml">数据发布</a></li>
+            </ul>
+        </li>
+    </ul>
+</div>
+<script>
+    $('.mobile_main-nav>ul>li>ul').click(function () {
+        $(this).slideUp();
+    })
+    function moblayer() {
+        $("#tree_mobile,#tree2_mobile,#tree3_mobile").find("a").click(function () {
+            $(".mobile_main-nav>ul>li>ul").hide();
+        })
+    }
+</script>
+<!--mobile leftnav/END-->
+
+<script type="text/javascript">
+    $(function() {
+      $("#channel_35614").addClass("cur"); 
+        });
+      </script>
+<div class="container">
+	<div class="whitebox styYs01">
+        <h2 class="locationXw font16 clearfix"><span class="tit fl">当前位置：<a href="/index.shtml">网站首页</a> > <a href="/xwzx/index.shtml">新闻中心</a> > <a href="/xwzx/ywzx/index.shtml">要闻资讯</a> > 正文</span></h2>
+        <div class="clearfix mgt20">
+      <div class="mainCont doc_content_wza">
+      <h1>无锡高新区2025年第一批应用场景清单发布！</h1>
+        
+        <p class="explain grey666">
+        <!--<span>作者：<em>xwq_admin1</em></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->
+        <span>发布时间：<em>2025-02-05 09:46</em></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <span>来源：<em>新吴区人民政府</em></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <span>选择阅读字号：[ <span class="Big">大</span> <span class="Middle">中</span> <span class="Small">小</span> ]</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <span id="clickCount"></span>
+        </p>
+        
+         <script language="javascript">
+        $.ajax({
+          type:"post",
+          url:"/intertidwebapp/counter/count",
+          data:{
+            'contentID':4490490,
+            'siteName':'新吴区人民政府',
+            'siteID':181
+          },
+          success:function(data){
+            $('#clickCount').html("阅读次数： "+data);
+          },
+          error: function(XMLHttpRequest, textStatus, errorThrown) {
+          }
+        });
+      </script>
+        <div id="Zoom">
+          <!--<$[CONTENT]>start-->
+<p style="text-align: justify;">　　为加快发展新质生产力，牢牢把握场景驱动创新范式的跃迁机遇，进一步开放市场、创造需求、配置资源，推动科技创新、产业创新、社会治理创新和城市治理创新深度融合，培育新产业、催生新模式、形成新动能，赋能无锡高新区经济社会高质量发展，结合全市已发布场景清单，无锡高新区在全区现有场景中精心挑选了30个重点应用场景并作为我区2025年第一批应用场景清单正式发布。</p>
+
+<p style="text-align: justify;">　　&ldquo;小微特&rdquo;机器人城市数字化治理多元场景</p>
+
+<p style="text-align: justify;">　　益生菌及其功能原料的研发及产业化</p>
+
+<p style="text-align: justify;">　　数据全生命周期服务系统</p>
+
+<p style="text-align: justify;">　　智改数转网联绿提应用场景</p>
+
+<p style="text-align: justify;">　　亿能电力商用一体式智能液冷储能系统</p>
+
+<p style="text-align: justify;">　　锂电行业大语言模型</p>
+
+<p style="text-align: justify;">　　智慧能源数字化服务平台</p>
+
+<p style="text-align: justify;">　　新电途聚合充电服务平台</p>
+
+<p style="text-align: justify;">　　特食创新中心首创GI体外准确高效检测</p>
+
+<p style="text-align: justify;">　　航空设备与系统产品质量检验检测公共服务平台</p>
+
+<p style="text-align: justify;">　　玉柴芯蓝商用车氢燃料电池</p>
+
+<p style="text-align: justify;">　　MOS FET/IGBT 动态参数测试系统</p>
+
+<p style="text-align: justify;">　　新能源自动驾驶卡车</p>
+
+<p style="text-align: justify;">　　基于数字孪生及AI测控的智能化带式输送系统</p>
+
+<p style="text-align: justify;">　　无介质可交互空中成像技术</p>
+
+<p style="text-align: justify;">　　高保真智能数字人平台</p>
+
+<p style="text-align: justify;">　　家庭数智人服务平台</p>
+
+<p style="text-align: justify;">　　口腔正畸智能分析诊断系统</p>
+
+<p style="text-align: justify;">　　裸眼立体沉浸式体验宣教系统</p>
+
+<p style="text-align: justify;">　　空天地无人机一体化巡检平台</p>
+
+<p style="text-align: justify;">　　工业绿色微电网建设关键技术合作</p>
+
+<p style="text-align: justify;">　　中国联通光电通信产业园零碳展厅应用示范</p>
+
+<p style="text-align: justify;">　　综保区车联网配套光环境提升设备采购</p>
+
+<p style="text-align: justify;">　　集成电路制造牵引国产设备应用场景</p>
+
+<p style="text-align: justify;">　　能源领域企业节能改造</p>
+
+<p style="text-align: justify;">　　无锡硕放机场智能微电网（一期）</p>
+
+<p style="text-align: justify;">　　停车场智能化改造</p>
+
+<p style="text-align: justify;">　　建筑工地智能机器人环境清洁</p>
+
+<p style="text-align: justify;">　　防高坠整治无人机巡查项目</p>
+
+<p style="text-align: justify;">　　校园有机废弃物循环化利用</p>
+
+<p style="text-align: justify;">　　30个应用场景清单包括场景能力清单20个和场景机会清单10个，涵盖科技创新、产业发展、文旅消费、社会民生、城市治理等多个领域。</p>
+
+<p style="text-align: center;"><img src="/uploadfiles/202502/05/2025020509472445300996.jpg" style="height: 375px; width: 750px;" /></p>
+
+<p style="text-align: justify;">　　下一步，无锡高新区将不断拓展场景招商，以场景创新带动科技创新、让更多科技场景赋能产业、点亮生活，邀请区内优质企业、专业机构共同参与场景建设，为无锡高新区打造长三角场景创新高地贡献科技力量。</p>
+
+<p style="text-align: right;">来源：无锡高新区在线</p>
+          <!--<$[CONTENT]>end-->
+           
+      </div>
+          <script type="text/javascript">
+            $(".Big").click(function() {
+              $("#Zoom").css({"font-size": "1.1rem", "line-height": "2em"});
+            });
+            $(".Middle").click(function() {
+              $("#Zoom").css({"font-size": "1rem", "line-height": "2em"});
+            });
+            $(".Small").click(function() {
+              $("#Zoom").css({"font-size": "0.9rem", "line-height": "2em"});
+            });
+            $(".Print, .print").click(function(){
+              window.print();
+            });
+            $(".Close, .close").click(function(){
+              window.close();
+            });
+          </script>
+    </div>
+  </div>
+    </div>
+</div>
+
+<script language="javascript" type="text/javascript" src="//www.wuxi.gov.cn/static2016/js/Traditionalconversion.js"></script>
+<div class="links visible-lg-inline wza_no_color">
+    <div class="container">
+        <h1 class="fl">友情链接</h1>
+        <ul class="no-padding clearfix no-margin">
+            <li class="dropdown">
+                <p data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" totabtarget="33" retabtarget="34"><a class="text-white" href="javascript:void(0);" title="市（县）区网站" retargeta="166">市（县）区网站<i class="icon iconfont"></i></a></p>
+                <ul class="dropdown-menu" role="menu" aria-labelledby="dLabel" style="display: none;">
+                    <li>
+                                              <a href="http://www.wuxi.gov.cn/" target="blank" title="无锡市人民政府" tabtarget="155" toretabtarget="166" retargeta="167">无锡市人民政府</a>
+                        <a href="http://www.wxbh.gov.cn" target="blank" title="滨湖区人民政府" tabtarget="155" toretabtarget="166" retargeta="167">滨湖区人民政府</a>
+                        <a href="http://www.wxlx.gov.cn/" target="blank" title="梁溪区人民政府" tabtarget="155" toretabtarget="166" retargeta="167">梁溪区人民政府</a>
+                        <a href="http://www.huishan.gov.cn/" target="blank" title="惠山区人民政府" tabtarget="155" toretabtarget="166" retargeta="167">惠山区人民政府</a>
+                        <a href="http://www.jsxishan.gov.cn" target="blank" title="锡山区人民政府" tabtarget="155" toretabtarget="166" retargeta="167">锡山区人民政府</a>
+                        <a href="http://www.jiangyin.gov.cn/" target="blank" title="江阴市人民政府" tabtarget="155" toretabtarget="166" retargeta="167">江阴市人民政府</a>
+                        <a href="http://www.yixing.gov.cn/" target="blank" title="宜兴市人民政府" tabtarget="155" toretabtarget="166" retargeta="167">宜兴市人民政府</a>
+                  </li>
+                </ul> 
+            </li>
+            <li class="dropdown">
+                <p data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" totabtarget="57" retabtarget="58"><a class="text-white" href="javascript:void(0);" title="部门" tabtarget="156" toretabtarget="167" retargeta="168">部门<i class="icon iconfont"></i></a></p>
+                <ul class="dropdown-menu" role="menu" aria-labelledby="dLabel" style="display: none;">
+                    <li>
+                        <a href="/jfj/xxgk/bmxxgkml/index.shtml" target="blank" title="发展和改革委员会" tabtarget="155" toretabtarget="166" retargeta="167">发展和改革委员会</a>
+                        <a href="/jywtj/xxgk/bmxxgkml/index.shtml" target="blank" title="教育局" tabtarget="155" toretabtarget="166" retargeta="167">教育局</a>
+                        <a href="/kxj/xxgk/bmxxgkml/index.shtml" target="blank" title="科技工业和信息化局" tabtarget="155" toretabtarget="166" retargeta="167">科技工业和信息化局</a>
+                        <a href="/mzwjj/xxgk/bmxxgkml/index.shtml" target="blank" title="民政和卫生健康局" tabtarget="155" toretabtarget="166" retargeta="167">民政和卫生健康局</a>
+                        <a href="/czj/xxgk/bmxxgkml/index.shtml" target="blank" title="财政局" tabtarget="155" toretabtarget="166" retargeta="167">财政局</a>
+                        <a href="/rsj/xxgk/bmxxgkml/index.shtml" target="blank" title="人力资源和社会保障局" tabtarget="155" toretabtarget="166" retargeta="167">人力资源和社会保障局</a>
+                        <a href="/zjjtj/index.shtml" target="blank" title="住房和城乡建设局" tabtarget="155" toretabtarget="166" retargeta="167">住房和城乡建设局</a>
+                        <a href="/zhxzzfj/xxgk/bmxxgkml/index.shtml" target="blank" title="城市管理局" tabtarget="155" toretabtarget="166" retargeta="167">城市管理局</a>
+                        <a href="/njslj/xxgk/bmxxgkml/index.shtml" target="blank" title="农业农村局" tabtarget="155" toretabtarget="166" retargeta="167">农业农村局</a>
+                        <a href="/swlyj/xxgk/bmxxgkml/index.shtml" target="blank" title="商务局" tabtarget="155" toretabtarget="166" retargeta="167">商务局</a>
+                        <a href="/tyjrj/xxgk/bmxxgkml/index.shtml" target="blank" title="退役军人事务局" tabtarget="155" toretabtarget="166" retargeta="167">退役军人事务局</a>
+                        <a href="/ajhbj/xxgk/bmxxgkml/index.shtml" target="blank" title="应急管理局" tabtarget="155" toretabtarget="166" retargeta="167">应急管理局</a>
+                        <a href="/sjj/xxgk/bmxxgkml/index.shtml" target="blank" title="审计局" tabtarget="155" toretabtarget="166" retargeta="167">审计局</a>
+                        <a href="/xzspj/xxgk/bmxxgkml/index.shtml" target="blank" title="数据局" tabtarget="155" toretabtarget="166" retargeta="167">数据局</a>
+                        <a href="/scjdglj/xxgk/bmxxgkml/index.shtml" target="blank" title="市场监管局" tabtarget="155" toretabtarget="166" retargeta="167">市场监管局</a>
+                        <a href="/gtfj/xxgk/bmxxgkml/index.shtml" target="blank" title="市自然资源和规划局新吴分局" tabtarget="155" toretabtarget="166" retargeta="167">市自然资源和规划局新吴分局</a>
+                        <a href="/sthjj/xxgk/bmxxgkml/index.shtml" target="blank" title="生态环境局" tabtarget="155" toretabtarget="166" retargeta="167">生态环境局</a>
+                        <a href="/tjj/xxgk/bmxxgkml/index.shtml" target="blank" title="统计局" tabtarget="155" toretabtarget="166" retargeta="167">统计局</a>
+                    </li>
+                </ul>
+            </li>
+            <li class="dropdown">
+                <p data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" totabtarget="81" retabtarget="82"><a class="text-white" href="javascript:void(0);" title="街道（园区）" tabtarget="158" toretabtarget="169" retargeta="170">街道（园区）<i class="icon iconfont"></i></a></p>
+                <ul class="dropdown-menu" role="menu" aria-labelledby="dLabel" style="display: none;">
+                    <li>
+                        <a href="/kgsfjd/zfxxgk/zfxxgkml/index.shtml" target="blank" title="硕放街道" tabtarget="155" toretabtarget="166" retargeta="167">硕放街道</a>
+                        <a href="/wzjd/zfxxgk/zfxxgkml/index.shtml" target="blank" title="旺庄街道" tabtarget="155" toretabtarget="166" retargeta="167">旺庄街道</a>
+                        <a href="/jxjd/zfxxgk/zfxxgkml/index.shtml" target="blank" title="江溪街道" tabtarget="155" toretabtarget="166" retargeta="167">江溪街道</a>
+                        <a href="/mcjd/zfxxgk/zfxxgkml/index.shtml" target="blank" title="梅村街道" tabtarget="155" toretabtarget="166" retargeta="167">梅村街道</a>
+                        <a href="/hsjd/zfxxgk/zfxxgkml/index.shtml" target="blank" title="鸿山街道" tabtarget="155" toretabtarget="166" retargeta="167">鸿山街道</a>
+                        <a href="/xajd/zfxxgk/zfxxgkml/index.shtml" target="blank" title="新安街道" tabtarget="155" toretabtarget="166" retargeta="167">新安街道</a>
+                    </li> 
+                </ul>
+            </li>
+            <li class="dropdown">
+                <p data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" totabtarget="105" retabtarget="106"><a class="text-white" href="javascript:void(0);" title="人民团体" tabtarget="160" toretabtarget="171" retargeta="172">人民团体<i class="icon iconfont"></i></a></p>
+                <ul class="dropdown-menu" role="menu" aria-labelledby="dLabel" style="display: none;">                        
+                    <li>
+                        <a href="http://www.wndftu.org.cn/" target="blank" title="新吴区总工会" tabtarget="155" toretabtarget="166" retargeta="167">新吴区总工会</a>
+                    </li>
+                </ul>
+            </li>
+        </ul>
+    </div>
+</div>
+<div class="foot w100">
+  <div class="footer font14 text-center">
+    <div class="w1200 por">
+      <p class="zf01"><span id="_ideConac"><a href="https://bszs.conac.cn/sitename?method=show&id=374616A97962F310E06310291AACC868" title="党政机关" target="_blank"><img id="imgConac" src="https://dcs.conac.cn/image/nis/red.png" data-bd-imgshare-binded="1" vspace="0" hspace="0" border="0"></a></span></p> 
+      <p class="foot_nav"><a href="/fzlm/wzdt/index.shtml" target="_blank">网站地图</a> ｜ <a href="/fzlm/ysaq/index.shtml" target="_blank">隐私保护</a> ｜ <a href="/fzlm/mzsm/index.shtml" target="_blank">免责申明</a> ｜ <a href="/fzlm/lxwm/index.shtml">联系我们</a> ｜ <span id="siteClickCount"></span></p>
+      <div>
+        <script language="javascript">
+
+          $.ajax({
+            type : "post",
+            url:"/intertidwebapp/counter/count",
+            data: {
+              'contentID':181,
+              'siteName':'新吴区人民政府',
+              'siteID':181
+            },
+            success:function(data){
+              $('#siteClickCount').html("网站访问量： "+data);
+            },
+            error: function(XMLHttpRequest, textStatus, errorThrown) {
+
+            }
+          });
+        </script>
+        <p><span>版权所有：无锡国家高新技术产业开发区（无锡市新吴区）党政办公室 </span></p>
+        <p><span>无锡国家高新技术产业开发区（无锡市新吴区）党政办公室主办</span></p>
+        <p><a href="https://beian.miit.gov.cn" target="_blank">苏ICP备10218726号-2</a><span>政府网站标识码：3202900001 </span></p>
+        <p><a href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=32021402000001" target="_blank">苏公网安备 32021402000001号</a></p>
+        <p class="zf02"><a href="https://zfwzgl.www.gov.cn/exposure/jiucuo.html?site_code=3202900001&amp;url=https%3A%2F%2Fwww.wnd.gov.cn/%2F" title="政府网站找错" target="_blank"><img src="//www.wuxi.gov.cn/static2016/images/jiucuo_2021.png"></a><img src="//www.wuxi.gov.cn/static_common/images/wza_common_img_white.png" alt="适老化无障碍服务" width="110" /></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<script>  
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?89ec24430e1af522d82db3a93e1740a8";
+  var s = document.getElementsByTagName("script")[0]; 
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+
+ 
+
+<!-- 侧边栏 Begin --> 
+<div class="sidebar">
+    <a class="sidebar-item" href="javascript:;">
+        <i class="sidebar-icon sidebar-icon-su"></i>
+        <span>苏服办APP</span>
+         <img src="/static2022/images/sfbapp_ewm_2025.png" width="150">
+    </a>
+    <br>
+    <a class="sidebar-item" href="javascript:;">
+        <i class="sidebar-icon sidebar-icon-wb"></i>
+        <span>微博</span>
+         <img src="/static2022/images/ewm1.gif" width="150" height="150">
+    </a>
+    <br>
+    <a class="sidebar-item" href="javascript:;">
+        <i class="sidebar-icon sidebar-icon-wx"></i>
+        <span>微信</span>
+         <img src="/static2022/images/ewm2.gif" width="150" height="150">
+    </a>
+    <br>
+    <a class="sidebar-item" href="javascript:;">
+        <i class="sidebar-icon sidebar-icon-phone"></i>
+        <span>关注APP</span>
+         <img src="/static2022/images/ew3_2025.png" width="150" />
+    </a>
+    <br>
+    <a class="sidebar-item" href="javascript:;">
+        <i class="sidebar-icon sidebar-icon-jiandu"></i>
+        <span style="line-height:20px; text-align:left;margin-top: 4px;">助企监督<br>进行时</span>
+        <img src="/static2022/images/ewm4.jpg" width="150" height="150">
+    </a>
+    <br>
+    <a class="sidebar-item" href="javascript:window.scrollTo(0,0)">
+        <i class="sidebar-icon sidebar-icon-top"></i>
+        <span>回到顶部</span>
+    </a>
+</div>
+<!-- 侧边栏 End -->
+<script language="javascript" type="text/javascript" src="/static2022/js/main.js"></script>
+<script>
+	//通用
+	jQuery(document).ready(function () {
+		Main.init();
+	});
+</script>
+<script language="javascript" type="text/javascript" src="/static_older/main/hotkeys.js"></script>
+<script language="javascript" type="text/javascript" src="/static_older/main/main_extend.js"></script>
+<script language="javascript" type="text/javascript" src="/static_older/main/older.js"></script>
+
+<script type="text/javascript">
+  $('.sidemenuJk dt').each(function(){
+    $(this).unbind('click').bind('click',function(){  
+      if($(this).has('ul').length>0){
+        $(this).toggleClass("on")
+        $(this).siblings().removeClass("on")
+        $(this).children('ul').slideToggle('fast');
+        $(this).siblings().children('ul').slideUp('fast').removeClass("on")
+      }
+    })
+  })
+</script>
+
+</body>
+</html>

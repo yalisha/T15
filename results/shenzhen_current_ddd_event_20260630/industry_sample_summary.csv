@@ -1,0 +1,16 @@
+﻿industry,opc_tier,valid_months,pre_valid_months,post_valid_months,near_complete,strict_balanced
+专业设计服务,high,65,42,23,True,True
+互联网信息服务,high,65,42,23,True,True
+信息技术咨询服务,high,65,42,23,True,True
+咨询与调查,medium,64,41,23,True,False
+广告业,high,65,42,23,True,True
+批发业,low,65,42,23,True,True
+技能培训、教育辅助及其他教育,medium,65,42,23,True,True
+文艺创作与表演,high,65,42,23,True,True
+科技推广和应用服务业,medium,65,42,23,True,True
+租赁业,medium,65,42,23,True,True
+软件开发,high,65,42,23,True,True
+通用设备制造业,low,0,0,0,False,False
+道路运输业,low,65,42,23,True,True
+零售业,low,0,0,0,False,False
+餐饮业,low,65,42,23,True,True

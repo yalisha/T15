@@ -1,0 +1,8 @@
+source_id,item_no,category,scenario_name,detail_status,ai_relevance,contact,notes
+T15POL20260623_036,1,scenario_construction,"蓉感通事件现场通讯场景",detailed,explicit_ai_video_and_speech,"付老师，028-61882223","合作需求包括多种通讯系统对接、语音语义识别、会议云录像、视频AI能力、自动录音转写等。"
+T15POL20260623_036,2,scenario_construction,"城运平台暴雨预警影响分析及协同联动场景",detailed,explicit_ai_model_nlp_video,"文老师，028-61995352","场景简介直接写大数据分析+AI大模型；合作需求包括NLP、AI视频分析、多源数据融合、政务云数据安全。"
+T15POL20260623_036,3,scenario_construction,"兴趣点（POI）数据服务场景",detailed,data_service_ai_adjacent,"康老师，028-61995890","主要是POI数据服务和数据合规，未直接写AI模型，但属于智慧城市数据底座类场景。"
+T15POL20260623_036,4,scenario_construction,"智慧蓉城网络安全监测和态势感知",listed_only,ai_unclear,,"正文只在建设机会名称中列出，未展开场景简介、合作需求和联系人。"
+T15POL20260623_036,5,scenario_construction,"市政府网站集约化平台网络安全服务",listed_only,ai_unclear,,"正文只在建设机会名称中列出，未展开场景简介、合作需求和联系人。"
+T15POL20260623_036,6,scenario_verification,"应用场景测试验证",detailed,ai_adjacent_validation_platform,"谭老师，18667106646","基于城市真实公共数据，在智慧蓉城应用场景实验室为市场主体提供应用场景测试验证服务。"
+T15POL20260623_036,7,unknown,"未在澎湃镜像正文展开的第7项",missing_in_mirror,unknown,,"澎湃镜像称共发布7个应用场景，但正文可识别的名称/详情不足7项；需追公众号原文或正式附件。"

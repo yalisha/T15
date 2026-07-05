@@ -1,0 +1,6 @@
+﻿gate,status,evidence
+hard_clean_merge,PASS,"main old alias CAC=579, v88 hard-clean CAC=574; zero-core old=86, hard=85"
+type_proxy_direction_hardclean,PASS_DIRECTION,positive hard-clean CAC coefficient in focused prior+attention specs: 4/4 samples (main_clean_complete12_excl_t0walk;never_announced_complete12;zero_prior_core_complete12;no_prior_cac_complete12)
+oof_incremental_prediction_hardclean,MIXED_WEAK,"firm5fold ΔPR-AUC old/new: never 0.0111/0.0083, zero-core 0.0025/0.0012; time ΔPR-AUC new: never 0.0108, zero-core 0.0033"
+overall_v88_gate1_hardclean_oof,AMBER_DESCRIPTIVE,hard-clean merge passed; type status=PASS_DIRECTION; OOF status=MIXED_WEAK; manual D* construct-validity gate remains separate and not completed here
+construct_validity_D_star,STILL_REQUIRED_GATE2,v88 only resolves CAC hard-clean merge and OOF recompute; 60-100 manual D* PPV is still required before publication claims.
